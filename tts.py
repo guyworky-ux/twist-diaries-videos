@@ -10,7 +10,7 @@ def trim(a,thr=0.01):
     return a[max(0,idx[0]-240):idx[-1]+480] if len(idx) else a
 for i,l in enumerate(lines):
     a,sr = k.create(l, voice=VOICE, speed=SPEED, lang="en-gb" if VOICE.startswith("b") else "en-us")
-    a=trim(a); gap = 0.12 if i else 0.05
+    a=trim(a); gap = 0.06 if i else 0.05
     pieces.append(np.zeros(int(gap*sr))); t+=gap
     out.append({"text":l,"start":t,"end":t+len(a)/sr}); pieces.append(a); t+=len(a)/sr
 pieces.append(np.zeros(int(3.0*sr))); t+=3.0
