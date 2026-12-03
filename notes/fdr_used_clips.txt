@@ -1,0 +1,17 @@
+# Pexels video IDs already used on FiveDownRanks - never reuse
+# from 2026-12-01 lessons (Joolsmagools motorbike ramp, assume used):
+39846907
+39848436
+39848991
+39847252
+39848799
+39848200
+39848668
+# 2026-12-03 AM "Ranking The Highest Jumps Part 1":
+28153784  # Alejandro De Roa - cliff gap leap (#6)
+35235652  # Michal Petras - border collie frisbee (#5)
+13062516  # Marc Espejo - skate ollie over rail (#4)
+6002038   # Mary Taylor - rooftop drop (#3)
+27973995  # Alejandro De Roa - construction sky leap (#2)
+10441596  # Sebastien Vincon - ocean cliff jump (#1)
+# screened & rejected (weak): 28639836 POV, 29405853 small, 9607278 wheelie, 5465070 small bmx, 6023841 tiny, 6571883 top-down, 6345117 tiny dolphins, 9970849, 11805398, 11805400, 13189498 low-res

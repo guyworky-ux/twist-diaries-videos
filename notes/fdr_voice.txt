@@ -1,0 +1,3 @@
+FiveDownRanks channel voice (fixed, chosen 2026-12-03): kokoro-onnx v1.0, voice am_puck, speed 1.12, lang en-us.
+Music: procedural 124 BPM Am-F-C-G (kick/clap/hats/bass/saw stabs), ducked to 25% under voice.
+Download tip: www.pexels.com blocked for curl; WebFetch the pexels video page and read the videos.pexels.com mp4 URL from the "Edit in Canva" link, then curl it (videos.pexels.com works).
