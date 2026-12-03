@@ -7,3 +7,7 @@ gods_story04.py = Gods04 Pandora (all-image episode, wexact() for case-sensitive
 Capture tip: the built-in browser returns a 1152x2048 file only when the screenshot comes right after a navigate in the same browser_batch (navigate -> cover JS -> screenshot scale 1); a lone screenshot gives 576x1024.
 gods_story05.py = Gods05 Loki/Mjolnir (all-image episode; shot() helper with F()/foc() to zoom on a fraction point of an image, wtime words without punctuation). examples/loki_img = its images.
 Notes: browser screenshots must be scale 1 (scaled ones are saved scaled). Pollinations returned a sign-up page on 2026-12-03 (no free images) - skip it.
+gods_story06.py = Gods06 Odin's eye (TINT set = sepia-tints grayscale engravings; s_wed text-morph ending). examples/odin_img = its images.
+Capture tip 2: put only ONE navigate+JS+screenshot triple per browser_batch - several full-size screenshots in one batch exceed the device-bridge size limit.
+The channel's RSS feed (fetch('/feeds/videos.xml?channel_id=...') from a youtube.com tab) lists titles + publish times when the Shorts page renders blank.
+vidIQ free limit = 3 YouTube uploads per vidIQ account per Pacific day, shared with the other channel's task - the evening Gods run often hits it.
