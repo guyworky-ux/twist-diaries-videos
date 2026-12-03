@@ -15,3 +15,16 @@
 27973995  # Alejandro De Roa - construction sky leap (#2)
 10441596  # Sebastien Vincon - ocean cliff jump (#1)
 # screened & rejected (weak): 28639836 POV, 29405853 small, 9607278 wheelie, 5465070 small bmx, 6023841 tiny, 6571883 top-down, 6345117 tiny dolphins, 9970849, 11805398, 11805400, 13189498 low-res
+# 2026-12-03 PM "Only True Animal Lovers Score 10/10" (10-animal quiz):
+5446310   # Shah Jahan - lion (1)
+9116138   # Taryn Elliott - penguin (2)
+4962323   # Magda Ehlers - running giraffe (3)
+11760746  # ROMAN ODINTSOV - zebra (4)
+5739690   # Pat Whelen - kangaroo hopping (5)
+11727390  # Nicky Pe - flamingo flock (6)
+6200040   # Miraein - koala (7)
+18233941  # Cameron Gawn - sloth (8)
+35571097  # Brixiv - red panda on log (9)
+8838030   # Los Muertos Crew - axolotl (10)
+# screened & rejected: 20549798 flamingo necks only, 19741488 aerial tiny, 8796618 red panda silhouette, 18190739 meerkat tiny, 3206072 giraffe page unreadable
+# quiz animals used so far (don't repeat in next parts): lion penguin giraffe zebra kangaroo flamingo koala sloth red-panda axolotl

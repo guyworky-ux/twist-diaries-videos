@@ -1,3 +1,5 @@
 FiveDownRanks channel voice (fixed, chosen 2026-12-03): kokoro-onnx v1.0, voice am_puck, speed 1.12, lang en-us.
 Music: procedural 124 BPM Am-F-C-G (kick/clap/hats/bass/saw stabs), ducked to 25% under voice.
 Download tip: www.pexels.com blocked for curl; WebFetch the pexels video page and read the videos.pexels.com mp4 URL from the "Edit in Canva" link, then curl it (videos.pexels.com works).
+Quiz format B renderer (2026-12-03): Python PIL compositor piping to ffmpeg; video box y290-1250, list 2 cols below, countdown circle top-right, captions Anton; tip: ffmpeg mp4 url guess https://videos.pexels.com/video-files/<id>/<id>-hd_1920_1080_<fps>fps.mp4 works for many older clips; newer ones need the Canva link from the page.
+Loudnorm single pass overshoots peaks: normalize the wav first with loudnorm+alimiter, then mux.
