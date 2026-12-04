@@ -11,3 +11,5 @@ gods_story06.py = Gods06 Odin's eye (TINT set = sepia-tints grayscale engravings
 Capture tip 2: put only ONE navigate+JS+screenshot triple per browser_batch - several full-size screenshots in one batch exceed the device-bridge size limit.
 The channel's RSS feed (fetch('/feeds/videos.xml?channel_id=...') from a youtube.com tab) lists titles + publish times when the Shorts page renders blank.
 vidIQ free limit = 3 YouTube uploads per vidIQ account per Pacific day, shared with the other channel's task - the evening Gods run often hits it.
+gods_story07.py = Gods07 Isis poisons Ra for his secret name (all-image; s_names stacked labels, s_spell end list fades under outro). examples/isis_img = its images.
+Commons API from a thumb.wikimedia.org tab needs the full URL https://commons.wikimedia.org/w/api.php?origin=*&... (relative fetch fails there).
