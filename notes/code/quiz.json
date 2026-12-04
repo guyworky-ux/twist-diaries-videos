@@ -1,0 +1,13 @@
+{"part":"PART 2",
+ "rounds":[
+ {"id":"7378625","ss":2.0,"cx":0.55,"name":"TIGER","emoji":"🐯"},
+ {"id":"855538","ss":1.0,"cx":0.50,"name":"ELEPHANT","emoji":"🐘"},
+ {"id":"7131413","ss":0.0,"cx":0.40,"name":"OWL","emoji":"🦉"},
+ {"id":"6575129","ss":18.5,"cx":0.58,"name":"HIPPO","emoji":"🦛"},
+ {"id":"6738511","ss":1.5,"cx":0.36,"name":"PEACOCK","emoji":"🦚"},
+ {"id":"11122496","ss":10.0,"cx":0.34,"name":"MEERKAT","emoji":"🐾"},
+ {"id":"3191354","ss":3.0,"cx":0.25,"name":"CHAMELEON","emoji":"🦎"},
+ {"id":"10344350","ss":2.0,"cx":0.40,"name":"CAPYBARA","emoji":"🌿"},
+ {"id":"2402375","ss":18.0,"cx":0.42,"name":"ANTEATER","emoji":"🐜"},
+ {"id":"5669226","ss":2.5,"cx":0.55,"name":"TAPIR","emoji":"🤯"}
+ ]}
