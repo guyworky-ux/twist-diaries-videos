@@ -1,0 +1,190 @@
+{
+ "title": "Ranking The Biggest Splashes",
+ "title_emoji": "💦",
+ "part": "Part 3",
+ "cta": "Follow for Part 4",
+ "cta_emoji": "👉",
+ "scenes": [
+  {
+   "id": "18680289",
+   "rank": 0,
+   "ss": 1.4,
+   "dur": 1.3,
+   "label": "",
+   "emoji": "",
+   "flash": "",
+   "x": [
+    [
+     0,
+     0.6
+    ],
+    [
+     1.3,
+     0.58
+    ]
+   ],
+   "zoom": 1.0,
+   "cy": 0.5,
+   "key": []
+  },
+  {
+   "id": "7293929",
+   "rank": 5,
+   "ss": 1.6,
+   "dur": 4.6,
+   "label": "Wet Dunk",
+   "emoji": "🏀",
+   "flash": "SPLASH!",
+   "x": [
+    [
+     0,
+     0.58
+    ],
+    [
+     0.8,
+     0.45
+    ],
+    [
+     2.0,
+     0.48
+    ],
+    [
+     4.6,
+     0.5
+    ]
+   ],
+   "zoom": 1.0,
+   "cy": 0.5,
+   "key": [
+    "soaked",
+    "number",
+    "one"
+   ]
+  },
+  {
+   "id": "6629925",
+   "rank": 4,
+   "ss": 6.9,
+   "dur": 4.6,
+   "label": "Pool Bomb",
+   "emoji": "💥",
+   "flash": "BOOM!",
+   "x": [
+    [
+     0,
+     0.48
+    ],
+    [
+     1.2,
+     0.55
+    ],
+    [
+     4.6,
+     0.6
+    ]
+   ],
+   "zoom": 1.0,
+   "cy": 0.5,
+   "key": [
+    "explodes",
+    "Perfect"
+   ]
+  },
+  {
+   "id": "18074526",
+   "rank": 3,
+   "ss": 15.6,
+   "dur": 4.6,
+   "label": "Spray Wall",
+   "emoji": "🌊",
+   "flash": "WHOA!",
+   "x": [
+    [
+     0,
+     0.52
+    ],
+    [
+     2.4,
+     0.46
+    ],
+    [
+     4.6,
+     0.48
+    ]
+   ],
+   "zoom": 1.3,
+   "cy": 0.5,
+   "key": [
+    "spray",
+    "jet",
+    "ski"
+   ]
+  },
+  {
+   "id": "20770285",
+   "rank": 2,
+   "ss": 4.2,
+   "dur": 5.6,
+   "label": "Pond Meteor",
+   "emoji": "🔥",
+   "flash": "NO WAY!",
+   "x": [
+    [
+     0,
+     0.57
+    ],
+    [
+     3,
+     0.64
+    ],
+    [
+     5.6,
+     0.74
+    ]
+   ],
+   "zoom": 1.0,
+   "cy": 0.5,
+   "key": [
+    "meteor",
+    "full",
+    "speed"
+   ]
+  },
+  {
+   "id": "18680289",
+   "rank": 1,
+   "ss": 0.0,
+   "dur": 6.6,
+   "label": "WHALE FLOP",
+   "emoji": "🐋",
+   "flash": "INSANE!",
+   "x": [
+    [
+     0,
+     0.6
+    ],
+    [
+     3,
+     0.55
+    ],
+    [
+     4,
+     0.5
+    ],
+    [
+     6.6,
+     0.58
+    ]
+   ],
+   "zoom": 1.0,
+   "cy": 0.5,
+   "key": [
+    "whale",
+    "belly",
+    "flop",
+    "thirty"
+   ]
+  }
+ ],
+ "screen_title": "BIGGEST SPLASHES"
+}
