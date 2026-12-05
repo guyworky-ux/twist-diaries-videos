@@ -9,4 +9,5 @@ Loudness: loudnorm then volume+alimiter(limit 0.77) -> ~-14.6 LUFS / -1.4 dBTP.
 Quiz renderer saved 2026-12-04 PM: notes/code/render_quiz.py + audio_quiz.py + quiz.json + tts_quiz.py (run from work dir with clips/ and vo_*.wav). Layout: title y40, box y260-1160, list 2x5 from y1195 step 86, CTA y1650 (below list), countdown top-right of box, flash "ROUND n"/"IMPOSSIBLE", answer card yellow center. 42s.
 Audio loudness recipe: loudnorm=I=-13.2:TP=-1.5 then alimiter=limit=0.84:level=false -> -14.5 LUFS / -1.2 dBTP.
 vidIQ free upload limit = 3/day resetting at MIDNIGHT PACIFIC (10:00 Israel). vidIQ credits = 0 (renew 2026-12-27).
-PENDING (publish FIRST next run): 2026-12-04 PM quiz Part 2 draft postId 84e5aa94-94c4-47b1-ac0b-3f78e094c23b revision b3627ea3 (YouTube publicationId 82ea3395-78e2-4bf0-8c39-846fa5d51f90), file on main videos/FDR_2026-12-04_PM.mp4. Call vidiq_social_post_publish with these; then poll status; then report link in Hebrew. Remove this line after.
+base.py 2026-12-05: per-scene 'speed' (e.g. 0.5 = slow-mo, uses minterpolate blend) - great to stretch short payoffs (balloon pop, geyser) and cut boring tails.
+Search tip: WebSearch with allowed_domains ['pexels.com'] returns pexels video pages directly.

@@ -49,3 +49,11 @@
 5669226   # albert patten - tapir head in stall (10)
 # screened & rejected: 1171808 elephant leaves frame, 12340339 capybaras tiny, 12708760 owl (ok, spare), 5237188 tapir dark/tiny, 5237189 tapir dark (spare), 5692954 tiger lying, 6989257 tiger tiny, 7009754 chameleon pink (spare), 7638202 great grey owl (spare), 6738510 peacocks small, 3765258 lemurs tiny, 16922558 warthog blurry, 16610853 meerkat (spare)
 # quiz animals used so far: lion penguin giraffe zebra kangaroo flamingo koala sloth red-panda axolotl tiger elephant owl hippo peacock meerkat chameleon capybara anteater tapir
+# 2026-12-05 AM "Ranking The Biggest Splashes Part 4" (published https://www.youtube.com/shorts/ pending id):
+7293853   # Kindel Media - POV selfie cannonball into pool (#5)
+7293846   # Kindel Media - group of friends jumping into pool (#4)
+9667863   # cottonbro studio - water balloon popping slow-mo, portrait (#3, ss2.6 speed0.5)
+855333    # Pixabay - geyser eruption (#2, ss1.9 speed0.45)
+14142806  # Lies - big waves crashing on rocks, portrait (#1 ss20.6 + teaser ss1.0; 3 big bursts at 0.5-3, 10.5-14, 22-25)
+# screened & rejected: 4114692 tiny dive, 9872594 bikini closeups, 8686071 swimmer, 5667622 flood reflection, 2053565 small waves, 2711227 boat wake, 13906347 jeep distant, 30249413 mud slow, 5060937 POV dock, 3827624 lake flip distant, 4046784/4055907 tiny, 9974886 pier jump (ok spare), 5556148 thrown in pool weak splash, 7293928 pool play
+# Format A parts so far: Splash P1-P4 (P4 12-05), Flips P1, Highest Jumps P1/P2 -> next Splash = Part 5

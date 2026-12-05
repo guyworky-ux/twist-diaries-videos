@@ -17,7 +17,8 @@ for i,s in enumerate(c['scenes']):
         e=f"if(lt(t,{pts[k+1][0]}),{lin(pts[k],pts[k+1])},{e})"
     xe=f"min(max(({e})*{w}-{cw/2},0),{w-cw})"
     ye=f"min(max({s['cy']}*{h}-{ch/2},0),{h-ch})"
-    vf=f"setpts=PTS-STARTPTS,crop={int(cw)//2*2}:{int(ch)//2*2}:'{xe}':'{ye}',scale=1080:1920:flags=lanczos,fps=30,setsar=1"
+    sp=s.get("speed",1.0)
+    vf=f"setpts=(PTS-STARTPTS)/{sp},crop={int(cw)//2*2}:{int(ch)//2*2}:'{xe}':'{ye}',scale=1080:1920:flags=lanczos,"+("minterpolate=fps=30:mi_mode=blend," if sp<1 else "")+"fps=30,setsar=1"
     out=f"seg{i}.mp4"
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(s['ss']),'-i',src,'-t',str(s['dur']),'-an','-vf',vf,'-c:v','libx264','-crf','12','-preset','fast','-pix_fmt','yuv420p',out],check=True)
     parts.append(out)

@@ -1,14 +1,15 @@
 {
  "title": "Ranking The Biggest Splashes",
  "title_emoji": "💦",
- "part": "Part 3",
- "cta": "Follow for Part 4",
+ "part": "Part 4",
+ "cta": "Follow for Part 5",
  "cta_emoji": "👉",
+ "screen_title": "BIGGEST SPLASHES",
  "scenes": [
   {
-   "id": "18680289",
+   "id": "14142806",
    "rank": 0,
-   "ss": 1.4,
+   "ss": 1.0,
    "dur": 1.3,
    "label": "",
    "emoji": "",
@@ -16,11 +17,11 @@
    "x": [
     [
      0,
-     0.6
+     0.5
     ],
     [
      1.3,
-     0.58
+     0.5
     ]
    ],
    "zoom": 1.0,
@@ -28,163 +29,141 @@
    "key": []
   },
   {
-   "id": "7293929",
+   "id": "7293853",
    "rank": 5,
-   "ss": 1.6,
+   "ss": 2.6,
    "dur": 4.6,
-   "label": "Wet Dunk",
-   "emoji": "🏀",
-   "flash": "SPLASH!",
-   "x": [
-    [
-     0,
-     0.58
-    ],
-    [
-     0.8,
-     0.45
-    ],
-    [
-     2.0,
-     0.48
-    ],
-    [
-     4.6,
-     0.5
-    ]
-   ],
-   "zoom": 1.0,
-   "cy": 0.5,
-   "key": [
-    "soaked",
-    "number",
-    "one"
-   ]
-  },
-  {
-   "id": "6629925",
-   "rank": 4,
-   "ss": 6.9,
-   "dur": 4.6,
-   "label": "Pool Bomb",
-   "emoji": "💥",
-   "flash": "BOOM!",
-   "x": [
-    [
-     0,
-     0.48
-    ],
-    [
-     1.2,
-     0.55
-    ],
-    [
-     4.6,
-     0.6
-    ]
-   ],
-   "zoom": 1.0,
-   "cy": 0.5,
-   "key": [
-    "explodes",
-    "Perfect"
-   ]
-  },
-  {
-   "id": "18074526",
-   "rank": 3,
-   "ss": 15.6,
-   "dur": 4.6,
-   "label": "Spray Wall",
-   "emoji": "🌊",
+   "label": "Selfie Bomb",
+   "emoji": "🤳",
    "flash": "WHOA!",
    "x": [
     [
      0,
+     0.56
+    ],
+    [
+     2.5,
      0.52
     ],
     [
-     2.4,
-     0.46
-    ],
-    [
      4.6,
-     0.48
+     0.5
     ]
    ],
-   "zoom": 1.3,
+   "zoom": 1.0,
    "cy": 0.5,
    "key": [
-    "spray",
-    "jet",
-    "ski"
+    "swallowed",
+    "whole"
    ]
   },
   {
-   "id": "20770285",
+   "id": "7293846",
+   "rank": 4,
+   "ss": 2.6,
+   "dur": 4.6,
+   "label": "Squad Bomb",
+   "emoji": "💣",
+   "flash": "BOOM!",
+   "x": [
+    [
+     0,
+     0.42
+    ],
+    [
+     1.5,
+     0.3
+    ],
+    [
+     4.6,
+     0.28
+    ]
+   ],
+   "zoom": 1.25,
+   "cy": 0.6,
+   "key": [
+    "exploded",
+    "five"
+   ]
+  },
+  {
+   "id": "9667863",
+   "rank": 3,
+   "ss": 2.6,
+   "dur": 4.7,
+   "label": "Balloon Pop",
+   "emoji": "🎈",
+   "flash": "POP!",
+   "x": [
+    [
+     0,
+     0.5
+    ],
+    [
+     4.7,
+     0.5
+    ]
+   ],
+   "zoom": 1.2,
+   "cy": 0.38,
+   "key": [
+    "detonates",
+    "slow"
+   ],
+   "speed": 0.5
+  },
+  {
+   "id": "855333",
    "rank": 2,
-   "ss": 4.2,
-   "dur": 5.6,
-   "label": "Pond Meteor",
-   "emoji": "🔥",
+   "ss": 1.9,
+   "dur": 3.9,
+   "label": "Geyser Blast",
+   "emoji": "💨",
    "flash": "NO WAY!",
    "x": [
     [
      0,
-     0.57
+     0.5
     ],
     [
-     3,
-     0.64
-    ],
-    [
-     5.6,
-     0.74
+     4.1,
+     0.5
     ]
    ],
    "zoom": 1.0,
    "cy": 0.5,
    "key": [
-    "meteor",
-    "full",
-    "speed"
-   ]
+    "geyser",
+    "blast",
+    "sky"
+   ],
+   "speed": 0.45
   },
   {
-   "id": "18680289",
+   "id": "14142806",
    "rank": 1,
-   "ss": 0.0,
-   "dur": 6.6,
-   "label": "WHALE FLOP",
-   "emoji": "🐋",
+   "ss": 20.6,
+   "dur": 6.0,
+   "label": "OCEAN PUNCH",
+   "emoji": "🌊",
    "flash": "INSANE!",
    "x": [
     [
      0,
-     0.6
-    ],
-    [
-     3,
-     0.55
-    ],
-    [
-     4,
      0.5
     ],
     [
-     6.6,
-     0.58
+     6.0,
+     0.5
     ]
    ],
    "zoom": 1.0,
    "cy": 0.5,
    "key": [
-    "whale",
-    "belly",
-    "flop",
-    "thirty"
+    "ocean",
+    "punching",
+    "hard"
    ]
   }
- ],
- "screen_title": "BIGGEST SPLASHES"
+ ]
 }
