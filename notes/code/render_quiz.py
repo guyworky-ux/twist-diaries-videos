@@ -123,9 +123,9 @@ def overlay(t,fr):
 def clip_reader(i):
     r=R[i]; src=f"clips/{r['id']}.mp4"
     w,h=map(int,subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0',src]).decode().split(','))
-    ch=h; cw=int(ch*BW/BH)//2*2
+    z=r.get('zoom',1.0); ch=int(h/z)//2*2; cw=int(ch*BW/BH)//2*2
     if cw>w: cw=w//2*2; ch=int(cw*BH/BW)//2*2
-    x=int(min(max(r['cx']*w-cw/2,0),w-cw)); y=int((h-ch)/2)
+    x=int(min(max(r['cx']*w-cw/2,0),w-cw)); y=int(min(max(r.get('cy',0.5)*h-ch/2,0),h-ch))
     nfr=int(round(durs[i]*FPS))+2
     vf=f"crop={cw}:{ch}:{x}:{y},scale={BW}:{BH}:flags=lanczos,fps={FPS},eq=saturation=1.12:contrast=1.04"
     p=subprocess.Popen(['ffmpeg','-v','error','-ss',str(r['ss']),'-i',src,'-t',str(durs[i]+0.2),'-an','-vf',vf,'-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE)

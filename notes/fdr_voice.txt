@@ -11,3 +11,4 @@ Audio loudness recipe: loudnorm=I=-13.2:TP=-1.5 then alimiter=limit=0.84:level=f
 vidIQ free upload limit = 3/day resetting at MIDNIGHT PACIFIC (10:00 Israel). vidIQ credits = 0 (renew 2026-12-27).
 base.py 2026-12-05: per-scene 'speed' (e.g. 0.5 = slow-mo, uses minterpolate blend) - great to stretch short payoffs (balloon pop, geyser) and cut boring tails.
 Search tip: WebSearch with allowed_domains ['pexels.com'] returns pexels video pages directly.
+render_quiz.py 2026-12-05: per-round optional 'zoom' + 'cy' in quiz.json (for small subjects). Run from work dir with symlink code -> . ; vidIQ uploads: PM run used the 3rd upload of the day.

@@ -1,13 +1,13 @@
-{"part":"PART 2",
+{"part":"PART 3",
  "rounds":[
- {"id":"7378625","ss":2.0,"cx":0.55,"name":"TIGER","emoji":"🐯"},
- {"id":"855538","ss":1.0,"cx":0.50,"name":"ELEPHANT","emoji":"🐘"},
- {"id":"7131413","ss":0.0,"cx":0.40,"name":"OWL","emoji":"🦉"},
- {"id":"6575129","ss":18.5,"cx":0.58,"name":"HIPPO","emoji":"🦛"},
- {"id":"6738511","ss":1.5,"cx":0.36,"name":"PEACOCK","emoji":"🦚"},
- {"id":"11122496","ss":10.0,"cx":0.34,"name":"MEERKAT","emoji":"🐾"},
- {"id":"3191354","ss":3.0,"cx":0.25,"name":"CHAMELEON","emoji":"🦎"},
- {"id":"10344350","ss":2.0,"cx":0.40,"name":"CAPYBARA","emoji":"🌿"},
- {"id":"2402375","ss":18.0,"cx":0.42,"name":"ANTEATER","emoji":"🐜"},
- {"id":"5669226","ss":2.5,"cx":0.55,"name":"TAPIR","emoji":"🤯"}
+ {"id":"13039682","ss":5.0,"cx":0.47,"name":"PANDA","emoji":"🐼"},
+ {"id":"10041603","ss":4.0,"cx":0.40,"name":"PARROT","emoji":"🦜"},
+ {"id":"8502274","ss":8.0,"cx":0.45,"name":"GORILLA","emoji":"🦍"},
+ {"id":"6423036","ss":2.8,"cx":0.45,"name":"CROCODILE","emoji":"🐊"},
+ {"id":"855577","ss":9.5,"cx":0.40,"name":"POLAR BEAR","emoji":"🐻‍❄️"},
+ {"id":"8451567","ss":4.0,"cx":0.60,"name":"CHEETAH","emoji":"🐆"},
+ {"id":"2967998","ss":1.0,"cx":0.45,"name":"RHINO","emoji":"🦏"},
+ {"id":"2554522","ss":9.5,"cx":0.42,"name":"SEA OTTER","emoji":"🦦"},
+ {"id":"8376095","ss":6.0,"cx":0.45,"cy":0.71,"zoom":2.1,"name":"HEDGEHOG","emoji":"🦔"},
+ {"id":"857208","ss":2.0,"cx":0.50,"name":"PANGOLIN","emoji":"🤯"}
  ]}

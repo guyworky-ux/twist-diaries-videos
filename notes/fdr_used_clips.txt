@@ -57,3 +57,16 @@
 14142806  # Lies - big waves crashing on rocks, portrait (#1 ss20.6 + teaser ss1.0; 3 big bursts at 0.5-3, 10.5-14, 22-25)
 # screened & rejected: 4114692 tiny dive, 9872594 bikini closeups, 8686071 swimmer, 5667622 flood reflection, 2053565 small waves, 2711227 boat wake, 13906347 jeep distant, 30249413 mud slow, 5060937 POV dock, 3827624 lake flip distant, 4046784/4055907 tiny, 9974886 pier jump (ok spare), 5556148 thrown in pool weak splash, 7293928 pool play
 # Format A parts so far: Splash P1-P4 (P4 12-05), Flips P1, Highest Jumps P1/P2 -> next Splash = Part 5
+# 2026-12-05 PM "Only True Animal Lovers Score 10/10 Part 3" (quiz):
+13039682  # Edward Ng - panda eating bamboo (1)
+10041603  # Los Muertos Crew - macaw close-up (2)
+8502274   # Nicky Pe - gorilla facing camera (3)
+6423036   # Mohan Mx - crocodile jaws (4)
+855577    # Pixabay - polar bear over rock (5, ss9.5 cx0.40)
+8451567   # Nicky Pe - cheetah walking (6, cx0.60)
+2967998   # Gokhan Ergin Eryildir - rhino (7)
+2554522   # ? - sea otters floating (8)
+8376095   # Mark Bennis - hedgehog in grass (9, zoom 2.1 cy0.71)
+857208    # Pixabay? - pangolin rolling 720p (10)
+# screened & rejected: 8502226 gorilla side (ok spare), 7638388 cheetah close (ok spare), 7722577 macaw (ok spare), 7008043 otters tiny, 5968031 quokka hidden in grass
+# quiz animals used so far: lion penguin giraffe zebra kangaroo flamingo koala sloth red-panda axolotl tiger elephant owl hippo peacock meerkat chameleon capybara anteater tapir panda parrot gorilla crocodile polar-bear cheetah rhino sea-otter hedgehog pangolin
