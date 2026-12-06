@@ -1,0 +1,3 @@
+FC="[0:v][1:v]concat=n=2:v=1:a=0[v]"
+ffmpeg -v error -y -i intro_ov.mp4 -i video_ov.mp4 -filter_complex "[1:v]trim=start_frame=144,setpts=PTS-STARTPTS[m];[0:v][m]concat=n=2:v=1:a=0[v]" -map "[v]" -c:v libx264 -preset veryfast -b:v 1250k -pass 1 -passlogfile p2 -an -f null /dev/null && \
+ffmpeg -v error -y -i intro_ov.mp4 -i video_ov.mp4 -i mix_norm.wav -filter_complex "[1:v]trim=start_frame=144,setpts=PTS-STARTPTS[m];[0:v][m]concat=n=2:v=1:a=0[v]" -map "[v]" -map 2:a -c:v libx264 -preset veryfast -b:v 1250k -maxrate 2500k -bufsize 5000k -pass 2 -passlogfile p2 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart FDR_LONG_2026-12-06.mp4 && echo ENCODED

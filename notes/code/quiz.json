@@ -1,13 +1,13 @@
-{"part":"PART 3",
+{"part":"PART 4",
  "rounds":[
- {"id":"13039682","ss":5.0,"cx":0.47,"name":"PANDA","emoji":"🐼"},
- {"id":"10041603","ss":4.0,"cx":0.40,"name":"PARROT","emoji":"🦜"},
- {"id":"8502274","ss":8.0,"cx":0.45,"name":"GORILLA","emoji":"🦍"},
- {"id":"6423036","ss":2.8,"cx":0.45,"name":"CROCODILE","emoji":"🐊"},
- {"id":"855577","ss":9.5,"cx":0.40,"name":"POLAR BEAR","emoji":"🐻‍❄️"},
- {"id":"8451567","ss":4.0,"cx":0.60,"name":"CHEETAH","emoji":"🐆"},
- {"id":"2967998","ss":1.0,"cx":0.45,"name":"RHINO","emoji":"🦏"},
- {"id":"2554522","ss":9.5,"cx":0.42,"name":"SEA OTTER","emoji":"🦦"},
- {"id":"8376095","ss":6.0,"cx":0.45,"cy":0.71,"zoom":2.1,"name":"HEDGEHOG","emoji":"🦔"},
- {"id":"857208","ss":2.0,"cx":0.50,"name":"PANGOLIN","emoji":"🤯"}
+ {"id":"12532787","ss":9.0,"cx":0.5,"cy":0.55,"name":"FOX","emoji":"🦊"},
+ {"id":"855666","ss":2.0,"cx":0.36,"name":"CAMEL","emoji":"🐪"},
+ {"id":"1526909","ss":1.0,"cx":0.38,"name":"SEAL","emoji":"🦭"},
+ {"id":"10727436","ss":1.0,"cx":0.25,"name":"WOLF","emoji":"🐺"},
+ {"id":"855113","ss":5.0,"cx":0.42,"name":"BEAR","emoji":"🐻"},
+ {"id":"10839149","ss":5.0,"cx":0.5,"cy":0.4,"name":"OSTRICH","emoji":"🪶"},
+ {"id":"7037850","ss":2.0,"cx":0.28,"zoom":1.25,"cy":0.45,"name":"EAGLE","emoji":"🦅"},
+ {"id":"6877252","ss":5.0,"cx":0.45,"name":"MONKEY","emoji":"🐒"},
+ {"id":"5340061","ss":11.6,"cx":0.45,"name":"ARMADILLO","emoji":"🛡️"},
+ {"id":"5795038","ss":2.0,"cx":0.45,"cy":0.45,"zoom":1.3,"name":"MARA","emoji":"🤯"}
  ]}
