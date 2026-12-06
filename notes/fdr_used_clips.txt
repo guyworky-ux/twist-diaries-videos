@@ -109,3 +109,6 @@
 5795038   # Kaboompics - patagonian mara (10 IMPOSSIBLE)
 # spares: 13672301 wolf, 11005001 macaque portrait, 10517124 sea lions, 10895820 hooded bird; rejected 11035304 bear tiny, 9970849 just waves, 7321337 camel w/ person
 # quiz animals used so far: lion penguin giraffe zebra kangaroo flamingo koala sloth red-panda axolotl tiger elephant owl hippo peacock meerkat chameleon capybara anteater tapir panda parrot gorilla crocodile polar-bear cheetah rhino sea-otter hedgehog pangolin fox camel seal wolf bear ostrich eagle monkey armadillo mara
+# LONG published 2026-12-06 https://www.youtube.com/watch?v=w6fXWYaR2aM (thumbnail passed via thumbnailImageId 03540c65-538b-40b9-a985-290b1f0644cd - verify it shows)
+# PENDING: PM quiz Part 4 NOT published (3/day vidIQ limit used). Saved vidIQ draft postId 2b63c3d0-337f-47b4-8312-c68fd73ac2ae revision 2a737a60 (video uploadId e01c380c-cd61-44a4-adfb-8ec74a77dbad, file on main videos/FDR_2026-12-06_PM.mp4). NEXT RUN: publish this draft FIRST (vidiq_social_post_publish), then pin "Be honest - what did you score out of 10? 👇".
+# Upload budget: 3/day shared with Twist Diaries -> Sundays: long + Short + Twist = 3 only if the AM FDR Short is skipped... plan: on Sundays the AM run should still publish, so the PM quiz always slips to Monday AM; consider making the Sunday PM Short on Monday instead.
