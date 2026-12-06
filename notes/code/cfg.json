@@ -1,15 +1,15 @@
 {
  "title": "Ranking The Biggest Splashes",
  "title_emoji": "💦",
- "part": "Part 4",
- "cta": "Follow for Part 5",
+ "part": "Part 5",
+ "cta": "Follow for Part 6",
  "cta_emoji": "👉",
  "screen_title": "BIGGEST SPLASHES",
  "scenes": [
   {
-   "id": "14142806",
+   "id": "4929172",
    "rank": 0,
-   "ss": 1.0,
+   "ss": 1.6,
    "dur": 1.3,
    "label": "",
    "emoji": "",
@@ -29,20 +29,16 @@
    "key": []
   },
   {
-   "id": "7293853",
+   "id": "4805211",
    "rank": 5,
-   "ss": 2.6,
+   "ss": 0.7,
    "dur": 4.6,
-   "label": "Selfie Bomb",
-   "emoji": "🤳",
+   "label": "Soap Crown",
+   "emoji": "🧼",
    "flash": "WHOA!",
    "x": [
     [
      0,
-     0.56
-    ],
-    [
-     2.5,
      0.52
     ],
     [
@@ -53,99 +49,116 @@
    "zoom": 1.0,
    "cy": 0.5,
    "key": [
-    "swallowed",
-    "whole"
+    "crown",
+    "soap"
    ]
   },
   {
-   "id": "7293846",
+   "id": "6353513",
    "rank": 4,
+   "ss": 7.0,
+   "dur": 4.0,
+   "label": "Cliff Drop",
+   "emoji": "🪨",
+   "flash": "SPLASH!",
+   "x": [
+    [
+     0,
+     0.86
+    ],
+    [
+     1.4,
+     0.74
+    ],
+    [
+     2.3,
+     0.66
+    ],
+    [
+     4.0,
+     0.65
+    ]
+   ],
+   "zoom": 1.3,
+   "cy": 0.55,
+   "key": [
+    "highest",
+    "fired"
+   ]
+  },
+  {
+   "id": "4055909",
+   "rank": 3,
    "ss": 2.6,
-   "dur": 4.6,
-   "label": "Squad Bomb",
-   "emoji": "💣",
+   "dur": 5.7,
+   "label": "Jungle Bomb",
+   "emoji": "🌴",
    "flash": "BOOM!",
    "x": [
     [
      0,
-     0.42
+     0.55
     ],
     [
-     1.5,
-     0.3
+     0.6,
+     0.63
     ],
     [
-     4.6,
-     0.28
-    ]
-   ],
-   "zoom": 1.25,
-   "cy": 0.6,
-   "key": [
-    "exploded",
-    "five"
-   ]
-  },
-  {
-   "id": "9667863",
-   "rank": 3,
-   "ss": 2.6,
-   "dur": 4.7,
-   "label": "Balloon Pop",
-   "emoji": "🎈",
-   "flash": "POP!",
-   "x": [
-    [
-     0,
-     0.5
+     2.2,
+     0.7
     ],
     [
-     4.7,
-     0.5
-    ]
-   ],
-   "zoom": 1.2,
-   "cy": 0.38,
-   "key": [
-    "detonates",
-    "slow"
-   ],
-   "speed": 0.5
-  },
-  {
-   "id": "855333",
-   "rank": 2,
-   "ss": 1.9,
-   "dur": 3.9,
-   "label": "Geyser Blast",
-   "emoji": "💨",
-   "flash": "NO WAY!",
-   "x": [
-    [
-     0,
-     0.5
+     2.8,
+     0.72
     ],
     [
-     4.1,
-     0.5
+     3.6,
+     0.69
+    ],
+    [
+     5.7,
+     0.65
     ]
    ],
    "zoom": 1.0,
    "cy": 0.5,
    "key": [
-    "geyser",
-    "blast",
-    "sky"
-   ],
-   "speed": 0.45
+    "exploded",
+    "jungle"
+   ]
   },
   {
-   "id": "14142806",
-   "rank": 1,
-   "ss": 20.6,
-   "dur": 6.0,
-   "label": "OCEAN PUNCH",
+   "id": "18680290",
+   "rank": 2,
+   "ss": 4.8,
+   "dur": 4.4,
+   "label": "Wave Blast",
    "emoji": "🌊",
+   "flash": "NO WAY!",
+   "x": [
+    [
+     0,
+     0.62
+    ],
+    [
+     4.4,
+     0.56
+    ]
+   ],
+   "zoom": 1.0,
+   "cy": 0.5,
+   "key": [
+    "bomb",
+    "wave"
+   ]
+  },
+  {
+   "id": "4929172",
+   "rank": 1,
+   "ss": 0.3,
+   "dur": 6.6,
+   "label": "BUCKET DUMP",
+   "emoji": "🪣",
    "flash": "INSANE!",
    "x": [
     [
@@ -153,17 +166,18 @@
      0.5
     ],
     [
-     6.0,
+     6.6,
      0.5
     ]
    ],
    "zoom": 1.0,
    "cy": 0.5,
    "key": [
-    "ocean",
-    "punching",
-    "hard"
-   ]
+    "tsunami",
+    "giant",
+    "bucket"
+   ],
+   "speed": 0.7
   }
  ]
 }

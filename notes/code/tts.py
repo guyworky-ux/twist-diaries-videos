@@ -2,11 +2,11 @@ import soundfile as sf, json
 from kokoro_onnx import Kokoro
 k=Kokoro("kokoro-v1.0.onnx","voices-v1.0.bin")
 lines=["Wait for number one, trust me.",
-"He filmed his own cannonball, and the pool swallowed him whole.",
-"Five friends, one jump, and the whole pool exploded at once.",
-"One tiny pin, and this water balloon just detonates in slow motion.",
-"This geyser waited all day just to blast water into the sky.",
-"But nothing beats the ocean punching a rock this hard."]
+"This soap bar hit the water and built a whole crown.",
+"He picked the highest rock, and the lake fired right back.",
+"Jungle jump, perfect form, and the pool absolutely exploded around him.",
+"This ocean wave curled up and blew apart like a bomb.",
+"But nothing beats a giant bucket dumping a tsunami on everyone."]
 out=[]
 for i,l in enumerate(lines):
     s,sr=k.create(l,voice="am_puck",speed=1.12,lang="en-us")

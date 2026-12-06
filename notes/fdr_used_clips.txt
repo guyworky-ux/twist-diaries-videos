@@ -71,3 +71,11 @@
 # published https://www.youtube.com/shorts/ssLXMvFhiEM
 # screened & rejected: 8502226 gorilla side (ok spare), 7638388 cheetah close (ok spare), 7722577 macaw (ok spare), 7008043 otters tiny, 5968031 quokka hidden in grass
 # quiz animals used so far: lion penguin giraffe zebra kangaroo flamingo koala sloth red-panda axolotl tiger elephant owl hippo peacock meerkat chameleon capybara anteater tapir panda parrot gorilla crocodile polar-bear cheetah rhino sea-otter hedgehog pangolin
+# 2026-12-06 AM "Ranking The Biggest Splashes Part 5":
+4929172   # Denys Gromov - water park giant bucket dump, portrait (#1 ss0.3 speed0.75 + teaser ss1.6)
+18680290  # Eclipse Chasers - monster wave curl/blow-up slow-mo (#2 ss4.8, x0.62->0.56)
+4055909   # Taryn Elliott - forest jump into pool, big splash (#3 ss2.6; splash x~0.68)
+6353513   # Karelia Blum - cenote cliff jumps, flip + splash column (#4 ss7.0 zoom1.3 cy0.55; splash column at src 9.4-10.2 x~0.65)
+4805211   # Nithin PA - soap bar splash crown on green water, slow-mo (#5 ss0.7)
+# screened & rejected: 4812878 bucket pour weak, 3827674 tiny lake dive, 13096113 balloon underwater, 9667672 dark black-bg, 9667675 black-bg, 3095560 calm wave POV, 2873606 aerial whitewash, 13177212 waterslide calm
+# Format A parts so far: Splash P1-P5 (P5 12-06), Flips P1, Highest Jumps P1/P2 -> next Splash = Part 6
