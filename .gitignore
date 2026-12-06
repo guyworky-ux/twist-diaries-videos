@@ -1,0 +1,6 @@
+img/
+*.wav
+*.mp4
+timing.json
+cuts.json
+list.txt
