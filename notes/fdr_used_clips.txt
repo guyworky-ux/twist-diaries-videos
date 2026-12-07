@@ -110,5 +110,15 @@
 # spares: 13672301 wolf, 11005001 macaque portrait, 10517124 sea lions, 10895820 hooded bird; rejected 11035304 bear tiny, 9970849 just waves, 7321337 camel w/ person
 # quiz animals used so far: lion penguin giraffe zebra kangaroo flamingo koala sloth red-panda axolotl tiger elephant owl hippo peacock meerkat chameleon capybara anteater tapir panda parrot gorilla crocodile polar-bear cheetah rhino sea-otter hedgehog pangolin fox camel seal wolf bear ostrich eagle monkey armadillo mara
 # LONG published 2026-12-06 https://www.youtube.com/watch?v=w6fXWYaR2aM (thumbnail passed via thumbnailImageId 03540c65-538b-40b9-a985-290b1f0644cd - verify it shows)
-# PENDING: PM quiz Part 4 NOT published (3/day vidIQ limit used). Saved vidIQ draft postId 2b63c3d0-337f-47b4-8312-c68fd73ac2ae revision 2a737a60 (video uploadId e01c380c-cd61-44a4-adfb-8ec74a77dbad, file on main videos/FDR_2026-12-06_PM.mp4). NEXT RUN: publish this draft FIRST (vidiq_social_post_publish), then pin "Be honest - what did you score out of 10? 👇".
+# (PM quiz Part 4 was PENDING; published 2026-12-07 10:44 https://www.youtube.com/watch?v=zmUYNmN0cWw)
 # Upload budget: 3/day shared with Twist Diaries -> Sundays: long + Short + Twist = 3 only if the AM FDR Short is skipped... plan: on Sundays the AM run should still publish, so the PM quiz always slips to Monday AM; consider making the Sunday PM Short on Monday instead.
+# 2026-12-07 AM "Ranking The Biggest Splashes Part 6" (theme T2 neon, NEW narration style rule (a) + Blend1 voice):
+9974886   # two men jump off pier together (#5 ss3.5)
+2873484   # aerial surfer swallowed by wave (#4 ss2.2 pan 0.74->0.45)
+5968006   # wave blasting rock, spray wall (#3 ss4.6)
+10106523  # three dolphins synced jump in park pool (#2 ss4.7 speed0.75)
+5382544   # backflip off boat bow, close huge splash (#1 ss3.0 speed0.8 x0.64-0.68 then 0.45; teaser ss5.3) - was also in 12-06 long
+# screened & rejected 12-07: 13096112 balloon underwater, 2711221 aerial tube tiny, 5404543 calm beach waves, 13837984 silhouette boy tiny, 7318619 dive underwater, 8515881 red dress dive (ok spare)
+# Splash material on Pexels is running thin - next Format A: consider Craziest Flips Part 2 or Highest Jumps Part 3; Splash next = Part 7
+# published 2026-12-07 AM https://www.youtube.com/watch?v=sMrO-CHqGr0 (pinned text to post: "Hot take: the dolphins deserved #1. Agree? 👇")
+# Upload budget 2026-12-07: FDR used 2 (pending quiz P4 + Splash P6), 1 left for Twist Diaries -> today's 18:43 quiz Part 5 will be PENDING (build + draft, publish next run). Tuesday Twist uploads 2 -> Tuesday only 1 FDR slot.

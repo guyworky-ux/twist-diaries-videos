@@ -2,4 +2,4 @@
 T1 "classic": white title + yellow part, white list, yellow #1, red CTA (used up to 2026-12-06 AM)
 T2 "neon": cyan title, magenta #1, dark translucent list panel, cyan flash box with black text
 T3 "fire": orange-to-yellow title, white list on black stroke, red #1 badge box, yellow CTA with black text
-last used: T1
+last used: T2 (2026-12-07 AM)
