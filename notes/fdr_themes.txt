@@ -3,3 +3,4 @@ T1 "classic": white title + yellow part, white list, yellow #1, red CTA (used up
 T2 "neon": cyan title, magenta #1, dark translucent list panel, cyan flash box with black text
 T3 "fire": orange-to-yellow title, white list on black stroke, red #1 badge box, yellow CTA with black text
 last used: T2 (2026-12-07 AM)
+Format B quiz themes: P1-P4 navy bg/white flash/red CTA; P5 (2026-12-07) jungle-teal bg, green flash, purple CTA - rotate (next: e.g. sunset purple/orange). render_quiz.py now supports a "Fun fact:" in an answer line (captions it).

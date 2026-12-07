@@ -50,12 +50,17 @@ def chunks_for(text,t0,dur,maxw=3):
 CH=[]
 for i in range(len(R)): CH+=chunks_for(vo['q'][i]['text'],qst[i],vo['q'][i]['dur'])
 CH+=chunks_for(vo['e'][0]['text'],est,vo['e'][0]['dur'])
-KEY={'only','true','ten','easy','like','three!','impossible','score!','score','harder.','comment','ten.'}
+for i in range(len(R)):
+    at=vo['a'][i]['text']
+    if 'fact' in at.lower():
+        rest=at.split('.',1)[1].strip(); d0=vo['a'][i]['dur']; f0=d0*0.22
+        CH+=chunks_for(rest,ast[i]+f0,d0-f0)
+KEY={'hearts,','blue','blood!','fact:','only','true','ten','easy','like','three!','impossible','score!','score','harder.','comment','ten.'}
 def ol(d,xy,txt,font,fill,sw=8,anchor='la'):
     d.text(xy,txt,font=font,fill=fill,stroke_width=sw,stroke_fill='black',anchor=anchor)
 # ---- static background
 bg=Image.new('RGBA',(W,H)); g=np.linspace(0,1,H)[:,None]
-arr=np.zeros((H,W,4),np.uint8); arr[...,0]=(18+20*g); arr[...,1]=(22+10*g); arr[...,2]=(48+30*g); arr[...,3]=255
+arr=np.zeros((H,W,4),np.uint8); arr[...,0]=(8+10*g); arr[...,1]=(40+35*g); arr[...,2]=(38+20*g); arr[...,3]=255
 bg=Image.fromarray(arr,'RGBA'); d=ImageDraw.Draw(bg)
 # title
 a='ANIMAL QUIZ'; b=' '+C['part']; sz=104; f=anton(sz)
@@ -88,7 +93,7 @@ def overlay(t,fr):
         txt='IMPOSSIBLE' if ri==9 else f'ROUND {ri+1}'
         sc=1.0+0.25*max(0,(0.12-lt)/0.12); ff=anton(int(110*sc)); tw=d.textlength(txt,font=ff)
         bw,bh=tw+80,int(160*sc); cx,cy=W/2,BY0+BH*0.42
-        d.rounded_rectangle((cx-bw/2,cy-bh/2,cx+bw/2,cy+bh/2),radius=26,fill='white',outline='black',width=6)
+        d.rounded_rectangle((cx-bw/2,cy-bh/2,cx+bw/2,cy+bh/2),radius=26,fill='#18E39B' if ri<9 else 'white',outline='black',width=6)
         d.text((cx,cy),txt,font=ff,fill='#E8212E' if ri==9 else 'black',anchor='mm')
     # countdown
     cs=cds[ri]; rv=reveals[ri]
@@ -116,9 +121,9 @@ def overlay(t,fr):
                 col='#FFD400' if w.lower() in KEY else 'white'
                 ol(d,(x,BY0+BH-150),w.upper(),ff,col,9); x+=d.textlength(w.upper()+' ',font=ff)
     if t>=TOTAL-1.6:
-        txt='Follow for more quizzes'; ff=mont(54,800); tw=d.textlength(txt,font=ff); e=emoji('👉',58)
+        txt='Follow for Part 6'; ff=mont(54,800); tw=d.textlength(txt,font=ff); e=emoji('👉',58)
         bw=tw+e.width+90; x0=(W-bw)/2; y0=1650
-        d.rounded_rectangle((x0,y0,x0+bw,y0+108),radius=28,fill='#E8212E',outline='white',width=4)
+        d.rounded_rectangle((x0,y0,x0+bw,y0+108),radius=28,fill='#7B2FF7',outline='white',width=4)
         d.text((x0+40,y0+54),txt,font=ff,fill='white',anchor='lm'); fr.alpha_composite(e,(int(x0+40+tw+14),y0+25))
 def clip_reader(i):
     r=R[i]; src=f"clips/{r['id']}.mp4"

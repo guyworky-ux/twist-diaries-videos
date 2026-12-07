@@ -1,13 +1,13 @@
-{"part":"PART 4",
+{"part":"PART 5",
  "rounds":[
- {"id":"12532787","ss":9.0,"cx":0.5,"cy":0.55,"name":"FOX","emoji":"🦊"},
- {"id":"855666","ss":2.0,"cx":0.36,"name":"CAMEL","emoji":"🐪"},
- {"id":"1526909","ss":1.0,"cx":0.38,"name":"SEAL","emoji":"🦭"},
- {"id":"10727436","ss":1.0,"cx":0.25,"name":"WOLF","emoji":"🐺"},
- {"id":"855113","ss":5.0,"cx":0.42,"name":"BEAR","emoji":"🐻"},
- {"id":"10839149","ss":5.0,"cx":0.5,"cy":0.4,"name":"OSTRICH","emoji":"🪶"},
- {"id":"7037850","ss":2.0,"cx":0.28,"zoom":1.25,"cy":0.45,"name":"EAGLE","emoji":"🦅"},
- {"id":"6877252","ss":5.0,"cx":0.45,"name":"MONKEY","emoji":"🐒"},
- {"id":"5340061","ss":11.6,"cx":0.45,"name":"ARMADILLO","emoji":"🛡️"},
- {"id":"5795038","ss":2.0,"cx":0.45,"cy":0.45,"zoom":1.3,"name":"MARA","emoji":"🤯"}
+ {"id":"5290685","ss":0.0,"cx":0.45,"name":"RABBIT","emoji":"🐰"},
+ {"id":"6345117","ss":0.6,"cx":0.58,"cy":0.55,"zoom":1.6,"name":"DOLPHIN","emoji":"🐬"},
+ {"id":"1456895","ss":1.0,"cx":0.45,"name":"SQUIRREL","emoji":"🐿️"},
+ {"id":"854974","ss":0.0,"cx":0.5,"name":"FROG","emoji":"🐸"},
+ {"id":"2643661","ss":12.0,"cx":0.6,"cy":0.45,"name":"TURTLE","emoji":"🐢"},
+ {"id":"11296300","ss":4.0,"cx":0.5,"cy":0.45,"zoom":1.3,"name":"RACCOON","emoji":"🦝"},
+ {"id":"857157","ss":16.3,"cx":0.5,"cy":0.5,"zoom":1.1,"name":"OCTOPUS","emoji":"🐙"},
+ {"id":"13898921","ss":0.0,"cx":0.52,"cy":0.5,"zoom":1.1,"name":"TOUCAN","emoji":"🦜"},
+ {"id":"3765245","ss":8.0,"cx":0.55,"cy":0.55,"name":"LEMUR","emoji":"🐒"},
+ {"id":"19480253","ss":0.5,"cx":0.38,"cy":0.4,"zoom":1.5,"name":"TARSIER","emoji":"🤯"}
  ]}

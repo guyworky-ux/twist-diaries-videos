@@ -7,7 +7,7 @@ k=Kokoro("kokoro-v1.0.onnx","voices-v1.0.bin")
 Q=["Only true animal lovers can score ten out of ten. First one, easy mode.","Second one.","Third one.",
 "Like the video if you got the first three! Fourth one.","Number five.","Number six.","Seven, getting harder.",
 "Number eight.","Nine, almost there.","Ready for the impossible one? Comment your score! Number ten."]
-A=["Fox.","Camel.","Seal.","Wolf.","Bear.","Ostrich.","Eagle.","Monkey.","Armadillo.","Patagonian mara!"]
+A=["Rabbit.","Dolphin.","Squirrel.","Frog.","Turtle.","Raccoon.","Octopus. Fun fact: three hearts, and blue blood!","Toucan.","Lemur.","Tarsier!"]
 E=["Comment your score out of ten."]
 out={}
 for tag,L in (("q",Q),("a",A),("e",E)):
