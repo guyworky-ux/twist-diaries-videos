@@ -151,4 +151,5 @@
 855590    # frosty branches red berries ss10
 6989287   # sun over sea of clouds & peaks
 # screened & rejected 12-08: 6471944 green hummer too small/leaves frame (720p), 13423306 night lake too dark, 15747549 Andes drone dull, 2402369 silhouette feeder, 16469143/7964457 sunrise spares, 2895754/11374206 moon spares, 9714086 ok
-# DRAFT 2026-12-08 AM: postId e4f7669f-4dcb-45ab-83e8-062b60db53f2 rev e60c16e4 uploadId 482c8bc5-9c09-42b8-92d5-dfb0571112bc file fdr_hummingbird_20261208am.mp4 -> publish 10:43 (send_later)
+# DRAFT 2026-12-08 AM: postId e4f7669f-4dcb-45ab-83e8-062b60db53f2 rev e60c16e4 uploadId 482c8bc5-9c09-42b8-92d5-dfb0571112bc file fdr_hummingbird_20261208am.mp4 -> publish 10:43 (send_later) 
+# published 2026-12-08 10:45 https://www.youtube.com/watch?v=0_RTL9KNC-Y (pinned comment NOT posted - no browser in cloud run; text: "Would you rather eat 3x your weight every day… or \"die\" every night? 👇")
