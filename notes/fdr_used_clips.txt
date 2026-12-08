@@ -137,3 +137,18 @@
 # quiz animals used so far: lion penguin giraffe zebra kangaroo flamingo koala sloth red-panda axolotl tiger elephant owl hippo peacock meerkat chameleon capybara anteater tapir panda parrot gorilla crocodile polar-bear cheetah rhino sea-otter hedgehog pangolin fox camel seal wolf bear ostrich eagle monkey armadillo mara rabbit dolphin squirrel frog turtle raccoon octopus toucan lemur tarsier
 # published 2026-12-07 PM https://www.youtube.com/watch?v=9fqTiIoPYzo (vidIQ said 2 uploads left after it -> the daily count is per Pacific day; publish was NOT refused). Pinned text to post: "Be honest - what did you score out of 10? 👇"
 # next quiz = Part 6 (Tuesday PM). Next Format A (Tue AM): Craziest Flips Part 2 or Highest Jumps Part 3 (theme T1 or T3, not T2).
+# 2026-12-08 AM NEW FORMAT story #1 "This Bird Nearly Dies Every Night... On Purpose" (hummingbird torpor), 44.9s, theme S1 "ice": yellow keywords, red box on spoken word, ice-cyan/yellow/red info boxes, top progress bar
+11330552  # Anna's hummingbird magenta close-up (hook ss20.3, heart ss3.5/13.5)
+9714086   # fluffed wet hummingbird (cold grade) ss2/8/17.5
+2402370   # slow-mo hovering at feeder (ss3.6/10.6/15.5/0.2, speed .5-.55)
+6389401   # Costa's purple perched ss2.2 / ss14 frozen grade
+4414504   # feeders, hovering bird ss3.5 + perched ss0.8/14.5
+13710669  # Costa's on twig, flies off ~ss11.6
+854739    # moon through clouds
+10020737  # perched bird back view (dark grade)
+852369    # milky way over snowy peaks (720p) ss4.3
+10622156  # snow on leaves (vertical)
+855590    # frosty branches red berries ss10
+6989287   # sun over sea of clouds & peaks
+# screened & rejected 12-08: 6471944 green hummer too small/leaves frame (720p), 13423306 night lake too dark, 15747549 Andes drone dull, 2402369 silhouette feeder, 16469143/7964457 sunrise spares, 2895754/11374206 moon spares, 9714086 ok
+# DRAFT 2026-12-08 AM: postId e4f7669f-4dcb-45ab-83e8-062b60db53f2 rev e60c16e4 uploadId 482c8bc5-9c09-42b8-92d5-dfb0571112bc file fdr_hummingbird_20261208am.mp4 -> publish 10:43 (send_later)

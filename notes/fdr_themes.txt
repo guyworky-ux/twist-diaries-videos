@@ -4,3 +4,5 @@ T2 "neon": cyan title, magenta #1, dark translucent list panel, cyan flash box w
 T3 "fire": orange-to-yellow title, white list on black stroke, red #1 badge box, yellow CTA with black text
 last used: T2 (2026-12-07 AM)
 Format B quiz themes: P1-P4 navy bg/white flash/red CTA; P5 (2026-12-07) jungle-teal bg, green flash, purple CTA - rotate (next: e.g. sunset purple/orange). render_quiz.py now supports a "Fun fact:" in an answer line (captions it).
+STORY format themes (2026-12-08+): S1 "ice" (hummingbird): white captions, keywords yellow, spoken word on red rounded box, info boxes ice-cyan/yellow/red, yellow top progress bar. Next: vary (e.g. S2 "lava": orange keyword, black boxes, white progress bar).
+Story renderer = notes/code/story/ (lines.json -> tts.py -> words.py (word timings from pauses+syllables; no HF access for whisper) -> story.json shots [line,word,clip,ss,speed,x,y,zoom0,zoom1,grade] -> timeline.py -> build.py [shot idx..] -> audio_story.py -> overlay.py (graphics hard-coded per story: edit frame()) -> mux). ~3 min render on 2 CPUs.
