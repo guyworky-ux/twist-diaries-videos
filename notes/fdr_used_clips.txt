@@ -153,3 +153,18 @@
 # screened & rejected 12-08: 6471944 green hummer too small/leaves frame (720p), 13423306 night lake too dark, 15747549 Andes drone dull, 2402369 silhouette feeder, 16469143/7964457 sunrise spares, 2895754/11374206 moon spares, 9714086 ok
 # DRAFT 2026-12-08 AM: postId e4f7669f-4dcb-45ab-83e8-062b60db53f2 rev e60c16e4 uploadId 482c8bc5-9c09-42b8-92d5-dfb0571112bc file fdr_hummingbird_20261208am.mp4 -> publish 10:43 (send_later) 
 # published 2026-12-08 10:45 https://www.youtube.com/watch?v=0_RTL9KNC-Y (pinned comment NOT posted - no browser in cloud run; text: "Would you rather eat 3x your weight every day… or \"die\" every night? 👇")
+# 2026-12-08 PM story #2 "This Lake Took 17 Months to Fill… Lava Deleted It in 90 Minutes 🌋" (Kilauea water lake), 49.5s, theme S2 "lava"
+13438865  # night lava fountain (hook ss10.4, ss4, ss0.2 dark, ss11, end loop ss9.6)
+11598499  # turquoise steaming crater lake (Ijen-like) many crops
+13456698  # lava lake splash night (ss3, ss8, ss14)
+9882072   # day fissure + lava river aerial (ss1, ss15)
+17675069  # aerial lava river Iceland (dark)
+15184465  # forest crater lake through clouds (Green Lake stand-in ss10.6, ss13)
+9354645   # vertical steam vents valley
+4231736   # dark crater pit aerial (summit pit / lake gone)
+9354647   # vertical big steam fumarole
+30401545  # night fissure fountain + flow (ss0, ss13, ss5 'lava poured down')
+5307917   # orange-lit steam cloud at night (monster steam cloud)
+852419    # lava lake cracks glow (ss18); ss11-17 has a person silhouette - avoid
+# screened & unused 12-08 PM: 13302178 day crater eruption (good spare), 3192166 ash plume, 9354607/9354649 steam vents, 11423716 mud pots aerial, 1849430, 12236596 dull lake; 9721850 dl FAIL
+# DRAFT 2026-12-08 PM: postId de3e8feb-0582-48e5-b488-933d07349a1c rev 50d7debd uploadId e5650e25-aec2-442c-ae12-6d0dde5980e9 file fdr_kilauea_lake_20261208pm.mp4 -> publish 18:43 (send_later trig_012FDvS1JXURLAXS4zdtc9jm). Pinned text: "Steaming lake or lava lake — which would you rather see in person? 👇"
