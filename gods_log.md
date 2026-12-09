@@ -1,0 +1,16 @@
+# Twist Diaries - Gods log
+| # | Date | Title / myth | File | Link |
+|---|---|---|---|---|
+| Gods01 | 2026-11-29 | Zeus vs Typhon | Gods01.mp4 | (user upload) / https://www.youtube.com/watch?v=UVjkjZE0d0o |
+| Gods02 | 2026-11-30 | Prometheus' punishment | Gods02.mp4 | https://www.youtube.com/watch?v=B86ifiJFixg |
+| Gods03 | 2026-12-02 | Kronos swallows his children | Gods03.mp4 | https://www.youtube.com/watch?v=rIkd3rp2k2s |
+| Gods04 | 2026-12-02 | Pandora's jar / Erasmus | Gods04.mp4 | https://www.youtube.com/watch?v=qYEQKNmnkD8 |
+| Gods05 | 2026-12-03 | Loki, Sif's hair, Mjolnir's short handle | Gods05.mp4 | https://www.youtube.com/watch?v=ZzJ4BA5d1u0 |
+| Gods06 | 2026-12-04 | Odin's eye / runes | Gods06.mp4 | https://www.youtube.com/watch?v=9D51Ksz746g |
+| Gods07 | 2026-12-04 | Isis and Ra's secret name | Gods07.mp4 | https://www.youtube.com/watch?v=wb43LHur5F0 |
+| Gods08 | 2026-12-06 | Arachne vs Athena | Gods08.mp4 | https://www.youtube.com/watch?v=i6vEA6FCZhY |
+| Gods09 | 2026-12-07 | King Midas' golden touch | Gods09.mp4 | https://www.youtube.com/watch?v=i8Qt1fdP_ME |
+| Gods10 | 2026-12-08 | Thor dressed as a bride (Thrymskvida) | Gods10.mp4 | https://www.youtube.com/watch?v=hPpUvocNwVY |
+| Long01 | 2026-12-08 | Every Greek God Before Zeus Explained | Long01.mp4 | https://www.youtube.com/watch?v=mZca6k5VT-8 |
+| Gods11 | 2026-12-09 | Sisyphus chains Death (Thanatos), cheats the underworld, boulder; Odysseus twist | Gods11.mp4 | https://www.youtube.com/watch?v=WsO0WTv_ZGY |
+Next Short: Gods12. Next long: Long02 "The 12 Olympians - So Why Are There 13?" (Tue/Fri).
