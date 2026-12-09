@@ -189,3 +189,4 @@
 # screened & rejected 12-09: 854974 (used before), 19009246 frog hidden in algae, 8383784 no frog visible, 1590782 sea/houses, 6585587 blurry snow, 20529223 looks like a TOAD (avoid for frog), 854302 toad face (spare for toad story); dl FAIL 9722158, 5644053
 # DRAFT 2026-12-09 AM: postId afe629d3-29d3-46c1-bb12-1f24f0000254 rev da8f1958 publicationId 2ff66b5d-8c16-4183-a973-be6c5690048f uploadId f3c81b85-0942-4f0c-987d-6c603daeeab2 file fdr_frog_20261209am.mp4 (on main) -> publish 10:43. Pinned text: "Would you freeze for 7 months to skip winter? ❄️ or 🔥 👇"
 # Kilauea PENDING -> to publish 10:01 (after vidIQ reset 10:00)
+# published 2026-12-09 ~10:04 Kilauea https://www.youtube.com/watch?v=8BKSDXa1alw (pinned comment not posted - no browser; text: "Steaming lake or lava lake — which would you rather see in person? 👇"). vidIQ: 2 uploads left today after it.
