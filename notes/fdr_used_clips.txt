@@ -169,3 +169,23 @@
 # screened & unused 12-08 PM: 13302178 day crater eruption (good spare), 3192166 ash plume, 9354607/9354649 steam vents, 11423716 mud pots aerial, 1849430, 12236596 dull lake; 9721850 dl FAIL
 # DRAFT 2026-12-08 PM: postId de3e8feb-0582-48e5-b488-933d07349a1c rev 50d7debd uploadId e5650e25-aec2-442c-ae12-6d0dde5980e9 file fdr_kilauea_lake_20261208pm.mp4 -> publish 18:43 (send_later trig_012FDvS1JXURLAXS4zdtc9jm). Pinned text: "Steaming lake or lava lake — which would you rather see in person? 👇"
 # PENDING 2026-12-08 PM: publish refused 18:43 - vidIQ daily limit (3/day used; resets 2026-12-09 10:00 Israel). PUBLISH FIRST next run: postId de3e8feb-0582-48e5-b488-933d07349a1c rev 50d7debd publicationId d8152ed4-00fb-4556-8bfc-38debba817cd uploadId e5650e25-aec2-442c-ae12-6d0dde5980e9 file fdr_kilauea_lake_20261208pm.mp4 (kept on main). Pinned text: "Steaming lake or lava lake — which would you rather see in person? 👇". Note: Tuesday Twist Diaries used 2 uploads -> only 1 FDR slot on Tuesdays (AM used it).
+# 2026-12-09 AM story #3 "This Frog Dies Every Winter… Then Comes Back to Life 🐸❄️" (wood frog), 50.0s, theme S3 green/frost
+2422933   # brown common frog close-up (hero; frozen grade + fit band) ss1/8/5/12/4/15/2/16
+31198237  # green frog on leaf litter ss2/40/30 (4K, Engin Akyurt)
+10931440  # bare winter forest
+11279916  # snowy forest 60fps
+32880083  # vertical frog on rock in stream
+10728896  # vertical frozen icy bush/waterfall
+7127619   # vertical ice with bubbles (Baikal-like)
+4434219   # vertical ice shards on frozen lake
+3476229   # snowy forest path
+852376    # frozen shore timelapse (720p)
+29960564  # green frog in water 60fps (Petr Ganaj)
+32880082  # vertical frog in green pond (small, x.62 y.6)
+11354012  # snowmelt stream
+7122684   # icicle drip B&W (ss5.4 drop ~6.0)
+855631    # frog eyes above pond water
+3293556   # vertical tiny frog hopping on pavement
+# screened & rejected 12-09: 854974 (used before), 19009246 frog hidden in algae, 8383784 no frog visible, 1590782 sea/houses, 6585587 blurry snow, 20529223 looks like a TOAD (avoid for frog), 854302 toad face (spare for toad story); dl FAIL 9722158, 5644053
+# DRAFT 2026-12-09 AM: postId afe629d3-29d3-46c1-bb12-1f24f0000254 rev da8f1958 publicationId 2ff66b5d-8c16-4183-a973-be6c5690048f uploadId f3c81b85-0942-4f0c-987d-6c603daeeab2 file fdr_frog_20261209am.mp4 (on main) -> publish 10:43. Pinned text: "Would you freeze for 7 months to skip winter? ❄️ or 🔥 👇"
+# Kilauea PENDING -> to publish 10:01 (after vidIQ reset 10:00)
