@@ -191,3 +191,23 @@
 # Kilauea PENDING -> to publish 10:01 (after vidIQ reset 10:00)
 # published 2026-12-09 ~10:04 Kilauea https://www.youtube.com/watch?v=8BKSDXa1alw (pinned comment not posted - no browser; text: "Steaming lake or lava lake — which would you rather see in person? 👇"). vidIQ: 2 uploads left today after it.
 # published 2026-12-09 10:45 frog https://www.youtube.com/watch?v=aF19ig2PTl8 (pinned NOT posted - no browser; text: "Would you freeze for 7 months to skip winter? ❄️ or 🔥 👇"). vidIQ: 1 upload left today (for Twist Diaries) -> FDR PM run 16:13 will likely hit the limit unless Twist uses none; resets 10:00 Israel.
+# 2026-12-09 PM lightning/Catatumbo story - used:
+13422097  # vertical blue spider lightning (hook, ss7.2) + loop end
+9711025   # dark palm/trees night sky (dark shots)
+10651140  # timelapse thunderstorm over lake w/ towns (continuous flashes) - used x4
+2657691   # pink clouds + bolt next to roof (0.5-2.8)
+6185567   # night city timelapse with purple flashes (3.8-6.4)
+8223945   # palms silhouette, glowing storm clouds
+6190836   # daytime bolt over sea, visible 0.5-4.7
+5908584   # purple bolts behind trees (1.0, 3.0-3.5) - payoff
+17471485  # turquoise sea, small ship
+852433    # mountains + clouds timelapse (720p)
+11686252  # snowy peaks + clouds 3.3s
+5703392   # aerial five-masted tall ship on dark sea
+6256792   # lighthouse at night blinking (4K)
+6010311   # vertical two-masted ship at sea
+5388577   # vertical purple flash over trees (1.5-2.0)
+18851812  # dark night sky w/ red cloud flashes (dark shots)
+30124780  # aerial cracked dried riverbed (Asad Ansari)
+# screened & spare: 5324177 (sparse flashes), 5898221 (mostly black), 4752680 (horizontal bolt 2.0-2.5, dim), 18851812, 9894378/3842675/5116865 (day/fake colors), 5762590 lighthouse dusk; dl FAIL 8573157, 5358448, 2638063
+# DRAFT 2026-12-09 PM PENDING (daily vidIQ limit: 3 uploads already today): postId 1a8fae20-9a3e-43a7-aa0c-4cd1505df16f rev 222017f1 publicationId dc64cb35-ced6-448d-9324-dad4c65bcf17 uploadId 9de63928-a04b-467a-9b6e-4b2f2b0cedb9 file fdr_lightning_20261209pm.mp4 (on main). send_later in the 12-09 PM session publishes it 2026-12-10 10:03 Israel; next run: check vidiq_social_post_status first - if not completed, publish it (same postId+revision, idempotent). Pinned text: "Would you sleep under a sky like this? ⚡ or 😱 👇"
