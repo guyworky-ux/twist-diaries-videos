@@ -211,3 +211,23 @@
 30124780  # aerial cracked dried riverbed (Asad Ansari)
 # screened & spare: 5324177 (sparse flashes), 5898221 (mostly black), 4752680 (horizontal bolt 2.0-2.5, dim), 18851812, 9894378/3842675/5116865 (day/fake colors), 5762590 lighthouse dusk; dl FAIL 8573157, 5358448, 2638063
 # DRAFT 2026-12-09 PM PENDING (daily vidIQ limit: 3 uploads already today): postId 1a8fae20-9a3e-43a7-aa0c-4cd1505df16f rev 222017f1 publicationId dc64cb35-ced6-448d-9324-dad4c65bcf17 uploadId 9de63928-a04b-467a-9b6e-4b2f2b0cedb9 file fdr_lightning_20261209pm.mp4 (on main). send_later in the 12-09 PM session publishes it 2026-12-10 10:03 Israel; next run: check vidiq_social_post_status first - if not completed, publish it (same postId+revision, idempotent). Pinned text: "Would you sleep under a sky like this? ⚡ or 😱 👇"
+# 2026-12-10 AM mantis shrimp story - used:
+34724251  # peacock mantis top view (hook 0.0, front 3.0, side 6.2-8.4) JUN HO LEE - best
+35266540  # mantis frontal eyes teal (4.4)
+35266543  # mantis side teal (1.0, 3.8, 4.8)
+34385404  # mantis side teal (1.5, 4.3)
+34385407  # mantis frontal eyes teal (4.4-7.4)
+32997249  # small mantis blue reef (0.4, 12.3)
+8856782   # vertical mantis in aquarium/rock, dark bg (0.3, 5.0)
+854406    # bottle shattering slow-mo on black (glass smash) x2
+857131    # underwater bubbles teal (3.0)
+5647338   # vertical rising bubbles
+3116212   # bubbles over rocks (1.5)
+7874989   # big crab in aquarium
+12271148  # green human eye close-up
+5239422   # rainbow spectrum band + hand (fw 0.72)
+7298096   # brown iris close-up (6.1)
+4292903   # handheld barcode scanner warehouse (0.0, speed 0.7, x.33)
+# screened & spare: 10909699 tiny crab beach, 9332712 crab under rock, 9772513 broken mirror hands, 7297815/7299471 eyes, 7362811 courier scanning parcel, 5820391 neon rainbow; dl FAIL 3810395, 4731196
+# NOTE: CRF18 underwater footage = 118MB (>100MB GitHub limit) -> use -maxrate 10M -bufsize 20M (~63MB)
+# DRAFT 2026-12-10 AM: postId 6f089174-7a74-4853-8958-9d3632fa93c4 rev 3098cdec publicationId a5447032-a4fc-422f-9ea8-98e8c0390af2 uploadId 6dac4682-6eab-4560-91ea-62010356b181 file fdr_mantis_20261210am.mp4 (on main with lightning file) -> publish 10:43. Pinned: "Would you keep a mantis shrimp in your fish tank? 🦐 or 😱 👇"
