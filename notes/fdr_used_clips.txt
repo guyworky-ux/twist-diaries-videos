@@ -233,3 +233,22 @@
 # published 2026-12-10 10:04 lightning (Catatumbo) https://www.youtube.com/watch?v=_Zw8fUrAdHg via send_later of the 12-09 PM session (pinned NOT posted - no browser; text: "Would you sleep under a sky like this? ⚡ or 😱 👇"). vidIQ: 2 uploads left today after it. main now = README + fdr_mantis_20261210am.mp4 (pending AM draft).
 # (was draft) 2026-12-10 AM: postId 6f089174-7a74-4853-8958-9d3632fa93c4 rev 3098cdec publicationId a5447032-a4fc-422f-9ea8-98e8c0390af2 uploadId 6dac4682-6eab-4560-91ea-62010356b181 file fdr_mantis_20261210am.mp4 (on main with lightning file) -> publish 10:43. Pinned: "Would you keep a mantis shrimp in your fish tank? 🦐 or 😱 👇"
 # published 2026-12-10 10:45 mantis https://www.youtube.com/watch?v=AcvU0dPElpY (pinned NOT posted - no browser in cloud; text: "Would you keep a mantis shrimp in your fish tank? 🦐 or 😱 👇"). Lightning PENDING was published by the 12-09 session at ~10:03: https://www.youtube.com/watch?v=_Zw8fUrAdHg. vidIQ: 1 upload left today (resets 10:00 Israel) -> PM run may hit the limit if Twist Diaries uploads.
+# 2026-12-10 PM Lake Natron story - used:
+29897953  # flamingos taking off from lake (hook, slow-mo 0.6) Atif Dar
+7574279   # stone falcon carving eye (Egypt)
+7574281   # stone falcon carving (2nd take)
+9106724   # american flamingo close preening
+37530442  # aerial flamingo colony on green island (Sena)
+36899737  # aerial lake + islands + flamingos (Mahmut Yilmaz)
+13831147  # pink salt pans shore La Guajira (y 0.93 zoom 2)
+1858314   # photographer w/ long lens, back view
+3626972   # hands holding DSLR
+4148339   # bats silhouettes at dusk
+7575438   # mummy sarcophagus gold mask (fw 0.7, brighten)
+31264428  # drone flamingos flying low over lake (Adem Albayrak)
+15750162  # spotted hyena lying (vertical)
+2895786   # striped hyena walking, zoo pipe
+5862027   # flamingo necks in leaves
+14550667  # flamingos legs in water (y 0.42)
+# screened & spare: 5903751 far flamingo flock, 19741488 top-view flamingos green water, 20541921/10090611/855461/3435300/2878086 plain lakes, 1849430 steam fountain, 20466816 Uyuni mirror, 9910866 man w/ camera, 8294047 bats grey sky, 7566507 hieroglyph tablet; dl FAIL 11025492, 9721850, 25972470, 7346487
+# DRAFT 2026-12-10 PM: postId 113f42d9-6b87-4c49-8bf8-964075ef46f0 rev 1692eec1 publicationId 6f2b1893-76d6-46c6-b2c0-76014ed7cad4 uploadId 386316d2-17c5-4680-828f-74e33c557e22 file fdr_natron_20261210pm.mp4 (on main). Daily vidIQ uploads already 3 today (lightning 10:03, mantis 10:43, Twist Diaries 12:33) -> publish attempt 18:43; if refused = PENDING -> publish first after 10:00 2026-12-11. Pinned: "Would you dip a toe in Lake Natron? 🦩 or 😱 👇"
