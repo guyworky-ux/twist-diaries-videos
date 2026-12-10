@@ -13,4 +13,5 @@
 | Gods10 | 2026-12-08 | Thor dressed as a bride (Thrymskvida) | Gods10.mp4 | https://www.youtube.com/watch?v=hPpUvocNwVY |
 | Long01 | 2026-12-08 | Every Greek God Before Zeus Explained | Long01.mp4 | https://www.youtube.com/watch?v=mZca6k5VT-8 |
 | Gods11 | 2026-12-09 | Sisyphus chains Death (Thanatos), cheats the underworld, boulder; Odysseus twist | Gods11.mp4 | https://www.youtube.com/watch?v=WsO0WTv_ZGY |
-Next Short: Gods12. Next long: Long02 "The 12 Olympians - So Why Are There 13?" (Tue/Fri).
+| Gods12 | 2026-12-10 | Orpheus & Eurydice: Furies wept, looked back, head sang to Lesbos (oracle) | Gods12.mp4 | https://www.youtube.com/watch?v=yLyPUiz0uSQ |
+Next Short: Gods13. Next long: Long02 "The 12 Olympians - So Why Are There 13?" (Tue/Fri).
