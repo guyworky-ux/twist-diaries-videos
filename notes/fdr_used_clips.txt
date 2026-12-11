@@ -272,3 +272,24 @@
 # DRAFT 2026-12-11 AM: postId f7389fee-30f8-4896-aba7-14e9572e8c71 rev 50fc0934 publicationId dcd3d2d9-af64-4e36-ac90-fe483f81afaf uploadId 95eadc90-2be0-4131-9488-c1f91cd5d4e7 file fdr_sloth_20261211am.mp4 (on main with natron) -> publish 10:43 via send_later. Pinned: "Would you risk your life for a snack? 🦥 or 😱 👇"
 # published 2026-12-11 10:04 Lake Natron https://www.youtube.com/watch?v=yDIX_1u6XFU (held over from 12-10 PM by daily limit; pinned NOT posted - no browser; text: "Would you dip a toe in Lake Natron? 🦩 or 😱 👇"). vidIQ: 2 uploads left today after it. main keeps fdr_sloth_20261211am.mp4 (AM run).
 # published 2026-12-11: natron https://www.youtube.com/watch?v=yDIX_1u6XFU (by 12-10 session ~10:03); sloth 10:46 https://www.youtube.com/watch?v=oM6xZkIks4E. Pinned NOT posted (no browser in cloud): "Would you risk your life for a snack? 🦥 or 😱 👇". vidIQ: 1 upload left today (resets 10:00 Israel). main = README only.
+# 2026-12-11 PM Sahara dust story - used:
+31574274  # Amazon canopy + river bright (hook 3.5, end 0) Florian Delee
+35969886  # Amazon river aerial (10) MELQUIZEDEQUE ALMEIDA
+38141037  # vertical dust storm wall engulfing town (3, 8) Vikash Pareek
+31574276  # jungle river trees (3, 6; AVOID 11.5+ orange object) Florian Delee
+13166787  # rain on bamboo leaves (5, 15)
+3574631   # top-down muddy flood river (2)
+9379835   # dense canopy top-down (3, 15) dark -> grade lift
+10343918  # earth from space spinning (0)
+8295528   # blue earth from space ocean (12)
+26745835  # sand dune wind ripples (2, 22) Engin Akyurt
+13121064  # sand blown timelapse low angle (10) (40/60 murky)
+7490013   # dust wall horizon rocky desert (20, 40)
+32339980  # Amazon river aerial with houses (3) Nando Freitas
+7490014   # trucks in desert dust (3.6, 12)
+8110359   # jungle leaves with catkins (10)
+9936761   # drying lake aerial with pine slope (2, 14)
+26860371  # white dry lake bed + mountains (5, 30) Christian Lund
+8739082   # microscope diatom-like filaments (14, 112) turek
+# screened & spare: 17976655 brown aerial, 5157996 rainy river w/ rocks, 9379835 ok
+# PENDING 2026-12-11 PM (daily 3 uploads used: natron 10:03, sloth 10:43, Twist Diaries 12:57): postId e7106d98-57a3-4446-bece-07c941d94d70 rev d2b8cfb6 publicationId 25e77423-e1e9-464c-94f4-1d8456a301dd uploadId f0eae9ef-d6cc-4a62-a989-1ae6f511519d file fdr_dust_20261211pm.mp4 (on main). send_later (trig_018hF3TUyouLiDnGvh8wL2UX) publishes 2026-12-12 10:03 Israel; next run: check vidiq_social_post_status first, publish if not completed. Pinned: "Did you know the jungle runs on dust? ✅ or 🤯 👇"
