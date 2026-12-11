@@ -1,7 +1,7 @@
 # Long-form score: calm procedural pad + drone, whooshes on chapter cards, booms on reveals, ducked ~-24 dB under voice.
 import json, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, resample_poly
-from shots import SPECIAL
+from shots import SPECIAL, BOOMS
 SR = 48000
 def lp(x, f): return sosfilt(butter(2, f, 'low', fs=SR, output='sos'), x)
 def bp(x, a, b): return sosfilt(butter(2, [a, b], 'band', fs=SR, output='sos'), x)
@@ -35,7 +35,7 @@ def boom(amp=0.8):
 def add(x, at):
     s = max(0, int(at * SR)); e = min(n, s + len(x)); m[s:e] += x[:e - s]
 for c in CH: add(whoosh(), c["card"] - 0.2); add(boom(0.35), c["card"] + 0.1)
-for li in [43, 55, 97, 107]: add(boom(0.7), L[li]["start"])
+for li in BOOMS: add(boom(0.7), L[li]["start"])
 add(boom(0.6), 0.05)
 v, vsr = sf.read("voice.wav"); v = resample_poly(v, SR, vsr); v = np.pad(v, (0, max(0, n - len(v))))[:n]
 env = np.sqrt(np.abs(lp(v ** 2, 4))); env = env / (env.max() + 1e-9)

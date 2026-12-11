@@ -14,4 +14,6 @@
 | Long01 | 2026-12-08 | Every Greek God Before Zeus Explained | Long01.mp4 | https://www.youtube.com/watch?v=mZca6k5VT-8 |
 | Gods11 | 2026-12-09 | Sisyphus chains Death (Thanatos), cheats the underworld, boulder; Odysseus twist | Gods11.mp4 | https://www.youtube.com/watch?v=WsO0WTv_ZGY |
 | Gods12 | 2026-12-10 | Orpheus & Eurydice: Furies wept, looked back, head sang to Lesbos (oracle) | Gods12.mp4 | https://www.youtube.com/watch?v=yLyPUiz0uSQ |
-Next Short: Gods13. Next long: Long02 "The 12 Olympians - So Why Are There 13?" (Tue/Fri).
+| Long02 | 2026-12-11 | The 12 Olympian Gods - So Why Are There 13? (13:41, 14 chapters, Philip II twist) | Long02.mp4 | https://www.youtube.com/watch?v=oiQQIN6FHPs |
+| Gods13 | 2026-12-11 | The binding of Fenrir: Gleipnir's 6 impossible things, Tyr's hand, Ragnarok | Gods13.mp4 | draft - scheduled publish 2026-12-12 08:02 UTC (vidIQ daily limit) |
+Next Short: Gods14. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).
