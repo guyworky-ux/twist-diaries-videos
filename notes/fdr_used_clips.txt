@@ -253,3 +253,20 @@
 # screened & spare: 5903751 far flamingo flock, 19741488 top-view flamingos green water, 20541921/10090611/855461/3435300/2878086 plain lakes, 1849430 steam fountain, 20466816 Uyuni mirror, 9910866 man w/ camera, 8294047 bats grey sky, 7566507 hieroglyph tablet; dl FAIL 11025492, 9721850, 25972470, 7346487
 # DRAFT 2026-12-10 PM: postId 113f42d9-6b87-4c49-8bf8-964075ef46f0 rev 1692eec1 publicationId 6f2b1893-76d6-46c6-b2c0-76014ed7cad4 uploadId 386316d2-17c5-4680-828f-74e33c557e22 file fdr_natron_20261210pm.mp4 (on main). Daily vidIQ uploads already 3 today (lightning 10:03, mantis 10:43, Twist Diaries 12:33) -> publish attempt 18:43; if refused = PENDING -> publish first after 10:00 2026-12-11. Pinned: "Would you dip a toe in Lake Natron? 🦩 or 😱 👇"
 # 2026-12-10 18:43 publish REFUSED (vidIQ daily 3 uploads used; reset 08:00Z = 10:00 Israel). Lake Natron = PENDING: postId 113f42d9-6b87-4c49-8bf8-964075ef46f0 rev 1692eec1, file fdr_natron_20261210pm.mp4 kept on main. send_later in the 12-10 PM session publishes it 2026-12-11 10:03 Israel; next run: check vidiq_social_post_status first - if not completed, publish it first (idempotent). Pinned: "Would you dip a toe in Lake Natron? 🦩 or 😱 👇"
+# 2026-12-11 AM sloth story - used:
+36588980  # sloth upside-down face, greenish fur (hook 6.5, fur 15.5/17.5?, crazy 20.5) Crisbel Solano
+13899298  # sloth crawling on ground to tree base (0-6.5 used; AVOID 8.3+ : genitals visible)
+13899360  # three-toed sloth hanging face
+36618204  # sloth face + claws close (1, 8) Crisbel Solano
+36618206  # vertical sloth hanging in leaves (30, 58, 86) Crisbel Solano
+38758131  # sloth hidden in leaves (vertical) Crisbel Solano
+13899315  # sloth high in bare tree (14)
+30835589  # jaguar lying (vertical) Fotis Michalainas
+36618215  # vertical sloth mossy fur (0, 5, 15, 18) Crisbel Solano
+34846110  # mating wasp moths on leaf Malabika Borah
+4913137   # hummingbird hawk moth flying at flowers
+13899359  # sloth looking up, bare tree (4, 9.5)
+18233941  # two-toed sloth zoo hanging face
+# screened & spare: 3978611 skipper on flower, 33667556 bw moth (dull), 2491276 temperate forest aerial, 17976655 brown aerial, 2910043 hawk tiny (useless); dl FAIL 854283, 30835589 via page ok
+# NOTE: alimiter must use level=false (default auto-level pushed peak to 0 dBFS); filter: loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.82:level=false
+# DRAFT 2026-12-11 AM: postId f7389fee-30f8-4896-aba7-14e9572e8c71 rev 50fc0934 publicationId dcd3d2d9-af64-4e36-ac90-fe483f81afaf uploadId 95eadc90-2be0-4131-9488-c1f91cd5d4e7 file fdr_sloth_20261211am.mp4 (on main with natron) -> publish 10:43 via send_later. Pinned: "Would you risk your life for a snack? 🦥 or 😱 👇"
