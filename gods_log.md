@@ -16,4 +16,5 @@
 | Gods12 | 2026-12-10 | Orpheus & Eurydice: Furies wept, looked back, head sang to Lesbos (oracle) | Gods12.mp4 | https://www.youtube.com/watch?v=yLyPUiz0uSQ |
 | Long02 | 2026-12-11 | The 12 Olympian Gods - So Why Are There 13? (13:41, 14 chapters, Philip II twist) | Long02.mp4 | https://www.youtube.com/watch?v=oiQQIN6FHPs |
 | Gods13 | 2026-12-11 | The binding of Fenrir: Gleipnir's 6 impossible things, Tyr's hand, Ragnarok | Gods13.mp4 | https://www.youtube.com/watch?v=LtEvUVUo_SI (published 2026-12-12) |
-Next Short: Gods14. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).
+| Gods14 | 2026-12-12 | Metis swallowed by Zeus, Athena born from his head (Hephaestus axe), Metis stays inside Zeus | Gods14.mp4 | https://www.youtube.com/watch?v=6T0C6yC_EJM |
+Next Short: Gods15. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).

@@ -42,3 +42,9 @@ Thumbnail: push the JPG to main (thumbs/), vidiq_upload_image with the raw.githu
 gods_story13.py = Gods13 Fenrir/Gleipnir (s_six stacked numbered list on dark manuscript; TINT for B&W art). examples/fenrir_img. Capture: 800x600 viewport, overlay <img> with show(k,w,h,ox)/tile(y) -> 3 tiles (y 0,600,750) = 800x1350 vertical frame.
 Quota: the other channel's task uses 2 of the 3 daily vidIQ uploads (~08:03 and ~08:43 UTC), so Twist Diaries gets only 1 upload per Pacific day.
 Avoid: Frolich "Fenrir and Vidarr" (nude Vidarr), Ephesus engraving lower half (nude workman), Waterhouse Apollo & Daphne left half (crop to Apollo only), Klimt Pallas Athene lower-left (tiny nude figure).
+
+## 2026-12-12 (Gods14)
+gods_story14.py = Gods14 Metis swallowed / Athena born from Zeus's head (all-image; s_metis procedural title card; s_axe = "craziest part" card then Houasse axe crop with white flash). examples/athena_birth_img.
+CROP NOTE: foc()/F() assume crop width fraction = 1/z, which is only right when the image aspect matches the frame. For a LANDSCAPE image in a vertical frame use draw_img(cr,name,t,a,b,z0,z1,px0,px1,py0,py1) with px=(fx-c/2)/(1-c), c=(H_img*1080/1920/W_img)/z - otherwise the face drifts to the edge.
+st2.py = st.py with D for any session (glob *-suffix.jpg) and tiles at x:y; capture: show(k,w,h,ox,oy)+tile(x,y) overlay <img> on a commons tab, 800x600 viewport, overflow hidden -> 800x600 shots.
+Avoid: Louvre F32 amphora photo (blurry), Ingres Jupiter & Thetis below Zeus's chin (Thetis side-breast) - use only the top 800x600 tile.
