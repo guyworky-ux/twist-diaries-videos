@@ -15,5 +15,5 @@
 | Gods11 | 2026-12-09 | Sisyphus chains Death (Thanatos), cheats the underworld, boulder; Odysseus twist | Gods11.mp4 | https://www.youtube.com/watch?v=WsO0WTv_ZGY |
 | Gods12 | 2026-12-10 | Orpheus & Eurydice: Furies wept, looked back, head sang to Lesbos (oracle) | Gods12.mp4 | https://www.youtube.com/watch?v=yLyPUiz0uSQ |
 | Long02 | 2026-12-11 | The 12 Olympian Gods - So Why Are There 13? (13:41, 14 chapters, Philip II twist) | Long02.mp4 | https://www.youtube.com/watch?v=oiQQIN6FHPs |
-| Gods13 | 2026-12-11 | The binding of Fenrir: Gleipnir's 6 impossible things, Tyr's hand, Ragnarok | Gods13.mp4 | draft - scheduled publish 2026-12-12 08:02 UTC (vidIQ daily limit) |
+| Gods13 | 2026-12-11 | The binding of Fenrir: Gleipnir's 6 impossible things, Tyr's hand, Ragnarok | Gods13.mp4 | https://www.youtube.com/watch?v=LtEvUVUo_SI (published 2026-12-12) |
 Next Short: Gods14. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).
