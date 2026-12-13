@@ -17,4 +17,5 @@
 | Long02 | 2026-12-11 | The 12 Olympian Gods - So Why Are There 13? (13:41, 14 chapters, Philip II twist) | Long02.mp4 | https://www.youtube.com/watch?v=oiQQIN6FHPs |
 | Gods13 | 2026-12-11 | The binding of Fenrir: Gleipnir's 6 impossible things, Tyr's hand, Ragnarok | Gods13.mp4 | https://www.youtube.com/watch?v=LtEvUVUo_SI (published 2026-12-12) |
 | Gods14 | 2026-12-12 | Metis swallowed by Zeus, Athena born from his head (Hephaestus axe), Metis stays inside Zeus | Gods14.mp4 | https://www.youtube.com/watch?v=6T0C6yC_EJM |
-Next Short: Gods15. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).
+| Gods15 | 2026-12-13 | The death of Baldur: Frigg's oath, mistletoe, Loki + blind Hoder, Hel's condition, Thokk; twist = stones/metal "weep" coming out of frost (Snorri) | Gods15.mp4 | https://www.youtube.com/watch?v=IZg1XjIbZ8A |
+Next Short: Gods16. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).

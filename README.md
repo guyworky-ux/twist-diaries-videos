@@ -48,3 +48,8 @@ gods_story14.py = Gods14 Metis swallowed / Athena born from Zeus's head (all-ima
 CROP NOTE: foc()/F() assume crop width fraction = 1/z, which is only right when the image aspect matches the frame. For a LANDSCAPE image in a vertical frame use draw_img(cr,name,t,a,b,z0,z1,px0,px1,py0,py1) with px=(fx-c/2)/(1-c), c=(H_img*1080/1920/W_img)/z - otherwise the face drifts to the edge.
 st2.py = st.py with D for any session (glob *-suffix.jpg) and tiles at x:y; capture: show(k,w,h,ox,oy)+tile(x,y) overlay <img> on a commons tab, 800x600 viewport, overflow hidden -> 800x600 shots.
 Avoid: Louvre F32 amphora photo (blurry), Ingres Jupiter & Thetis below Zeus's chin (Thetis side-breast) - use only the top 800x600 tile.
+
+## 2026-12-13 (Gods15)
+gods_story15.py = Gods15 Death of Baldur. NEW G(name,t,a,b,fx0,fy0,z0,fx1,fy1,z1) = exact focus for ANY image aspect (replaces foc/F) + V() shot wrapper. eckp.jpg = Eckersberg padded at the bottom with a blurred mirrored band so the face near the bottom edge can be centred. examples/baldur_img.
+Capture: overlay <img> on a commons tab with show(k,w,h)+T(x,y), 800x600 viewport; preview candidates with a 3x2 object-fit grid first. Full-size image tiles must be scale 1 screenshots.
+Render time: ~70 s for a 60 s Short (2 workers). Set timing.json total to ~59.4 to keep the Short under 60 s.
