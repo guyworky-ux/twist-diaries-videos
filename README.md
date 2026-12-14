@@ -53,3 +53,9 @@ Avoid: Louvre F32 amphora photo (blurry), Ingres Jupiter & Thetis below Zeus's c
 gods_story15.py = Gods15 Death of Baldur. NEW G(name,t,a,b,fx0,fy0,z0,fx1,fy1,z1) = exact focus for ANY image aspect (replaces foc/F) + V() shot wrapper. eckp.jpg = Eckersberg padded at the bottom with a blurred mirrored band so the face near the bottom edge can be centred. examples/baldur_img.
 Capture: overlay <img> on a commons tab with show(k,w,h)+T(x,y), 800x600 viewport; preview candidates with a 3x2 object-fit grid first. Full-size image tiles must be scale 1 screenshots.
 Render time: ~70 s for a 60 s Short (2 workers). Set timing.json total to ~59.4 to keep the Short under 60 s.
+
+## 2026-12-14 (Gods16)
+gods_story16.py = Gods16 Tantalus feeds Pelops to the gods (card() black "craziest part/twist" helper, water() procedural rippling pool that can rise/drain, TANTALUS->TANTALIZE crossfade). examples/tantalus_img (taraval = Taraval Feast of Tantalus, Hermes+chains left, Zeus+baby Pelops centre; assereto = top 600 px only; langetti; demeter = De Morgan; map = Cotovicus 1619). Reused kronos zeus.jpg, long02 frieze.jpg, long02 k_hell.jpg.
+Capture: overlay <img> with show(k,w,h)/T(x,y) on a commons tab, 800x600 viewport, 4-6 scale-1 tiles per browser_batch, st2.py (D now this session's tool-results).
+Avoid: Krauss "Pélops ressuscité" engraving (nude), Kaselowsky Tantalus & Sisyphus (nude), "De val van Tantalus" (nude), Ribera-manner Tántalo (nude), Assereto lower half (loincloth/legs).
+Build: tts.py first (build.sh no longer runs TTS), then ./build.sh am_fenrir 1.0 out.mp4 (~90 s for a 56 s Short).

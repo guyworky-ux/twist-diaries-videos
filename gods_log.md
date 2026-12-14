@@ -18,4 +18,5 @@
 | Gods13 | 2026-12-11 | The binding of Fenrir: Gleipnir's 6 impossible things, Tyr's hand, Ragnarok | Gods13.mp4 | https://www.youtube.com/watch?v=LtEvUVUo_SI (published 2026-12-12) |
 | Gods14 | 2026-12-12 | Metis swallowed by Zeus, Athena born from his head (Hephaestus axe), Metis stays inside Zeus | Gods14.mp4 | https://www.youtube.com/watch?v=6T0C6yC_EJM |
 | Gods15 | 2026-12-13 | The death of Baldur: Frigg's oath, mistletoe, Loki + blind Hoder, Hel's condition, Thokk; twist = stones/metal "weep" coming out of frost (Snorri) | Gods15.mp4 | https://www.youtube.com/watch?v=IZg1XjIbZ8A |
-Next Short: Gods16. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).
+| Gods16 | 2026-12-14 | Tantalus serves his son Pelops to the gods; Demeter eats the shoulder, ivory shoulder; pool and fruit; twist = "tantalize" + Peloponnese | Gods16.mp4 | https://www.youtube.com/watch?v=oweVbAO0nnc |
+Next Short: Gods17. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).
