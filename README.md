@@ -59,3 +59,10 @@ gods_story16.py = Gods16 Tantalus feeds Pelops to the gods (card() black "crazie
 Capture: overlay <img> with show(k,w,h)/T(x,y) on a commons tab, 800x600 viewport, 4-6 scale-1 tiles per browser_batch, st2.py (D now this session's tool-results).
 Avoid: Krauss "Pélops ressuscité" engraving (nude), Kaselowsky Tantalus & Sisyphus (nude), "De val van Tantalus" (nude), Ribera-manner Tántalo (nude), Assereto lower half (loincloth/legs).
 Build: tts.py first (build.sh no longer runs TTS), then ./build.sh am_fenrir 1.0 out.mp4 (~90 s for a 56 s Short).
+
+## 2026-12-15 (Long03 + Gods17)
+gods_long03.py = Long03 "How Every Son of Zeus Died" (gods_long02 + "THE SONS OF ZEUS" fate board: Zeus box, 11 son boxes in 2 rows, current one glows, past ones show son-of-mother + red fate tag (STARS, TARTARUS, BATHTUB...); card "N / 11", last card "11 / 11 · THE FINAL TWIST"). shots_long03.py has SONS list. thumb03.py (flipped Reni pyre crop, 3 lines). examples/long03_img (Urania's Mirror ursa/gemini/perc = Sidney Hall plates, great PD constellation art; flax = Flaxman Sarpedon; icarus = Bruegel).
+Render: 13:10 video, 2 workers, ~22 min (slower while TTS/Short ran). 885 MB -> vidiq localFile upload fine. Thumbnail via GitHub raw URL -> vidiq_upload_image -> thumbnailImageId (then reset main).
+gods_story17.py = Gods17 Thor at Utgard-Loki (horn gauge horn(), procedural serpent() ring around a planet, water() falling tide). examples/thor_utgard_img (Doepler, E. Boyd Smith, Huard, Rackham, Aivazovsky, Bay of Fundy CC0).
+Capture: S(k,fx) helper sizes any image to 1350 px tall and centres fraction fx; tiles T(0,0),(0,600),(0,750). NEVER pass scale<1 to screenshots used as images (saved scaled).
+Avoid: Reni "Rape of Deianira" top half (bare breast) - use only lower tile (Nessus); Frolich "Thor and Elli" (nude-looking Thor); Cellini Perseus below the chest; Fontana dei Dioscuri (nude statues); Rijksmuseum "Odysseus in de onderwereld" print (nudes); Doré Minos lower-left souls (nudes); Urania's Mirror Hercules (bare buttocks) - only the Cerberus/branch tile.

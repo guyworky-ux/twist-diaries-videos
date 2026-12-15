@@ -19,4 +19,6 @@
 | Gods14 | 2026-12-12 | Metis swallowed by Zeus, Athena born from his head (Hephaestus axe), Metis stays inside Zeus | Gods14.mp4 | https://www.youtube.com/watch?v=6T0C6yC_EJM |
 | Gods15 | 2026-12-13 | The death of Baldur: Frigg's oath, mistletoe, Loki + blind Hoder, Hel's condition, Thokk; twist = stones/metal "weep" coming out of frost (Snorri) | Gods15.mp4 | https://www.youtube.com/watch?v=IZg1XjIbZ8A |
 | Gods16 | 2026-12-14 | Tantalus serves his son Pelops to the gods; Demeter eats the shoulder, ivory shoulder; pool and fruit; twist = "tantalize" + Peloponnese | Gods16.mp4 | https://www.youtube.com/watch?v=oweVbAO0nnc |
-Next Short: Gods17. Next long: Long03 "How Every Son of Zeus Died" (Tue/Fri).
+| Long03 | 2026-12-15 | How Every Son of Zeus Died (13:10, 11 chapters: Arcas, Tityos, Amphion & Zethus, Iasion, Minos, Judges, Perseus, Zagreus, Sarpedon, Heracles, Pollux) | Long03.mp4 | LONG03_URL |
+| Gods17 | 2026-12-15 | Thor at Utgard-Loki: horn / cat (Midgard Serpent) / Elli (Old Age); twist = horn in the ocean -> low tide (Prose Edda) | Gods17.mp4 | GODS17_URL |
+Next Short: Gods18. Next long: Long04 "The Titan War Explained (Titanomachy)" (Fri).
