@@ -66,3 +66,8 @@ Render: 13:10 video, 2 workers, ~22 min (slower while TTS/Short ran). 885 MB -> 
 gods_story17.py = Gods17 Thor at Utgard-Loki (horn gauge horn(), procedural serpent() ring around a planet, water() falling tide). examples/thor_utgard_img (Doepler, E. Boyd Smith, Huard, Rackham, Aivazovsky, Bay of Fundy CC0).
 Capture: S(k,fx) helper sizes any image to 1350 px tall and centres fraction fx; tiles T(0,0),(0,600),(0,750). NEVER pass scale<1 to screenshots used as images (saved scaled).
 Avoid: Reni "Rape of Deianira" top half (bare breast) - use only lower tile (Nessus); Frolich "Thor and Elli" (nude-looking Thor); Cellini Perseus below the chest; Fontana dei Dioscuri (nude statues); Rijksmuseum "Odysseus in de onderwereld" print (nudes); Doré Minos lower-left souls (nudes); Urania's Mirror Hercules (bare buttocks) - only the Cerberus/branch tile.
+
+## 2026-12-16 (Gods18)
+gods_story18.py = Gods18 Persephone & the pomegranate (snowfall(), petals(), desat() helpers; all-image). examples/persephone_img (Rossetti Proserpine = low-res source; Crane Fate of Persephone = flowers left / Hades right fx 0.73; Codrus kylix BM E82 Hades+Persephone; Rembrandt abduction; Reymond Ceres enamel; Bruegel Hunters in the Snow; Leighton Return of Persephone with Hermes; Eleusis Telesterion CC0). Reused long02 k_hell, k_zeusface.
+Capture: show(k,w,h)+T(x,y) overlay on a commons tab, 800x600 viewport, scale-1 tiles (a scale 0.3 batch had to be redone). Build ~96 s. Upload: localFile curl, published 1st Twist upload of the Pacific day (other channel used 1).
+Avoid: Hans von Aachen "Raub von Proserpina" (nude), Vergina "Hades abducting Persephone" fresco (bare torso), Eleusis votive relief with Triptolemos (nude youth).

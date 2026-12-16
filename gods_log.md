@@ -21,4 +21,5 @@
 | Gods16 | 2026-12-14 | Tantalus serves his son Pelops to the gods; Demeter eats the shoulder, ivory shoulder; pool and fruit; twist = "tantalize" + Peloponnese | Gods16.mp4 | https://www.youtube.com/watch?v=oweVbAO0nnc |
 | Long03 | 2026-12-15 | How Every Son of Zeus Died (13:10, 11 chapters: Arcas, Tityos, Amphion & Zethus, Iasion, Minos, Judges, Perseus, Zagreus, Sarpedon, Heracles, Pollux) | Long03.mp4 | https://www.youtube.com/watch?v=xG1SM53U0h8 |
 | Gods17 | 2026-12-15 | Thor at Utgard-Loki: horn / cat (Midgard Serpent) / Elli (Old Age); twist = horn in the ocean -> low tide (Prose Edda) | Gods17.mp4 | https://www.youtube.com/watch?v=9e9Keh50YFU |
-Next Short: Gods18. Next long: Long04 "The Titan War Explained (Titanomachy)" (Fri).
+| Gods18 | 2026-12-16 | Persephone & the pomegranate seeds: Hades abducts her, Demeter's famine, Hermes, food-of-the-dead rule, Ascalaphus -> screech owl (Ovid), winter/spring; twist = Eleusinian Mysteries ~2,000 years | Gods18.mp4 | https://www.youtube.com/watch?v=xptdEFFAjUM |
+Next Short: Gods19. Next long: Long04 "The Titan War Explained (Titanomachy)" (Fri).
