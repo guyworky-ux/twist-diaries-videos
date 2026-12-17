@@ -71,3 +71,8 @@ Avoid: Reni "Rape of Deianira" top half (bare breast) - use only lower tile (Nes
 gods_story18.py = Gods18 Persephone & the pomegranate (snowfall(), petals(), desat() helpers; all-image). examples/persephone_img (Rossetti Proserpine = low-res source; Crane Fate of Persephone = flowers left / Hades right fx 0.73; Codrus kylix BM E82 Hades+Persephone; Rembrandt abduction; Reymond Ceres enamel; Bruegel Hunters in the Snow; Leighton Return of Persephone with Hermes; Eleusis Telesterion CC0). Reused long02 k_hell, k_zeusface.
 Capture: show(k,w,h)+T(x,y) overlay on a commons tab, 800x600 viewport, scale-1 tiles (a scale 0.3 batch had to be redone). Build ~96 s. Upload: localFile curl, published 1st Twist upload of the Pacific day (other channel used 1).
 Avoid: Hans von Aachen "Raub von Proserpina" (nude), Vergina "Hades abducting Persephone" fresco (bare torso), Eleusis votive relief with Triptolemos (nude youth).
+
+## 2026-12-17 (Gods19)
+gods_story19.py = Gods19 Sekhmet & the red beer (Book of the Heavenly Cow). New helpers: redwater() rising blood-red pool, tint() multiply colour wash, drunk camera wobble (rotate) in s_drunk. examples/sekhmet_img (MET Sakhmet CC0, Tomb of Roy Ra, Nefertari Ra-Horakhty top only, Naville Hathor cow, Karnak Ptah-chapel Sekhmet, Munich GL 67 head (landscape 800x600 -> draw_fit), Turin beer jar CC0, Nile wheat field, Heavenly Cow KV62 (small, draw_fit), MET Hatshepsut CC0).
+Capture: S(k,fx,h) + T(x,y) overlay on a commons tab, 800x600 viewport, 3 scale-1 tiles (0,0)(0,600)(0,750) per vertical image, 2 images per browser_batch. Build ~2 min.
+Studio comments still 403 in the built-in browser (not signed in).
