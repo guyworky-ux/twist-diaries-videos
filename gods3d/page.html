@@ -1,0 +1,8 @@
+<!doctype html><html><body style="margin:0;background:#000"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as E from '/engine.js'; import {SCENES} from '/scenes.js';
+window.go=async(name,W,H,opt)=>{const st=new E.Stage(W,H,(opt&&opt.ms)??0);const sc=new E.THREE.Scene();const cam=new E.THREE.PerspectiveCamera(35,W/H,.05,1200);const x={sc,cam,st,W,H,v:H>W,opt:opt||{}};x.upd=await SCENES[name](x);
+ window.draw=(t,i)=>{E.U.time.value=t;st.flash=0;x.upd(t);sc.traverse(o=>o.userData.tick&&o.userData.tick(t));st.render(sc,cam,i)};
+ window.grab=(t,i,q)=>{draw(t,i);return st.r.domElement.toDataURL('image/jpeg',q||.93)};return Object.keys(SCENES).length};
+window.ready=1;
+</script></body></html>

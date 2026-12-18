@@ -23,4 +23,6 @@
 | Gods17 | 2026-12-15 | Thor at Utgard-Loki: horn / cat (Midgard Serpent) / Elli (Old Age); twist = horn in the ocean -> low tide (Prose Edda) | Gods17.mp4 | https://www.youtube.com/watch?v=9e9Keh50YFU |
 | Gods18 | 2026-12-16 | Persephone & the pomegranate seeds: Hades abducts her, Demeter's famine, Hermes, food-of-the-dead rule, Ascalaphus -> screech owl (Ovid), winter/spring; twist = Eleusinian Mysteries ~2,000 years | Gods18.mp4 | https://www.youtube.com/watch?v=xptdEFFAjUM |
 | Gods19 | 2026-12-17 | Sekhmet & the 7,000 jars of red beer: Ra sends his Eye (Hathor -> Sekhmet), beer dyed with red ochre floods the fields, she gets drunk and turns back into Hathor; twist = real Festival of Drunkenness + Hatshepsut's "porch of drunkenness" at the Temple of Mut (Book of the Heavenly Cow) | Gods19.mp4 | https://www.youtube.com/watch?v=up6ZSAUfWq0 |
-Next Short: Gods20. Next long: Long04 "The Titan War Explained (Titanomachy)" (Fri).
+| Long04 | 2026-12-18 | The Titan War Explained: Why Zeus Couldn't Win Alone (12:09, 15 chapters, first 3D long video; twist = Pindar: Zeus freed the Titans, except Atlas) | Long04.mp4 | https://www.youtube.com/watch?v=LpIYg_VUc7I |
+| Gods20 | 2026-12-18 | Atlas & the sky: Titan war, Heracles and the golden apples, cushion trick; Perseus/Medusa -> Atlas Mountains; twist = the atlas vertebra (FIRST 3D-STYLE SHORT) | Gods20.mp4 | https://www.youtube.com/watch?v=sjRtm57AHQE |
+Next Short: Gods21 (3D style, engine gods3d/). Next long: Long05 "Every Monster in Greek Mythology Explained" (Tue).
