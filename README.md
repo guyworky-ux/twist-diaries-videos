@@ -88,3 +88,11 @@ Short composer: gods3d_short.py <clipdir> <out.mp4> (needs script.json -> tts.py
 Long composer: gods_long04.py (= gods_long.py) + shots_long04.py: "@clip" = 3D clip with automatic variations on reuse (mirror/zoom/offset), other names = paintings; "two sides" war board. Only use paintings with a known licence.
 NEXT IDEAS: add new characters/scenes per myth (Norse, Egyptian: jackal/falcon heads, pyramids, desert), feet-on-ground walk cycles, facial expression targets (mpfb2 targets/expression), softer faces.
 Avoid: Dore "Dis" engraving (tartarus.jpg) - Satan eating a soul.
+
+## 2026-12-19 (Gods21, 3D) - Medusa / Asclepius
+New in gods3d/scenes.js: snakeObj() (dynamic writhing scaled snake, set(fn) per frame), snakeHair(g) (Medusa hair, up(t,grow)), Medusa(), Athena(), Asclepius(), rod() (staff + snake), shieldObj(), sword(), vial(0 poison|1 life), smoothShell() (robes are now a proper smooth tunic with gold neckline), moonTemple() set.
+New scenes: medusa (opt far), maiden, athena, curse (hair -> snakes at 0.75 s), statues, mirror (live Medusa reflection rendered into Perseus' shield; do NOT use opt alt), vials (opt f:l|r), gift, revive (dead man sits up 0.7-2.1 s), souls, smite (bolt at 0.55 s), apollo, ophiuchus, staff (opt close). perseus now holds the new snake head.
+jobs_gods21.py = shot table -> shots.json + low-res (jlo*) and final (j21*) job files: render low-res first (3 min for the whole Short), check a sheet, then final (~11 min with 2 workers). gods3d_short.py cuts() is now generic (IM = impact offsets per scene) and drops the big caption to y 1520 for 'mirror'.
+Setup fix: run `mkdir -p assets out` before bake_bodies.py.
+Never clone/replace shared body normals: shell geometries share body.nor, clone the attribute before computeVertexNormals (else NaN black bodies).
+Comments: Twist Diaries is reachable in the built-in browser via avatar > Switch account. Studio newest-first URL: .../comments/inbox?filter=[{"isDisabled":false,"isPinned":true,"name":"SORT_BY","value":"SORT_BY_NEWEST"}] (URL-encoded); screenshots there can be blank, get_page_text works.
