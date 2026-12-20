@@ -1,0 +1,5 @@
+# FiveDownRanks view milestones the user was already told about - once per video per step
+# video_id | step
+8cLqceECMoI | 3K
+8cLqceECMoI | 10K
+dH9SwybJdMo | 3K
