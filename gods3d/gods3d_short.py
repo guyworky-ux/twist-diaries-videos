@@ -41,6 +41,9 @@ def wrap(d,txt,f,mw):
     r=r+[c]
     if len(r)==2:
         ws=txt.split();best=min(range(1,len(ws)),key=lambda i:abs(f.getlength(' '.join(ws[:i]))-f.getlength(' '.join(ws[i:]))));r=[' '.join(ws[:best]),' '.join(ws[best:])]
+    if len(r)>2 and mw>400:
+        q=wrap(d,txt,f,mw-25)
+        if len(q)==len(r): return q
     return r
 cache={}
 def bigimg(i):
@@ -67,12 +70,13 @@ def overlay(fr,t):
         if b[0][0]-.03<=t<e-.03:
             im=bigimg(i);a=t-b[0][0]+.03;z=1+.16*max(0,1-a/.09)*(1) if a>=0 else 1
             if z!=1: im=im.resize((int(im.width*z),int(im.height*z)),Image.BILINEAR)
-            fr.paste(im,((W-im.width)//2,(1520 if [x for x in S if x[0]<=t][-1][2] in('atlas_wide','mirror') else 1285)-im.height//2),im);break
+            fr.paste(im,((W-im.width)//2,(1520 if [x for x in S if x[0]<=t][-1][2] in('atlas_wide','mirror','bath','ant') else 1285)-im.height//2),im);break
 def cuts():
     h=[[0.05,'boom']]
-    IM={'strike':.45,'petrify':.45,'perseus':.4,'curse':.75,'smite':.55}  # impact offsets (s into the scene)
+    IM={'strike':.45,'petrify':.45,'perseus':.4,'curse':.75,'smite':.55,'duel':.8,'prison':.45}  # impact offsets (s into the scene)
     for i,s in enumerate(S):
         if i and i%2==0:h.append([s[0],'whoosh'])
+        if s[2]=='bath' and i and S[i-1][2]=='bath':h+=[[s[0]+.5,'riser'],[s[0]+.55,'big']]
         if s[2] in IM and IM[s[2]]>=s[3]:h.append([s[0]+IM[s[2]]-s[3],'big' if s[2] in('smite','curse') else 'boom'])
         if s[2] in('smite','curse'):h.append([s[0]+IM[s[2]]-s[3],'riser'])
     h.append([S[-1][0],'boom']);json.dump(h,open('cuts.json','w'))

@@ -96,3 +96,10 @@ jobs_gods21.py = shot table -> shots.json + low-res (jlo*) and final (j21*) job 
 Setup fix: run `mkdir -p assets out` before bake_bodies.py.
 Never clone/replace shared body normals: shell geometries share body.nor, clone the attribute before computeVertexNormals (else NaN black bodies).
 Comments: Twist Diaries is reachable in the built-in browser via avatar > Switch account. Studio newest-first URL: .../comments/inbox?filter=[{"isDisabled":false,"isPinned":true,"name":"SORT_BY","value":"SORT_BY_NEWEST"}] (URL-encoded); screenshots there can be blank, get_page_text works.
+
+## 2026-12-20 (Gods22, 3D) - Icarus / Daedalus / Labyrinth
+New in gods3d/scenes.js: wings(g,{span,rows}) (3 feather rows; up(flap,dihedral,t,meltStart,reveal): feathers detach after meltStart or grow in with reveal), featherFall(), sunObj(), skySea() set, FLY(flap) pose + pin(g,x,y,z) (pins a bone to a point for flying bodies), brickM() brick walls, corridor() labyrinth corridor set with torches, mazeSet() (23x23 maze, MZ grid), crownObj(), ball() yarn, threadM() glowing thread, shellObj(r,{glass}) spiral seashell, antObj(), table() set, bathSet(). Characters: Minos, Daedalus, Icarus, Theseus, Minotaur (bull head = SDF hull).
+New scenes: icarus_sun (opt hook|melt|far), fly_pair, icarus_fall, maze, takeoff, yarn, minotaur, ariadne, thread_walk (opt out), duel, minos (opt stand | shell:1|2), prison (gate drops at 0.45 s), workshop, shell, ant (opt close), daedalus (opt model = maze model), bath (opt pour), crown.
+jobs_gods22.py = shot table. Low-res preview 3.5 min, final ~15 min with 2 workers. Big captions go to y 1520 for atlas_wide/mirror/bath/ant.
+Watch out: walk() pushes a leg through the kilt of the titan body when seen from the front (looks bad) - use P.hero stance for front shots of big bodies. A point light behind glass washes out small objects.
+Upload: localFile curl to storage.googleapis.com works (own 2-line resumable script).

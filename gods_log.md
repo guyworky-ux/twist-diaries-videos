@@ -26,5 +26,7 @@
 | Long04 | 2026-12-18 | The Titan War Explained: Why Zeus Couldn't Win Alone (12:09, 15 chapters, first 3D long video; twist = Pindar: Zeus freed the Titans, except Atlas) | Long04.mp4 | https://www.youtube.com/watch?v=LpIYg_VUc7I |
 | Gods20 | 2026-12-18 | Atlas & the sky: Titan war, Heracles and the golden apples, cushion trick; Perseus/Medusa -> Atlas Mountains; twist = the atlas vertebra (FIRST 3D-STYLE SHORT) | Gods20.mp4 | https://www.youtube.com/watch?v=sjRtm57AHQE |
 | Gods21 | 2026-12-19 | Medusa's blood: left side = poison, right side = life; Athena gives it to Asclepius, he raises the dead, Hades complains, Zeus kills him -> constellation Ophiuchus; twist = Rod of Asclepius is still the symbol of medicine (3D) | Gods21.mp4 | https://www.youtube.com/watch?v=f6zRBvX0zQs |
-Next Short: Gods22 (3D style, engine gods3d/). Next long: Long05 "Every Monster in Greek Mythology Explained" (Tue 2026-12-22).
-Happy messages sent (video / step): none yet (2026-12-19: best = 1,601 views, Gods13; Gods20 = 1,391 in 22 h).
+| Gods22 | 2026-12-20 | Icarus & the ball of thread: Daedalus builds the Labyrinth, tells Ariadne the thread trick, Theseus kills the Minotaur, Minos locks up Daedalus + Icarus, wings, the fall; Minos hunts Daedalus with a seashell, the ant and the thread; twist = boiling bath, one thread killed Icarus, another killed the king (3D) | Gods22.mp4 | https://www.youtube.com/watch?v=gWjms3_6avs |
+Next Short: Gods23 (3D style, engine gods3d/). Next long: Long05 "Every Monster in Greek Mythology Explained" (Tue 2026-12-22) - reuse the Minotaur + Medusa.
+Happy messages sent (video / step): none yet (2026-12-20 ~16:00 Israel: best = Gods20 1,698; Gods13 1,604; Gods14 1,586; Gods21 = 1,303 in 27 h).
+Note: on 2026-12-20 a personal filter-game Short (title = the date, 1m_vw5blVsk) was uploaded to this channel by someone else than this task, 927 views in 4 h. Not a Gods video, not touched.
