@@ -1,0 +1,7 @@
+# FiveDownRanks format test log (format | streamer | theme | pool | source | hour | length | views24h | views72h | stayed% | avg%viewed | link)
+# Studio snapshot 2026-12-21 16:45: Panicking (12-18 mixed, 1:09) 4,078 | Viral Ranked by VIEWS (12-19 B 18:43, 0:59) 36,907 | RDJ (12-19 22:00, 1:00) 11,497 | Jynxzi Crashing Out (12-20 A 18:43, 0:57) 1,554 | Viral Part 2 (12-20 B 22:00, 0:59) 1,057
+B | Kai Cenat + Tyla, Druski, Kevin Hart | celebrities who humbled Kai | all-time legendary | Twitch | 2026-12-21 18:43 | 32.5s | ? | ? | ? | ? | postId 5fa0dea6-eeeb-41f3-a42d-03b8d79def98
+  why: B instead of C2 (user's Tory Lanez request) because that freestyle has a beat under all of it (copyright rule). Celebrity theme because RDJ/Kevin Hart videos are our top performers.
+  QA gate: opens on Kai's face as Tyla says "but we're friends", every rank is a famous face in a clear 5-12s moment, and the Tyla friendzone payoff is saved for last, so you stay to see it land.
+C | Jynxzi + CaseOh | fan mail gifts (socks+Vegemite, smelly package, bucket of lard) | all-time | Twitch | 2026-12-21 22:00 | 42.7s | ? | ? | ? | ? | postId 399f3616-0438-400f-a217-da6bb2ffd3b2
+  QA gate: opens on the LARD bucket reveal, each gift is weirder than the last, and you wait to see what's in CaseOh's giant bucket.
