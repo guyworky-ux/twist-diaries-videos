@@ -103,3 +103,9 @@ New scenes: icarus_sun (opt hook|melt|far), fly_pair, icarus_fall, maze, takeoff
 jobs_gods22.py = shot table. Low-res preview 3.5 min, final ~15 min with 2 workers. Big captions go to y 1520 for atlas_wide/mirror/bath/ant.
 Watch out: walk() pushes a leg through the kilt of the titan body when seen from the front (looks bad) - use P.hero stance for front shots of big bodies. A point light behind glass washes out small objects.
 Upload: localFile curl to storage.googleapis.com works (own 2-line resumable script).
+
+## 2026-12-21 (Gods23, 3D) - Achilles' heel
+New in gods3d/scenes.js: Achilles() (glowing gold-fresnel skin = invulnerable, gold cuirass + helmet), Paris(), Hector(), bowObj() (hold with rot [0,0,0], bow plane faces forward), arrowObj(glow) (glow trail cone), burst() additive impact sphere (keep small!), shieldOn(g), POSE_A (shield+spear stance), riverSet().
+New scenes: achilles (opt hook|bounce|far: spears/arrows bounce off with flashes), thetis (opt solo | dip | rise | glow | heel (+spot = red pulse); baby = hero body x0.3 hung upside down from Thetis' hand, positioned each frame from g.wp('hand_r'); heel/glow cameras are computed from the hand), troy (walls + towers + torches, Achilles walking away), hector (duel), paris (bow shot from a wall, release 1.05 s), arrow_heel (glowing arrow hits the heel at 0.7 s), achilles_fall, scroll (parchment unrolls; opt roman = gold laurel), tendon (marble statue, glowing Achilles-tendon tube revealed 1.2-2.4 s; opt close).
+Composer IM now includes hector .85, arrow_heel .7, paris 1.05. Render 25 shots 1080x1920 ~22 min with 2 workers; compose 3.5 min. Comments: Studio needs avatar > Switch account > Twist Diaries first (403 "Oops" otherwise); get_page_text is empty at first, read document.body.innerText after 5 s.
+Upload: vidiq_video_upload localFile (88 MB) works directly, no GitHub needed.
