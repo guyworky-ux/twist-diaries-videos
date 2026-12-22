@@ -6,3 +6,19 @@ Twitch/Kick clips found: Adin's Twitch clips still exist (channel banned 2023 bu
 Short (C2) 2026-12-21: NOT made -> format B at 18:43 instead.
 Note: Tory Lanez was convicted in 2022 for shooting Megan Thee Stallion (in prison) - brand risk for a video built around him.
 LONG VIDEO PLAN (Wed 2026-12-23 22:00, 16:9, 6-12 min): "Adin Ross x Rappers: The Moments Everyone Remembers" - not Tory-only. Candidate Twitch clips (adinross, range=all): Lil Uzi tries to entertain chat (179K), UZI dyes my hair blue (78K), UZI says xQc better than Adin (115K), Kanye throws mic (158K, REJECT: Donda music + footage), Adin address Fredo (321K), Tory "boy spittin" (5K, only with beat muted/ <2s), + Kai Cenat rapper moments (Kai x Ye 146K, Denzel freestyle 236K, Lil Baby 63K, Drake calls Kai 91K). Each chapter: 1-3 sentence original narration (Kokoro am_michael; NOTE kokoro failed to install on 2026-12-21 because spacy did not build on Python 3.13 -> try `pip install kokoro --no-deps` + misaki/espeak, or another free TTS) + chapter card. Needs 2026-12-22 run to download/screen ~15 clips and fact-check dates.
+## 2026-12-22 update (planning run)
+TTS FIXED (Python 3.13): pip install --break-system-packages kokoro --no-deps; pip install misaki loguru transformers huggingface_hub num2words phonemizer-fork espeakng-loader; pip install torch --index-url https://download.pytorch.org/whl/cpu; pip install --only-binary=:all: spacy (3.8.x wheel exists now). Then KPipeline(lang_code='a') voice am_michael works (tested).
+DIRECTION CHANGE for the 12-23 long video: Tory/Adin-only does not work (Tory clip has a beat throughout; Adin x Uzi clips are full of swears/slurs; Kanye clip = music video). Celebrity-on-stream videos are our proven winners (Celebs Humbled Kai 25K in <1 day, Viral by VIEWS 40K, RDJ 11.8K). So the long video = same IDEA as the reference (a famous guest doing something legendary live on a streamer's stream), widened:
+ Title idea: "When Celebrities Pull Up on Streamers: The Moments Everyone Remembers" (16:9, 7-9 min).
+ Chapters (unused Twitch/Kick clips, all screened 2026-12-22 unless marked):
+  1 Kai x Tom Holland gives Kai the Iron Man glove, Avengers stream Dec 2026 (THUMB 221K + THUMB 2)  [mild, use as opener context]
+  2 Kai x Kevin Feige (Marvel president) pulls up (50K, 60s talk) - short excerpt
+  3 Kai x John Cena x Fanum try the "not a Big Mac" (543K, 60s)
+  4 Kai x LeBron James calls into the show (221K) + LeBron 23 reveal (400K, crowded, check)
+  5 Kai ice bucket challenge nominated by MrBeast (165K) - bleep 2 swears
+  6 Adin Ross x Lil Uzi Vert dyes Adin's hair blue (78K) / tries to entertain chat (179K)  - heavy bleeping, check slurs
+  7 IShowSpeed: the whole of Kenya shows up (57K) + crowd swallows him (41K) [reuse allowed only if it counts as this video's Short; else use Speed meets tallest person in Africa / Peter & Lois]
+  8 Kai x Travis Scott wants a 24h stream (1.48M) - phone only, use as a 10s beat
+ NOT allowed: movie/TV footage in the Avengers stream clips (many Marvel clips are just film footage), Nicki Minaj clip (her song plays), Trump (political).
+ Narration: 1-3 sentences per chapter, facts from WebSearch before writing (dates: Tom Holland/Avengers stream ~Dec 8-12 2026; Kevin Hart/Druski June 2024; John Cena Oct 2024).
+ Build tomorrow: chapter cards (Pillow 1920x1080), clips 16:9 full frame, -14 LUFS, stills every 20 s QA x2, thumbnail 1280x720.
