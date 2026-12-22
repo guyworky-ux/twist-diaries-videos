@@ -1,0 +1,13 @@
+# Reference Shorts the user loves (viewed 2026-12-22 in the built-in browser, view only; view counts not readable from the Shorts player)
+R1 https://youtube.com/shorts/f9coG_Zsn9Q | @AMERICLIPSS | "BEST KAI & FRIENDS HELMET GAME MOMENTS" | 53.6 s
+  concept: one running gag (helmet game) across Kai + friends, numbered list 1-4.
+  hook: frame 1 = Kai in a football helmet mid-reaction + big caption already on screen.
+  look: full-bleed clip (no blurred border), title top 2 lines yellow+white with dark outline, list 1./2./3./4. on the LEFT over the clip with tiny funny labels ("saw lights", "aura lost", "seeing brids"), big centred meme captions (*KEVIN HART*, "PUT THIS") in yellow/white Anton-like. Background music (FE!N) - we do NOT copy that (copyright).
+R2 https://youtube.com/shorts/5AAYANBRFog | @Clips Delivery | "Jynxzi Caught in 4k 📸 - Top 3 Moments" | 65 s
+  concept: ONE streamer + ONE concept ("caught in 4k"), Top 3.
+  look: title top in bold italic white+black stroke with 📸 emoji, list 1) 2) 3) top-left, labels in orange/red ("Cracking the Camera", "Flashing") + emoji; stacked layout: context clip on top, streamer facecam below; small label box "Jynxzi reaction to Winning gets Exposed" between.
+R3 https://youtube.com/shorts/DKPhKSB5meU | @LitClipper | "N3on Changed Her Life After She Showed Him Nothing But Kindness in Nigeria ❤️‍🩹" | 127 s
+  concept: ONE wholesome story moment, title = the whole story promise.
+  look: full-screen clip, punchy saturated grade, NO on-screen title, one-word-at-a-time pop captions (pink/white, centre of the frame) for every word spoken.
+IN COMMON (= what the user loves): one clear concept you get from the title in a second; the clip fills (almost) the whole screen; big, bold, always-on word captions in the middle of the frame so it works muted; short punchy list labels with emoji instead of long text; frame 1 = a face mid-reaction.
+TAKEN INTO OUR HOUSE STYLE (from 2026-12-22): clip larger (1080 wide, cropped tighter, less blurred border), word-by-word pop captions from the checked transcript (yellow, 1-3 words at a time, centre-low, not over faces), short funny level labels + emoji in the side list, slight saturation boost. NOT taken: their music, footage, titles, designs. R1 style not used for format C.

@@ -55,13 +55,15 @@ def title_layer(spec, reveal, ctx):
     fl, fv = font(46), font(34)
     for i, row in enumerate(spec.get("list", [])):
         yy = ly + i * 92
-        shown = i >= len(spec["list"]) - reveal
+        shown = (i < reveal) if spec.get("reveal_top") else (i >= len(spec["list"]) - reveal)
         d.text((26, yy), row["n"], font=fl, fill=(255, 215, 0), stroke_width=5, stroke_fill="black", anchor="lm")
+        nx = max(96, int(26 + fl.getlength(row["n"]) + 18))
         if shown:
-            d.text((96, yy - 6), row["name"], font=fl, fill="white", stroke_width=5, stroke_fill="black", anchor="lm")
-            d.text((98, yy + 34), row["views"], font=fv, fill=(255, 215, 0), stroke_width=4, stroke_fill="black", anchor="lm")
+            d.text((nx, yy - (6 if row.get("views") else 0)), row["name"], font=fl, fill=tuple(row["col"]) if row.get("col") else "white", stroke_width=5, stroke_fill="black", anchor="lm")
+            if row.get("views"):
+                d.text((nx + 2, yy + 34), row["views"], font=fv, fill=(255, 215, 0), stroke_width=4, stroke_fill="black", anchor="lm")
         else:
-            d.text((96, yy), "???", font=fl, fill=(200, 200, 200), stroke_width=5, stroke_fill="black", anchor="lm")
+            d.text((nx, yy), "???", font=fl, fill=(200, 200, 200), stroke_width=5, stroke_fill="black", anchor="lm")
     if ctx:
         f = fit(ctx, 54, W - 60)
         text_c(d, (W / 2, 1640), ctx, f, "white", 6)
@@ -78,6 +80,9 @@ def cap_layer(txt, style):
     elif style == "r":  # rank stamp
         f = font(230)
         text_c(d, (W / 2, 900), txt, f, (255, 215, 0), 14)
+    elif style == "w":  # word-pop caption (house style from R1-R3), 1-3 words
+        f = fit(txt.upper(), 96, W - 120)
+        text_c(d, (W / 2, 1400), txt.upper(), f, (255, 230, 0), 10)
     else:              # quote caption, yellow at y=1440
         lines = wrap(txt, 66, W - 100)
         y = 1440 - (len(lines) - 1) * 40
