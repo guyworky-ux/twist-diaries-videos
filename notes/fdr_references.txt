@@ -11,3 +11,15 @@ R3 https://youtube.com/shorts/DKPhKSB5meU | @LitClipper | "N3on Changed Her Life
   look: full-screen clip, punchy saturated grade, NO on-screen title, one-word-at-a-time pop captions (pink/white, centre of the frame) for every word spoken.
 IN COMMON (= what the user loves): one clear concept you get from the title in a second; the clip fills (almost) the whole screen; big, bold, always-on word captions in the middle of the frame so it works muted; short punchy list labels with emoji instead of long text; frame 1 = a face mid-reaction.
 TAKEN INTO OUR HOUSE STYLE (from 2026-12-22): clip larger (1080 wide, cropped tighter, less blurred border), word-by-word pop captions from the checked transcript (yellow, 1-3 words at a time, centre-low, not over faces), short funny level labels + emoji in the side list, slight saturation boost. NOT taken: their music, footage, titles, designs. R1 style not used for format C.
+
+--- added 2026-12-22 (evening) from chat with the user ---
+R4 https://youtube.com/shorts/cbT1gzQIBlU | The JP syndicate | "IShowSpeed's MOST VIEWED Moments With Streamers" | 52 s | 1.9M views in 6 days. User: "really good video, excellent clips". Full notes: UPDATE 5 in the task prompt.
+R5 https://youtube.com/shorts/DldYFyHBVCo | PrimeRankKings | "Ranking funniest Lacy moments" | 60 s | 2.15M views in 4-5 days, 89K likes (about 4% like rate, very high). User: "this is good too".
+  concept: ONE streamer (Lacy) + ONE emotion (funniest), 5 clips, 8-19 s each. Title is dead simple.
+  hook: starts in the middle of a sentence of an insult/joke, no intro.
+  look: clip nearly full screen, title on a thin black bar at the top (one part red), list 1-5 on the left, labels appear as revealed.
+  KEY: ONE short caption in quotes in the middle of the frame sets up the joke in a second (e.g. "Clap for 1,000 gifted..") + emoji, so every clip is understood muted and without context. The payoff is always a surprise: an unexpected line, a voice crack, an absurd reaction, an awkward stare.
+  effects: punch-in zoom on the punchline, bass hit on rank reveal, hard cuts, no narrator.
+  NOT taken: its clips, title, design; meme cutaways from other people's videos and the added song (copyright); crude/sexual gags and unbleeped swearing (our REJECT and bleep rules stay). Its list labels are also muddled (Level 4 twice): ours must be correct.
+IN COMMON R4+R5: every single clip is a small joke with setup + surprise, 8-15 s, simple title, starts mid-action, no narrator.
+TAKE: 1) in every clip one short set-up caption in quotes (max 6 words, true to the clip, not over a face); 2) punch-in zoom exactly on the payoff; 3) "Funniest <streamer> Moments" (Lacy, CaseOh, Jynxzi, Kai) as a wanted theme for format A/B, about once or twice a week, only with new clips that each have a payoff.
