@@ -73,7 +73,7 @@ def overlay(fr,t):
             fr.paste(im,((W-im.width)//2,(1520 if [x for x in S if x[0]<=t][-1][2] in('atlas_wide','mirror','bath','ant') else 1285)-im.height//2),im);break
 def cuts():
     h=[[0.05,'boom']]
-    IM={'strike':.45,'petrify':.45,'perseus':.4,'curse':.75,'smite':.55,'duel':.8,'prison':.45,'hector':.85,'arrow_heel':.7,'paris':1.05}  # impact offsets (s into the scene)
+    IM={'strike':.45,'petrify':.45,'perseus':.4,'curse':.75,'smite':.55,'duel':.8,'prison':.45,'hector':.85,'arrow_heel':.7,'paris':1.05,'bury':.85}  # impact offsets (s into the scene)
     for i,s in enumerate(S):
         if i and i%2==0:h.append([s[0],'whoosh'])
         if s[2]=='bath' and i and S[i-1][2]=='bath':h+=[[s[0]+.5,'riser'],[s[0]+.55,'big']]
