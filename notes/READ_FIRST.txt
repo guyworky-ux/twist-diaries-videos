@@ -1,4 +1,5 @@
 READ FIRST, every FiveDownRanks run (from the user in chat, 2026-12-23 13:40; replaces the first effects kit of 13:20, which he rejected):
+NOTE 2026-12-23 21:35: the R7 split-screen format (clip on top, background on the bottom) was REJECTED by the user ("terrible, drop the idea"). Never make it again unless he asks.
 He said about the first try (many zooms, shakes, freezes in the middle, small clip in a band): "it was all not good, you can't watch a clip like that. Do it EXACTLY like they did, and even if it is low on a phone it doesn't matter."
 "They" = R6: https://www.youtube.com/shorts/_ysuttKlcGg. Renderer that copies its style with our own clips: notes/code/r6/full.py + example_spec.json.
 THE STYLE (use it for the Shorts of formats A and B; it replaces the blurred-band layout):
