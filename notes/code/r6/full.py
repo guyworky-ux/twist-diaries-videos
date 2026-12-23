@@ -21,7 +21,7 @@ def base(rev):
     col=[(255,215,0),(215,215,225),(225,125,40)]+["white"]*7;N=len(S["labels"])
     for i,l in enumerate(S["labels"]):
         y=550+i*138;d.text((30,y),f"{i+1}.",font=ImageFont.truetype(B,98),fill=col[i],stroke_width=7,stroke_fill="black",anchor="lm")
-        if N-i<=rev:d.text((108,y+8),l,font=ImageFont.truetype(B,60),fill="white",stroke_width=6,stroke_fill="black",anchor="lm")
+        if (i<rev if S.get("levels") else N-i<=rev):d.text((108,y+8),l,font=ImageFont.truetype(B,60),fill="white",stroke_width=6,stroke_fill="black",anchor="lm")
     return arr(im)
 def word(t):
     im=Image.new("RGBA",(W,H));ImageDraw.Draw(im).text((W/2,1450),t,font=fit(t,B,150,900),fill="white",stroke_width=12,stroke_fill="black",anchor="mm");return arr(im)
@@ -41,7 +41,7 @@ for c in S["clips"]:
     ov=base(N-c["rank"]+1);wd=[(u,v,word(t)) for u,v,t in c.get("words",[])];fr=c.get("freeze");done=False;n=0
     def cx(t):
         if "cuts" in c:return [k for k in c["cuts"] if k[0]<=t+1e-6][-1][1]
-        k=np.array(c["keys"],float);g=np.linspace(t-.35,t+.35,9);return float(np.interp(g,k[:,0],k[:,1]).mean())
+        k=np.array(c["keys"],float);sm=c.get("smooth",.35);g=np.linspace(t-sm,t+sm,9);return float(np.interp(g,k[:,0],k[:,1]).mean())
     while True:
         r=p.stdout.read(1920*1080*3)
         if len(r)<1920*1080*3:break
@@ -59,6 +59,10 @@ for c in S["clips"]:
             return g.tobytes()
         if fr and not done and t>=fr["t"]:
             done=True;z=draw(fr.get("zoom",1.22),fr.get("cx",.5),fr.get("cy",.4));m=int(fr.get("dur",1.1)*FPS)
+            if fr.get("text"):
+                g=np.frombuffer(z,np.uint8).reshape(H,W,3).copy();im=Image.new("RGBA",(W,H));dq=ImageDraw.Draw(im)
+                for j,tx in enumerate(fr["text"]):dq.text((W/2,1250+j*150),tx,font=fit(tx,A,120,1000),fill="white" if j==0 else (60,255,20),stroke_width=10,stroke_fill="black",anchor="mm")
+                put(g,arr(im));z=g.tobytes()
             for _ in range(m):enc.stdin.write(z)
             i=int((t-a)*SR);bm=boom();s=np.zeros(int(m/FPS*SR),np.float32);s[:]=bm[:len(s)] if len(bm)>=len(s) else np.pad(bm,(0,len(s)-len(bm)))
             tail=bm[len(s):];x=np.r_[x[:i],s,x[i:]].astype(np.float32);j=i+len(s);k=min(len(tail),len(x)-j);x[j:j+k]+=tail[:k]

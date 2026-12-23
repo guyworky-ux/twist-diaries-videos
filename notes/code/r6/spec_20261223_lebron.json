@@ -1,0 +1,15 @@
+{"title":["LEBRON VS KAI CENAT","LEVEL 1 TO 3"],"levels":true,"labels":["TRASH TALK","FACETIME","HAIRCUT"],"clips":[
+{"src":"/home/claude/w/c/lebronstream.mp4","t":[0.5,16.0],"rank":3,"smooth":0,
+ "keys":[[0.5,1000],[9.55,1000],[9.6,1430],[10.5,1480],[10.55,800],[11.4,620],[12.2,560],[13.2,580],[14.5,640],[15.5,700],[16.2,700]],
+ "blur":[1600,0,320,280],
+ "words":[[3.3,4.5,"WOULD YOU EVER"],[4.5,5.2,"COME ON AN"],[5.2,6.0,"OFFICIAL STREAM?"],[6.0,7.3,"FOR SURE"],[7.3,8.9,"IT'S TIME"],[9.0,9.9,"I COULD BEAT"],[9.9,10.2,"YOUR A**"],[10.2,10.6,"IN MADDEN"],[10.6,11.3,"NO YOU AIN'T"],[11.3,12.5,"OH YEAH?"],[12.6,13.7,"WE GON' GET DOWN"],[14.0,15.0,"SAY LESS"],[15.0,15.6,"SAY LESS!"]],
+ "bleep":[[9.95,10.2]],"freeze":{"t":15.6,"dur":1.1,"zoom":1.22,"cx":0.45,"cy":0.45}},
+{"src":"/home/claude/w/c/lebroncall.mp4","t":[0.0,16.8],"rank":2,"smooth":0,
+ "keys":[[0,1430],[9.55,1430],[9.6,760],[12.5,850],[14.75,850],[14.8,1250],[16.8,1250]],
+ "blur":[1400,0,520,365],
+ "words":[[0.0,1.1,"HOLD ON"],[1.1,2.2,"THIS BRON"],[2.2,3.1,"YO WHO?!"],[6.0,6.4,"OH S***"],[6.4,7.0,"RIGHT NOW"],[10.0,13.8,"*SCREAMING*"]],
+ "bleep":[[6.05,6.35]],"freeze":{"t":16.4,"dur":1.1,"zoom":1.22,"cx":0.3,"cy":0.25}},
+{"src":"/home/claude/w/c/lebroncut.mp4","t":[0.5,15.4],"rank":1,
+ "keys":[[0.5,950],[9,980],[13.5,960],[15.4,960]],
+ "words":[[3.1,4.4,"LAST ONE"],[4.5,5.3,"LAST ONE"],[7.1,8.4,"LAST ONE"],[8.5,9.6,"LAST ONE, GUYS"],[12.6,14.4,"*GONE*"]],
+ "freeze":{"t":14.6,"dur":1.7,"zoom":1.22,"cx":0.45,"cy":0.5,"end":true,"text":["WHICH LEVEL WAS CRAZIEST?","FOLLOW FOR PART 2"]}}]}

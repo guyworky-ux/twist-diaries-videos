@@ -22,3 +22,5 @@ DIRECTION CHANGE for the 12-23 long video: Tory/Adin-only does not work (Tory cl
  NOT allowed: movie/TV footage in the Avengers stream clips (many Marvel clips are just film footage), Nicki Minaj clip (her song plays), Trump (political).
  Narration: 1-3 sentences per chapter, facts from WebSearch before writing (dates: Tom Holland/Avengers stream ~Dec 8-12 2026; Kevin Hart/Druski June 2024; John Cena Oct 2024).
  Build tomorrow: chapter cards (Pillow 1920x1080), clips 16:9 full frame, -14 LUFS, stills every 20 s QA x2, thumbnail 1280x720.
+## 2026-12-23: TTS on a fresh container: misaki 0.7.4 has no espeak fallback -> words like "Kai Cenat" crash. Fix (in code/long/tts_long_fdr.py): EspeakWrapper.set_library(espeakng_loader.get_library_path()); set_data_path(...); pipeline.g2p.fallback = misaki.espeak.EspeakFallback(british=False).
+Long video built: "When Celebrities Pull Up on Streamers" 9:04 (see fdr_format_test.txt). Background jobs: use `setsid nohup ... & disown` (plain & gets killed when the shell call ends).
