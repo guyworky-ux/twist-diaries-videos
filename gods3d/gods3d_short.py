@@ -79,6 +79,7 @@ def cuts():
         if s[2]=='bath' and i and S[i-1][2]=='bath':h+=[[s[0]+.5,'riser'],[s[0]+.55,'big']]
         if s[2] in IM and IM[s[2]]>=s[3]:h.append([s[0]+IM[s[2]]-s[3],'big' if s[2] in('smite','curse') else 'boom'])
         if s[2] in('smite','curse'):h.append([s[0]+IM[s[2]]-s[3],'riser'])
+        if s[2]=='apollo_shoot':h.append([s[0]+(.55 if s[3]>=.5 else 1.45)-(s[3] if s[3]>=.5 else 0),'boom'])
     h.append([S[-1][0],'boom']);json.dump(h,open('cuts.json','w'))
 if __name__=='__main__':
     fs=sorted(f for f in glob.glob(CD+'/[0-9]*.mp4') if '.tmp' not in f);assert len(fs)==len(S),len(fs)
