@@ -1,14 +1,14 @@
-READ FIRST, every FiveDownRanks run (from the user in chat, 2026-12-23):
-EFFECTS INSTEAD OF MUSIC, in every Short from today. Kit: notes/code/fx (all sounds are our own synthesis, no copyright).
-  python3 fx.py clip.mp4 START END out.mp4 events.json   (help is at the top of fx.py; copy sfx.py next to it)
-  sounds: boom, whoosh, hit, trombone, ding, scratch, riser, pop. picture: freeze, punch, push, shake.
-  Order: blur the stream chat -> fx.py on the raw clip -> title/list/captions in the renderer -> bleep (times move after a freeze: add the freeze length).
-RULES
- 1. The effect lands exactly on the punchline (the frame of the hit / the face / the word), never before it.
- 2. Every clip gets ONE main moment: freeze about 0.8 s + zoom on the FACE + boom. Never freeze before the payoff is understood, never over a spoken punchline.
- 3. Besides it at most 1-2 small ones per clip (punch zoom, whoosh, hit+shake on a real fall). boom at most once per clip, trombone at most once per video, on a real fail.
- 4. Never cover speech, never louder than the clip's peak, no effect on a serious moment. If the clip is funnier without it, leave it out.
- 5. No music, no sounds or memes copied from other people's videos.
- 6. Clips first: effects do not save a weak clip. Prefer clips that are a mini story; one longer story (up to about 25 s) as #1 is fine if it keeps escalating.
-QA: look at a still at every effect time (is the face really in the zoom?) and check that the bleeps still sit on the swear words.
-See also R4, R5, R6 in fdr_references.txt.
+READ FIRST, every FiveDownRanks run (from the user in chat, 2026-12-23 13:40; replaces the first effects kit of 13:20, which he rejected):
+He said about the first try (many zooms, shakes, freezes in the middle, small clip in a band): "it was all not good, you can't watch a clip like that. Do it EXACTLY like they did, and even if it is low on a phone it doesn't matter."
+"They" = R6: https://www.youtube.com/shorts/_ysuttKlcGg. Renderer that copies its style with our own clips: notes/code/r6/full.py + example_spec.json.
+THE STYLE (use it for the Shorts of formats A and B; it replaces the blurred-band layout):
+ 1. The clip FILLS the screen (about 650 px wide crop of the 1920x1080 source, following the face). Never a small clip in a band. Two people far apart: cut between them.
+ 2. LEAVE THE CLIP ALONE. About 85% of the video is untouched raw clip with its own sound. No shake, no whooshes, no dings, no repeated zooms, no music.
+ 3. At most ONE effect per clip, and some clips have none (R6: 4 freezes in 2 minutes): freeze about 1.1 s + instant small zoom (1.22x) on the face + one DEEP bass boom, clip sound off, then a hard cut. Best place: the last frame of the clip, after the payoff. In the middle only when it is the reveal itself (thumbs down on a lie test).
+ 4. Optional, once per video: a slow push-in (1.0 to 1.1) on a sad or awkward face.
+ 5. Title two lines: white + neon green. List 1-5 on the left, one-word labels. Captions: white, black outline, 1-3 words at a time in sync with the speech, about 3/4 down; a silent joke gets *ONE WORD* in stars. No context line under the clip.
+ 6. Swear words: silence with a very soft beep.
+ 7. Hide the stream chat: choose the crop so it is outside; otherwise blur it.
+ 8. Clips first: insanely high-quality clips, each a mini story. The effect does not save a weak clip.
+QA: a still every 0.7 s (is the face inside the crop at every moment? any chat or overlay text left?), captions against the transcript, bleeps on the swear words.
+See also R4, R5, R6 in fdr_references.txt. Never copy their clips, title, watermark or footage.
