@@ -1,0 +1,1 @@
+Map01 | 2026-12-23 23:55 | What If Every Country Was Sized By Population? (Russia Gets TINY) | https://www.youtube.com/watch?v=SuRhYn8Ac3E | 5:16 | promised at the end: next one = the same with MONEY (GDP)
