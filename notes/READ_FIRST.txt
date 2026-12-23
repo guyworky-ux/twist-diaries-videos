@@ -1,0 +1,14 @@
+READ FIRST, every FiveDownRanks run (from the user in chat, 2026-12-23):
+EFFECTS INSTEAD OF MUSIC, in every Short from today. Kit: notes/code/fx (all sounds are our own synthesis, no copyright).
+  python3 fx.py clip.mp4 START END out.mp4 events.json   (help is at the top of fx.py; copy sfx.py next to it)
+  sounds: boom, whoosh, hit, trombone, ding, scratch, riser, pop. picture: freeze, punch, push, shake.
+  Order: blur the stream chat -> fx.py on the raw clip -> title/list/captions in the renderer -> bleep (times move after a freeze: add the freeze length).
+RULES
+ 1. The effect lands exactly on the punchline (the frame of the hit / the face / the word), never before it.
+ 2. Every clip gets ONE main moment: freeze about 0.8 s + zoom on the FACE + boom. Never freeze before the payoff is understood, never over a spoken punchline.
+ 3. Besides it at most 1-2 small ones per clip (punch zoom, whoosh, hit+shake on a real fall). boom at most once per clip, trombone at most once per video, on a real fail.
+ 4. Never cover speech, never louder than the clip's peak, no effect on a serious moment. If the clip is funnier without it, leave it out.
+ 5. No music, no sounds or memes copied from other people's videos.
+ 6. Clips first: effects do not save a weak clip. Prefer clips that are a mini story; one longer story (up to about 25 s) as #1 is fine if it keeps escalating.
+QA: look at a still at every effect time (is the face really in the zoom?) and check that the bleeps still sit on the swear words.
+See also R4, R5, R6 in fdr_references.txt.

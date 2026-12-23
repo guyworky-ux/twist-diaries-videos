@@ -1,3 +1,4 @@
+# >>> Before choosing or editing clips read notes/READ_FIRST.txt (effects kit and rules from the user, 2026-12-23) <<<
 # Pexels video IDs already used on FiveDownRanks - never reuse
 # from 2026-12-01 lessons (Joolsmagools motorbike ramp, assume used):
 39846907

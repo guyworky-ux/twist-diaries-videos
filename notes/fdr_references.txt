@@ -23,3 +23,10 @@ R5 https://youtube.com/shorts/DldYFyHBVCo | PrimeRankKings | "Ranking funniest L
   NOT taken: its clips, title, design; meme cutaways from other people's videos and the added song (copyright); crude/sexual gags and unbleeped swearing (our REJECT and bleep rules stay). Its list labels are also muddled (Level 4 twice): ours must be correct.
 IN COMMON R4+R5: every single clip is a small joke with setup + surprise, 8-15 s, simple title, starts mid-action, no narrator.
 TAKE: 1) in every clip one short set-up caption in quotes (max 6 words, true to the clip, not over a face); 2) punch-in zoom exactly on the payoff; 3) "Funniest <streamer> Moments" (Lacy, CaseOh, Jynxzi, Kai) as a wanted theme for format A/B, about once or twice a week, only with new clips that each have a payoff.
+
+--- added 2026-12-23 13:15 from chat with the user ---
+R6 https://www.youtube.com/shorts/_ysuttKlcGg | BKVC | "RANKING Best Kai Cenat MAFIATHON 3 Clips EVER" | 2:01 | 63.9M views, 1.56M likes. User: "an exemplary video; also take the EFFECTS from it, that is what works best instead of background music, and insanely high-quality clips".
+  sound: NO background music. The clip's own audio + a few comedy sounds, each ON THE PUNCHLINE: deep boom on the shocked face, sad trombone while he stands there defeated, impact on the fall.
+  picture: freeze frame + zoom on the reaction together with the boom; zoom punch on the line; slow push-in on the sad face; shake on a hit; text pop like *Mumbling*.
+  structure: 5 clips from ONE event, every one a mini story (rule -> he does it wrong -> disbelief). #1 is the longest (48 s) because it is a full story: steals food -> chase -> forced apology. A longer clip is fine when it keeps escalating.
+  look: clip full screen, two-line title (white + neon green), one-word list labels, word-by-word white captions for speech.
