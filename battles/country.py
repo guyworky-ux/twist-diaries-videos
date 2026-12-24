@@ -125,3 +125,45 @@ def hits(b0,b1,pairs,a,bb,kinds='ppkpup'):
     for i,(x,y) in enumerate(pairs):
         u=(i+1)/n; q=[lp(p,q_,1-(1-u)**1.6) for p,q_ in zip(a,bb)]; ev.append((lp(b0,b1,i/max(1,n-1)),x,y,kinds[i%len(kinds)],q,.7+.5*(i==n-1)))
     return ev
+# ---------- SPECIAL MOVES: one per stat, so every round LOOKS different (added after "boring" feedback 2026-12-24)
+def wave(c,u,x0,d=1,col=(.35,.75,1),h=420):
+    """coastline / ocean stats: a cartoon wave rolls across the arena from x0 in direction d; u = seconds since start (0..1.1)"""
+    if not 0<=u<1.1: return
+    q=out(u/.8); a=1-cl((u-.8)/.3); front=x0+d*1250*q; c.save(); rr(c,AX,AT,AW,AB-AT,34); c.clip()
+    c.move_to(x0-d*60,FL+60)
+    for i in range(0,61):
+        k=i/60; x=lp(x0-d*60,front,k); y=FL-h*a*(k**1.6)*(1+.08*math.sin(k*20+u*9)); c.line_to(x,y)
+    c.curve_to(front+d*40,FL-h*a-60,front+d*120,FL-h*a+40,front+d*20,FL-h*a*.55); c.line_to(front,FL+60); c.close_path()
+    g=C.LinearGradient(0,FL-h,0,FL); g.add_color_stop_rgba(0,*mix(col,(1,1,1),.35),.95*a); g.add_color_stop_rgba(1,*mix(col,INK,.3),.95*a); c.set_source(g); c.fill_preserve(); rgb(c,(1,1,1),a); c.set_line_width(9); c.stroke()
+    r=np.random.default_rng(4)
+    for i in range(22):
+        x=front-d*r.uniform(0,260); y=FL-h*a*r.uniform(.5,1.05); c.arc(x,y-30*math.sin(u*12+i),r.uniform(7,20)*a+.1,0,2*pi_); rgb(c,(1,1,1),.9*a); c.fill()
+    c.restore()
+def money(c,u,x,seed=0,n=26,w=500):
+    """money stats: bills and coins rain over x; u seconds (0..1.6)"""
+    if not 0<=u<1.6: return
+    r=np.random.default_rng(seed)
+    for i in range(n):
+        X=x+r.uniform(-w/2,w/2)+40*math.sin(u*6+i); Y=AT-80+r.uniform(-300,0)+u*r.uniform(700,1100); 
+        if Y>FL: continue
+        c.save(); c.translate(X,Y); c.rotate(math.sin(u*5+i)*.8)
+        if i%3: rr(c,-46,-24,92,48,6); fs(c,(.45,.85,.45),4); txt(c,'$',0,13,36,(.1,.35,.1))
+        else: c.scale(abs(math.cos(u*9+i))*.8+.2,1); c.arc(0,0,22,0,2*pi_); fs(c,(1,.85,.25),4)
+        c.restore()
+def crowd(c,u,x0,d,col,n=14,seed=1):
+    """population stats: a crowd of tiny people runs in from x0 and shoves; u seconds (0..1.4)"""
+    if not 0<=u<1.4: return
+    r=np.random.default_rng(seed); a=1-cl((u-1.1)/.3)
+    for i in range(n):
+        x=x0+d*(-300+u*900*r.uniform(.8,1.2)-i*28); y=FL-r.uniform(0,40); k=r.uniform(.95,1.25)
+        c.save(); c.translate(x,y); c.scale(k*d,k); ph=u*16+i
+        for s_ in(-1,1): c.move_to(0,-60); c.line_to(s_*18*math.sin(ph),0); 
+        c.move_to(0,-60); c.line_to(0,-120); c.move_to(0,-105); c.line_to(30,-95+10*math.sin(ph)); c.move_to(0,-105); c.line_to(-20,-80)
+        rgb(c,INK,a); c.set_line_width(16); c.stroke_preserve(); rgb(c,col,a); c.set_line_width(9); c.stroke()
+        c.arc(0,-140,20,0,2*pi_); rgb(c,col,a); c.fill_preserve(); rgb(c,INK,a); c.set_line_width(5); c.stroke(); c.restore()
+def stamp(c,u,s='OUT!',x=540,y=980,col=(.95,.15,.2)):
+    """knock-out stamp slammed over the arena; u seconds (0..1.2)"""
+    if not 0<=u<1.2: return
+    k=lp(3,1,out(u/.12)); a=1-cl((u-.9)/.3); c.save(); c.translate(x,y); c.rotate(-.18); c.scale(k,k)
+    c.select_font_face('Anton'); c.set_font_size(230); e=c.text_extents(s); rr(c,-e[2]/2-40,-150,e[2]+80,200,26); rgb(c,col,a*.25); c.fill_preserve(); rgb(c,col,a); c.set_line_width(16); c.stroke()
+    txt(c,s,0,30,230,col,a,0); c.restore()

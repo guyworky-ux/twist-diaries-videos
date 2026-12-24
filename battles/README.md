@@ -13,3 +13,10 @@ COUNTRY ENGINE (2026-12-24): country.py = fighters (load(ADM0_A3) outline from n
  Film file per video (c01.py = first): DATA dicts at the top, share() computes percentages of the countries still in the arena; SC/END beats at 128 BPM. python3 c01.py data | still out.png <beats...> | big out.png <beat> | r <f0> <f1> part.mp4
  Work dir needs: ne.json (ne_50m), flags -> flag-icons/flags/4x3, Anton font. csfx.py = sound from the events (imports c01), cmusic.py = variant of music_angry (new riff, key +2, 24 bars). Change film import names for the next video.
  Mix: music*0.42 + sfx, alimiter, loudnorm -14. 45 s renders in ~4 min on 2 cores (3 processes).
+LESSONS FROM COUNTRY01 (user, 2026-12-24: "boring video, and the music is too loud"). Apply in every next country battle:
+ MUSIC: always mix with cmix.py (music 12 dB under the hits + ducking on every hit). The old mix (music*0.42) was 2 dB LOUDER than the hits.
+ BORING, what was wrong in Country01: frame 1 was 4 fighters bobbing at 25% (no action); rounds 1-2 had the obvious result (Japan biggest coast, Korea smallest population),
+  the first real surprise came only at 18 s; ~10 identical punches per round; every round looked the same; 45 s was too long for what happened.
+ RULES NOW: 30-38 s. Frame 1 = a hit already landing + a percentage jumping. The FIRST round must be an upset (the small one wins or the favourite falls) and its knock-out lands by ~4 s.
+  Rounds ~6 s, at most 6 hits each, every round has its own special move from country.py tied to the stat: wave() coast/ocean, money() GDP/tourism/prices, crowd() population,
+  stamp() on every knock-out; add a new special for any new stat. Never two rounds where the expected country wins. If the honest data gives no upset, pick other countries/stats.
