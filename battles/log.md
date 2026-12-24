@@ -1,1 +1,3 @@
 Battle01 | 2026-12-24 | He Lost 99 Times. Then Round 100 | https://www.youtube.com/shorts/3XX0q9_piDk | Short, 41 s | uploaded by the user with his own sound
+Country01 | 2026-12-24 12:40 IL | Japan vs Korea vs Italy vs Germany: Who Gets 100%? #shorts | https://www.youtube.com/watch?v=ryaMPzWH0uQ | Short, 45 s | rounds: coastline (DEU out 2,389 vs KOR 2,413 km), population (KOR out), heritage sites with DEU comeback (JPN out), GDP final (DEU 100%) | made by this task (country.py + c01.py + csfx.py + cmusic.py)
+Views at run 2026-12-24 (Shorts): Battle01 1,086 | Hydra 1,154 | Achilles 1,657 | Icarus 1,366 | Medusa 1,382 | Atlas 1,770 ; long: Map01 66. No milestones yet. Comments inbox: 0 unanswered.

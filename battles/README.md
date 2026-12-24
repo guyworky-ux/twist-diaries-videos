@@ -9,3 +9,7 @@ sfx.py     sound effects from the same event lists -> sfx.wav
 music_angry.py  original hard phonk, 128 BPM, 39 s -> raw.wav (own composition; limit it and set the loudness with ffmpeg afterwards)
 brand.py   profile picture and banner
 COUNTRY BATTLES: a new film file that imports from v.py. New fighters = the country's real outline (from ../maps: world.py, flags) filled with its flag, plus the face(), arms and legs of fig(). WHO, COL and NAME are the dictionaries to replace. Percentages in the arena come from data, never invented.
+COUNTRY ENGINE (2026-12-24): country.py = fighters (load(ADM0_A3) outline from ne.json + flag from flags/<iso>.svg, cfig() with v.py limbs/face), arena() with raw value tags, layout() that keeps fighters apart, fight(), flyout(), hits() = monotone hit events from shares a to shares b (last hit lands exactly on the data).
+ Film file per video (c01.py = first): DATA dicts at the top, share() computes percentages of the countries still in the arena; SC/END beats at 128 BPM. python3 c01.py data | still out.png <beats...> | big out.png <beat> | r <f0> <f1> part.mp4
+ Work dir needs: ne.json (ne_50m), flags -> flag-icons/flags/4x3, Anton font. csfx.py = sound from the events (imports c01), cmusic.py = variant of music_angry (new riff, key +2, 24 bars). Change film import names for the next video.
+ Mix: music*0.42 + sfx, alimiter, loudnorm -14. 45 s renders in ~4 min on 2 cores (3 processes).
