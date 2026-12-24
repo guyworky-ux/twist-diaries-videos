@@ -35,3 +35,10 @@ B (R4 "two streamers together, ranked by views") | Agent00+ExtraEmily, Stable Ro
   payoff #1 (dap 18.3-32.3): Agent: "just be normal" -> she daps him -> he collapses to his knees at 25.5-27, "why are you doing that with your face?" 30.1-32.3.
   QA gate: every clip is a famous duo + a physical punchline in under 16 s, and the view counts climb so you stay to see what beat 172K.
   renderer: notes/code/r6/full_nf.py (R6 look, NO freezes/booms per UPDATE 2026-12-23, endtext over running clip). spec_20261224_together.json. Loudness -15 LUFS. Bleeps checked (pure tone in all 3 windows).
+A | IShowSpeed | getting humbled (roasted for height -> lifted by tallest man in Africa -> wrestled + choked by a pro grappler) | celebrity no | two streamers no | all-time (2025-2026 IRL) | Twitch (Speed simulcast) | 2026-12-24 22:00 | 50.8s | ? | ? | ? | ? | vidIQ postId 9858f59a-d934-42ff-a51b-8950747aea5b rev 2642aa79
+  why: no strong unused celebrity set existed (Marvel clips = movie footage/talk; Speed footballer clips = broadcast footage). Speed IRL clips are face-first with physical payoffs that escalate.
+  payoff L1 (s_short 17.3-32.9 + 38.8-44.6): Speed claims 6'1" -> "no I'm 5'3", no I'm 5'8"" -> "I like short kings because... it feels like wearing a backpack" at 28.3-32.4 -> Speed "what did I just encounter?" 42.8-44.5.
+  payoff L2 (s_tall 3.8-19.8): the tallest man in Africa picks Speed up like a baby at 7-9 and again at 13-15 and 19.
+  payoff L3 (s_boss 18.0-21.6, 37.4-41.6, 45.4-51.0): pinned on the mat 18-21, choked with his face squashed at 38-41, gets up laughing and shakes her hand 49-50.
+  QA gate: every level is a bigger humiliation (words -> lifted -> choked), Speed's face is on screen in each, and you wait to see what beats being carried like a baby.
+  spec notes/code/r6/spec_20261224_speed_humbled.json, renderer full_nf.py, -15 LUFS.
