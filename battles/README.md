@@ -20,3 +20,8 @@ LESSONS FROM COUNTRY01 (user, 2026-12-24: "boring video, and the music is too lo
  RULES NOW: 30-38 s. Frame 1 = a hit already landing + a percentage jumping. The FIRST round must be an upset (the small one wins or the favourite falls) and its knock-out lands by ~4 s.
   Rounds ~6 s, at most 6 hits each, every round has its own special move from country.py tied to the stat: wave() coast/ocean, money() GDP/tourism/prices, crowd() population,
   stamp() on every knock-out; add a new special for any new stat. Never two rounds where the expected country wins. If the honest data gives no upset, pick other countries/stats.
+
+TRAIT CHALLENGES (stacked panels), since 2026-12-24: flood.py + flood_sfx.py = "Who Survives The Flood?" https://www.youtube.com/shorts/MTZvcEHwP0Y (41.8 s, 129 BPM, biggest moment at 29.8 s).
+           flood.py imports v.py (same folder). Four rooms, one character each, room()/pipe()/water()/tag()/bubble(); FN = what each character does per beat; LV = its % over time.
+           python3 flood.py still out.png <beat> ...   and   python3 flood.py r <first frame> <last frame> part.mp4
+Characters: luck = purple dice, money = green coin with $ eyes, talent = gold star, work = orange with a yellow helmet (the hero), kid = light blue.
