@@ -35,3 +35,16 @@ INSPIRATION FROM THE USER'S REFERENCES (2026-12-25: "take inspiration from what 
     Comedy comes from TIMING: an action, a beat of silence, then the punchline -> before each big KO: freeze ~0.3 s (sound drops out), then the hit + stamp.
     Title ends with emoji (💀😭) -> our titles may end with 1-2 emoji when it fits (keep the countries first).
  2) Reference with 'X-COOL! (Instrumental - Ultra Slowed)': ultra-slowed phonk mood -> our own music (cmusic.py) slower and heavier (~70-80 BPM feel, deep 808, cowbell), mixed with cmix.py.
+
+INSPIRATION FROM THE USER'S LIKED VIDEOS (2026-12-25, he asked: look at the relevant videos I liked on both channels and take inspiration). Technique only, never their story, lines, characters, title, design or footage.
+ A) COUNTRY VIDEOS: Vexorian, "EVERY COUNTRY IN EUROPE GOT THEIR EMPIRE BACK" (59 s, 6M views in 3 days, youtube.com/shorts/63gtrsGQRzU) = same channel as the look reference 70xjxRKQQAI. "Escalating roster":
+    0-2 s ONE simple rule for the whole map, said in one sentence by a country in close-up (theirs: everyone gets their empire back) -> we need our own new rule every time;
+    then 2 s vignettes, a different pair of countries each time testing the rule with one short line;
+    middle: one country is missing / silent, then a big transformation (new costume, its colour floods the map) = the music drop;
+    then a fast montage of sword duels on the beat; last 3 s: the camera pans to an even bigger opponent nobody expected = cliffhanger.
+    Many countries appear in the background (25+), so viewers look for their own. Cut every 1-2 s, snap zooms, whip pans. Costume + headwear per country.
+ B) TRAIT VIDEOS (made with the user in chat): Simplified Visuals, "Motivation vs Discipline vs Obsession" (36 s, 905K in 6 days, youtube.com/shorts/d_nnZq4XSnQ): 4 lanes, one goal, a 0-100 m meter per lane,
+    the same 3 obstacles for everybody but a different reaction per character, short speech bubbles, one lane fails, restarts at "Day 1" and comes back transformed; ending question "which one are you?".
+    Also liked: "He Won Everything. And Lost." (DisciplineByAK, 5.4M), "What If You Were the Only One Who Looked Up?" (Simply Wordless, 27M).
+ COMMON to all of them: the rule or question is understood in 2 s, something new every 1-2 s, a transformation in the second half, and an ending that makes people comment.
+ SOUND FACT: Battle01 (15K views, best on the channel) uses ELECTROSOULS by HARDX, NX!ZE & HRXSTAL, confirmed on its Shorts page. The user dislikes music made by Claude in code.
