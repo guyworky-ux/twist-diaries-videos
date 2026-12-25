@@ -28,3 +28,10 @@ TRAIT CHALLENGES (stacked panels), since 2026-12-24: flood.py + flood_sfx.py = "
            flood.py imports v.py (same folder). Four rooms, one character each, room()/pipe()/water()/tag()/bubble(); FN = what each character does per beat; LV = its % over time.
            python3 flood.py still out.png <beat> ...   and   python3 flood.py r <first frame> <last frame> part.mp4
 Characters: luck = purple dice, money = green coin with $ eyes, talent = gold star, work = orange with a yellow helmet (the hero), kid = light blue.
+INSPIRATION FROM THE USER'S REFERENCES (2026-12-25: "take inspiration from what I sent you"). Borrow the TECHNIQUE, never their content, characters, title or design:
+ 1) Short "CaseOh's Timing Is ACTUALLY INSANE" (CaptainEpicMoments, 63 s, ~186K likes): a fixed white caption BAR with one bold teaser line that stays on screen
+    the whole video (theirs: "... timing has to be studied") -> ours: a persistent bar between the question at the top and the arena, e.g. "ICELAND'S FALL HAS TO BE STUDIED".
+    Captions pop word by word in big bold caps with ONE key word in a highlight colour -> our round/KO labels: pop word by word, highlight the stat word.
+    Comedy comes from TIMING: an action, a beat of silence, then the punchline -> before each big KO: freeze ~0.3 s (sound drops out), then the hit + stamp.
+    Title ends with emoji (💀😭) -> our titles may end with 1-2 emoji when it fits (keep the countries first).
+ 2) Reference with 'X-COOL! (Instrumental - Ultra Slowed)': ultra-slowed phonk mood -> our own music (cmusic.py) slower and heavier (~70-80 BPM feel, deep 808, cowbell), mixed with cmix.py.
