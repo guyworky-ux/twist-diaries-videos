@@ -45,3 +45,18 @@ A | IShowSpeed | getting humbled (roasted for height -> lifted by tallest man in
 # 2026-12-24 19:48: Streamers Together 658 views at ~1h, 0 comments (question comment NOT posted: youtube.com pages don't render in the built-in browser while the pane is hidden; Studio works) | LeBron 9,110
 # 2026-12-24 22:12: Speed humbled 3 views (just out) | Streamers Together 1,066 at ~3.5h | LeBron 9,807. Question comments not posted on either video (youtube.com does not render in built-in browser while pane hidden). 0 unanswered comments. 108 subs.
 # 2026-12-24 23:13: Speed humbled 751 at ~1h | Streamers Together 1,087 at ~4.5h | LeBron 10,069 (10K msg sent) | extra Short 'Denzel Curry Rapped With NO Beat' (80 views) was published by another session, not this run. 0 unanswered comments.
+# Studio snapshot 2026-12-25 16:20: Denzel Curry no beat (extra, 12-24) 1,479 | Speed humbled (A, 12-24 22:00) 3,157 at ~18h (3K msg sent) | Streamers Together (B, 12-24 18:43) 1,980 at ~21.5h | Jynxzi dad (R7) 1,686 | LeBron (A) 12,213 at ~45h | Lacy 1,296 | Speed crowds 2,270 | Celebs Humbled Kai 25,554. No notices. 114 subs, 202,775 views, 98 videos. 0 unanswered comments.
+B | PlaqueBoyMax, ExtraEmily, Kai Cenat | streamer WIPEOUTS ranked by Twitch views | celebrity no | two streamers no | all-time | Twitch | 2026-12-25 18:43 | 45.2s | ? | ? | ? | ? | vidIQ postId 1e21782f rev 70cfec45 (publish via send_later 18:43)
+  why: Speed HUMBLED (physical humiliation) blew up -> physical payoffs again; Christmas-week 7d clips were weak (<30K views, mostly talk/gameplay). Wipeouts = one clear physical moment, no context needed.
+  payoff #4 (b_belly 0-9.3): Max runs and belly flops onto the couch full of people at second 2.6-3.2, "what the hell?".
+  payoff #3 (b_maxcar 0-7.0): pink toy Lamborghini rolls down the hill and crashes into the bushes at second 4.4-5.5.
+  payoff #2 (g_bird 0-14.4 + 17.9-23.4): Emily launches off the end of the water slide, flies at 8.0-9.0, splash 9.3, surfaces "oh my god okay", "that was my bad".
+  payoff #1 (g_leg 0-9.0): Kai climbs down the top bunk in the jail stream and his leg gives out at second 4.0-5.0, crumples to the floor.
+  QA gate: four falls you understand in one second each, views climb, and you stay to see what beat a girl flying off a slide.
+  screened & rejected: Jynxzi chair (unclear, swears), Jynxzi top clips (gameplay, tiny cam), Speed scared set (game footage, wide), Braeden motorcycle crash (injury risk), Marlon cracked (GTA sexual), volleyball (tiny), KAI FALLS (second half is unrelated CCTV), Turkish waiter (used).
+A | Kai Cenat + Kevin Hart + Druski | Level 1-3 (WE FRIENDS THO sign -> Kevin's freestyle fart bar -> Druski breaks the table) | celebrity YES | all-time (2024) | Twitch | 2026-12-25 22:00 | 38.9s | ? | ? | ? | ? | vidIQ postId b4abe0de rev 627abf2f (publish via send_later 22:00)
+  payoff L1 (kevingift 3.5-6.4 + 12.4-18.3): Kevin Hart walks in with a framed "WE FRIENDS THO" sign, "when a girl stole his heart, we gotta put that somewhere" at 15.7-18.0.
+  payoff L2 (kevingotit 8.0-12.4 + 19.7-35.0): Kevin freestyles, "Oop, what was that? A quiet fart" at 28.2-31.2, cut to Kai's blank face, "silent but deadly" 32.7-35.
+  payoff L3 (druskitable 3.4-13.8): "just go sit on the table" -> table folds and Druski slides to the floor at 5.5-6.7, "you had that weight" 11.2-13.6.
+  QA gate: three celebrity moments that escalate (a sign -> a fart bar -> a broken table), and you stay to see the table.
+  rejected: Will Smith red carpet (crowd), w kevin (talk), Druski crashout pajamas (chaotic, unclear), Evil Jordan (concert music), Tyla wakes Kai (wide, nothing happens), Kevin gets drowned (wide). Spare: Kai SHIELD ID says 5'4" (humbled payoff at 40-46 s).
