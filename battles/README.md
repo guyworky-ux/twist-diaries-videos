@@ -12,7 +12,10 @@ COUNTRY BATTLES: a new film file that imports from v.py. New fighters = the coun
 COUNTRY ENGINE (2026-12-24): country.py = fighters (load(ADM0_A3) outline from ne.json + flag from flags/<iso>.svg, cfig() with v.py limbs/face), arena() with raw value tags, layout() that keeps fighters apart, fight(), flyout(), hits() = monotone hit events from shares a to shares b (last hit lands exactly on the data).
  Film file per video (c01.py = first): DATA dicts at the top, share() computes percentages of the countries still in the arena; SC/END beats at 128 BPM. python3 c01.py data | still out.png <beats...> | big out.png <beat> | r <f0> <f1> part.mp4
  Work dir needs: ne.json (ne_50m), flags -> flag-icons/flags/4x3, Anton font. csfx.py = sound from the events (imports c01), cmusic.py = variant of music_angry (new riff, key +2, 24 bars). Change film import names for the next video.
- Mix: music*0.42 + sfx, alimiter, loudnorm -14. 45 s renders in ~4 min on 2 cores (3 processes).
+ Mix: ALWAYS cmix.py on music days. Friday/Saturday = sfx only (no music).
+ c02.py (Nordic, 5 fighters): fight(S=..,gap=..) for 5 fighters (S=1.0 gap=186), keep=('isl',) keeps a 0% fighter on stage until its KO, under=f(c,xs) draws a special BEHIND the fighters (trees, spotlight). Tall countries: load(...,box=250). Norway: keep=.5 drops Svalbard.
+ New specials in country.py: zap() electricity/energy, notes() music/Eurovision, trees() forests, hearts() happiness.
+ Loudness: ffmpeg loudnorm single pass came out at -15 on a 33 s sfx track and AAC 192k overshot +4 dB; scale+limit in numpy (pyloudnorm) to -14 with 0.6 ceiling and AAC 256k -> -13.9 LUFS, TP -1.8. 45 s renders in ~4 min on 2 cores (3 processes).
 LESSONS FROM COUNTRY01 (user, 2026-12-24: "boring video, and the music is too loud"). Apply in every next country battle:
  MUSIC: always mix with cmix.py (music 12 dB under the hits + ducking on every hit). The old mix (music*0.42) was 2 dB LOUDER than the hits.
  BORING, what was wrong in Country01: frame 1 was 4 fighters bobbing at 25% (no action); rounds 1-2 had the obvious result (Japan biggest coast, Korea smallest population),

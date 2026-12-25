@@ -89,11 +89,12 @@ def layout(xs,alive,gap=262,lo=AX+125,hi=AX+AW-125):
             if ov>0: X[j]-=ov/2; X[j+1]+=ov/2
         X=np.clip(X,lo,hi)
     return {i:x for i,x in zip(ks,X)}
-def fight(c,F,who,ev,t,p0,gone={},skip=(),exo={},vals=None,va=0,cr=None,S=1.35,enter={}):
+def fight(c,F,who,ev,t,p0,gone={},skip=(),exo={},vals=None,va=0,cr=None,S=1.35,enter={},gap=262,keep=(),under=None):
     """ev: (beat, attacker, victim, kind p/k/u/b, new pcs over who, power). gone: key->beat of KO (fly out drawn by caller)."""
     pc=pcs(ev,t,p0); xs=arena(c,F,who,pc,vals,va)
-    alive=[(n not in gone or t<gone[n]*B) and pc[i]>.05 or n in enter for i,n in enumerate(who)]
-    L=layout(xs,alive); X={who[i]:x for i,x in L.items()}; ord_=[]
+    if under: under(c,xs)
+    alive=[(n not in gone or t<gone[n]*B) and (pc[i]>.05 or n in keep) or n in enter for i,n in enumerate(who)]
+    L=layout(xs,alive,gap); X={who[i]:x for i,x in L.items()}; ord_=[]
     for i,n in enumerate(who):
         if n not in X or n in skip: continue
         p=bob(G,t+i*.13); x=X[n]; ex='angry'; top=0
@@ -167,3 +168,56 @@ def stamp(c,u,s='OUT!',x=540,y=980,col=(.95,.15,.2)):
     k=lp(3,1,out(u/.12)); a=1-cl((u-.9)/.3); c.save(); c.translate(x,y); c.rotate(-.18); c.scale(k,k)
     c.select_font_face('Anton'); c.set_font_size(230); e=c.text_extents(s); rr(c,-e[2]/2-40,-150,e[2]+80,200,26); rgb(c,col,a*.25); c.fill_preserve(); rgb(c,col,a); c.set_line_width(16); c.stroke()
     txt(c,s,0,30,230,col,a,0); c.restore()
+
+def zap(c,u,x,col=(1,.95,.3),seed=0):
+    """electricity / energy stats: a lightning bolt strikes x from the sky, white flash; u seconds (0..0.7)"""
+    if not 0<=u<.7: return
+    a=1-cl(u/.7); r=np.random.default_rng(seed+int(u*30)); y=AT+5; pts=[(x+r.uniform(-60,60),y)]
+    while y<FL-150: y+=r.uniform(70,130); pts.append((x+r.uniform(-70,70),y))
+    pts.append((x,FL-150))
+    if u<.08: c.rectangle(0,0,W,H); rgb(c,(1,1,.85),.45*(1-u/.08)); c.fill()
+    for w,k in((46,col),(16,(1,1,1))):
+        c.move_to(*pts[0]); [c.line_to(*q) for q in pts[1:]]; rgb(c,k,a); c.set_line_width(w*a+1); c.set_line_join(C.LINE_JOIN_MITER); c.stroke()
+    for i in range(10):
+        an=i*.63+u*3; d=60+260*out(u/.4); c.move_to(x+math.cos(an)*d*.4,FL-150+math.sin(an)*d*.3); c.line_to(x+math.cos(an)*d,FL-150+math.sin(an)*d*.6)
+        rgb(c,col,a); c.set_line_width(8); c.stroke()
+def notes(c,u,x,col=(1,.85,.3),seed=3):
+    """music / song contest stats: spotlight from above on x and music notes flying up; u seconds (0..1.6)"""
+    if not 0<=u<1.6: return
+    a=min(1,u/.15)*(1-cl((u-1.3)/.3)); c.save(); c.move_to(x-60,AT-160); c.line_to(x+60,AT-160); c.line_to(x+230,FL+40); c.line_to(x-230,FL+40); c.close_path()
+    g=C.LinearGradient(0,AT-160,0,FL); g.add_color_stop_rgba(0,1,1,.85,.55*a); g.add_color_stop_rgba(1,1,1,.85,.05*a); c.set_source(g); c.fill(); c.restore()
+    r=np.random.default_rng(seed)
+    for i in range(14):
+        X=x+r.uniform(-330,330)+40*math.sin(u*5+i); Y=FL-80-u*r.uniform(500,900); k=r.uniform(.8,1.3)
+        c.save(); c.translate(X,Y); c.scale(k,k); c.rotate(.3*math.sin(u*6+i)); aa=a*(1-cl((FL-80-Y)/900))
+        c.save(); c.translate(0,0); c.scale(1.3,1); c.arc(0,0,16,0,2*pi_); c.restore(); rgb(c,col,aa); c.fill_preserve(); rgb(c,INK,aa); c.set_line_width(4); c.stroke()
+        c.rectangle(16,-70,7,70); rgb(c,col,aa); c.fill_preserve(); rgb(c,INK,aa); c.set_line_width(3); c.stroke()
+        if i%2: c.move_to(23,-70); c.curve_to(45,-60,50,-40,38,-25); rgb(c,col,aa); c.set_line_width(8); c.stroke()
+        c.restore()
+def trees(c,u,x0,x1,seed=5,n=7):
+    """forest stats: pine trees shoot up out of the floor between x0 and x1; u seconds (0..1.6)"""
+    if not 0<=u<1.6: return
+    r=np.random.default_rng(seed); a=1-cl((u-1.3)/.3)
+    for i in range(n):
+        x=lp(x0,x1,(i+.5)/n)+r.uniform(-20,20); h=r.uniform(200,300)*back(cl((u-i*.05)/.3)); 
+        if h<=1: continue
+        c.save(); c.translate(x,FL+40)
+        c.rectangle(-14,-50,28,50); rgb(c,(.45,.28,.12),a); c.fill_preserve(); rgb(c,INK,a); c.set_line_width(5); c.stroke()
+        for k in range(3):
+            y0=-40-h*k*.28; w=lp(110,50,k/2); c.move_to(-w,y0); c.line_to(0,y0-h*.45); c.line_to(w,y0); c.close_path()
+            rgb(c,mix((.12,.55,.25),(.3,.8,.35),k/2),a); c.fill_preserve(); rgb(c,INK,a); c.set_line_width(6); c.stroke()
+        c.restore()
+def hearts(c,u,x,seed=7,n=16):
+    """happiness stats: smileys and hearts burst up from x; u seconds (0..1.6)"""
+    if not 0<=u<1.6: return
+    r=np.random.default_rng(seed); a=1-cl((u-1.2)/.4)
+    for i in range(n):
+        an=r.uniform(-2.6,-.5); sp=r.uniform(500,900); X=x+math.cos(an)*sp*u; Y=FL-200+math.sin(an)*sp*u+500*u*u; k=r.uniform(.7,1.2)*out(cl(u/.2))
+        c.save(); c.translate(X,Y); c.scale(k,k)
+        if i%2:
+            c.move_to(0,18); c.curve_to(-50,-14,-24,-52,0,-26); c.curve_to(24,-52,50,-14,0,18); rgb(c,(1,.3,.45),a); c.fill_preserve(); rgb(c,INK,a); c.set_line_width(5); c.stroke()
+        else:
+            c.arc(0,0,30,0,2*pi_); rgb(c,(1,.85,.2),a); c.fill_preserve(); rgb(c,INK,a); c.set_line_width(5); c.stroke()
+            for e in(-1,1): c.arc(e*10,-7,4,0,2*pi_); rgb(c,INK,a); c.fill()
+            c.arc(0,2,16,.3,pi_-.3); rgb(c,INK,a); c.set_line_width(4); c.stroke()
+        c.restore()
