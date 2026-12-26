@@ -362,3 +362,13 @@ Kai Cenat | kevin hart gift (WE FRIENDS THO)
 Kai Cenat | Kevin got it (Kevin Hart freestyle)
 Kai Cenat | Druski sits on the table
 # rejected 2026-12-25: see fdr_format_test.txt. Spare: Kai SHIELD ID 5'4" (22K), KAI FALLS first 2.5 s (266K), Max busts his ass on ice (dark), Marlon back flip (success), Rocket slams wall (dark)
+# 2026-12-26 (B 18:43 Streamer Wipeouts Part 2; A 22:00 Kai Cenat vs The Avengers)
+Marlon | lacy suplexed marlon
+Agent00 | agent falling
+Lacy | too much weight😭✌️ (jet ski flip)
+ExtraEmily | ELBOW DROP FROM THE TOP ROPES
+Kai Cenat | Chris Evans knows about streaming
+Kai Cenat | Marvel put Kai's actual height on his official S.H.I.E.L.D. ID
+Kai Cenat | Kai Cenat tries to get the entire Avengers cast to pay attention to him (also = "When Pedro wears Dr. Doom mask" / "Everyone to be quiet")
+# screened & rejected 2026-12-26: Jason EYES ON THE BALL (tiny wide), Max dunked on (weak), Speed flip (success), Jynxzi RIP chair (unclear), Emily pillow fight (nothing), Emily Nick attacked (unclear), Speed death 2 (game), Speed dance backflip (crowd, dark), Jason NAH THEY ALL TWEAKIN (talk), Duke Target ladder (unclear), Fanum EVERYBODY DROPPED (GTA), Kai FALLS/helicopter/meets fan/Unfollowed, Jason court/terrible shot, Emily gun instructor, Pokimane jenga, sprinkle pool (wide), rage room, Case falls/the fall (games), Agent ankles (crowd), Ray guy flips (crowd), Bilzo slams Ray (wide + slur right after; spare 47.8K, payoff at 15 s), Lacy thrown in pool (wheelchair, risky), Ron snow (tiny), Speed traumatized 34 / Cole Palmer (game), THUMB 2, Kai confused, Ray gift, Kai random/history (Tesseract, no payoff)/got his ahh/funny af/X-Men/Sue Storm/Wakanda (movie footage), Hannah John-Kamen, Chris Evans fav movie, Cyclops (talk), Kevin Hart 161K (= long video), Kai mariachi surprise (music), Will Smith (crowd), Drake call (phone), Jennifer Hudson (music), John asks (swears), Mariah Carey (talk), Jynxzi top 11 (gameplay/tiny cam, reaction to YouTube video), Kai slaps Ray (fight-like), Duke attacks Tota, Ray&Rakai pool (dark), Agent paintball (wide), Rakai ice cream (payoff before clip), Ash tortilla (unclear). Kick (adinross/n3on/xqc/cuffem/iceposeidon top clips via kick.com/api/v2/channels/<name>/clips?sort=view&time=all works, no bot check): mostly gambling/sexual/political, nothing usable.
+# NOTE: unused strong celebrity clips are nearly gone; Kai's Marvel week is now used up too.

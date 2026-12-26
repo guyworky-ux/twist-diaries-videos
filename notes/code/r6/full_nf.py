@@ -51,8 +51,10 @@ for c in S["clips"]:
         r=p.stdout.read(1920*1080*3)
         if len(r)<1920*1080*3:break
         f=np.frombuffer(r,np.uint8).reshape(1080,1920,3).copy();t=a+n/FPS;n+=1
-        if "blur" in c:
-            X,Y,w,h=c["blur"];q=cv2.resize(f[Y:Y+h,X:X+w],(12,5),interpolation=cv2.INTER_AREA);f[Y:Y+h,X:X+w]=cv2.resize(q,(w,h),interpolation=cv2.INTER_CUBIC)
+        bl=c.get("blur",[]);bl=[bl] if bl and not isinstance(bl[0],list) else bl
+        for X,Y,w,h,*tw in bl:
+            if tw and not (tw[0]<=t<tw[1]):continue
+            q=cv2.resize(f[Y:Y+h,X:X+w],(12,5),interpolation=cv2.INTER_AREA);f[Y:Y+h,X:X+w]=cv2.resize(q,(w,h),interpolation=cv2.INTER_CUBIC)
         def draw(z,zx,zy):
             x0=min(max(cx(t)-CW/2,0),1920-CW);w=CW/z;h=1080/z;sx=W/w;ch=H-TOP
             X=min(max(x0+zx*CW-w/2,x0),x0+CW-w);Y=min(max(zy*1080-h/2,0),1080-h);sy=ch/h*1.0;s=max(sx,sy)
