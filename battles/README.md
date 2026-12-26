@@ -57,3 +57,10 @@ USER'S SOUND LIST + ESCAPE IDEAS (sent 2026-12-26; replaces "his two songs"). So
  That's What It Takes - Instrumental -> escape from the ICE
  Unstoppable - Sia              -> (no idea attached yet)
  USE: VIDEO 2 (stick-figure) = "WHO ESCAPES FIRST?" series: Talent / Money / Luck / Hard Work (or new characters) each try to escape the same danger, live % of "chance to escape", the underdog wins with a twist. Engine: flood.py (stacked rooms, water level) is the closest start: rooms -> cells / cave / pit / ice. Cut the action to the song's tempo he named (look up its BPM; e.g. slowed versions ~70-90 BPM) so the hits land on his beat when he adds it. In the message to him say which song from this list fits that video.
+COUNTRY03 (2026-12-26, c03.py + csfx03.py): new specials inside c03.py: dam() hydropower torrent, trophy() titles/cups, sun() solar, drip() final gag; posx() = fighter x at any beat (flyout from the real spot);
+ layout override lo/hi=AX+165 so S=1.3 fighters never leave the arena; bar() = CaseOh-style fixed teaser bar ("WAIT FOR BRAZIL..."); 0.3 s sound drop before every KO in csfx03.py; comeback round (enter={} + skip, fighter falls in).
+MUX: mux.py sfx.wav out.mp4 parts... = concat + numpy loudness (-14 LUFS, 0.6 ceiling) + AAC 256k + ebur128 check, in one step (sfx-only days).
+ESCAPE SERIES (VIDEO 2): esc01.py + esfx.py = "Who Escapes The Prison?" 90 BPM (B=0.667), 40 s, 4 stacked cells (cell/bars/lock/tag "ESCAPE CHANCE"), each character its own attempt and FAILED stamp,
+ zoom into Hard Work's cell with a big escape meter, 99% -> tool breaks -> bare hands x3 -> white flash -> outside wall scene. Next escapes must change the place, tools, order of failures and the ending.
+LIKED 2026-12-26: "Same roadblock. Different mindset." (axaxxin, 68M, 17 s): same obstacle shown twice, a sticker label "My POV" / "Bro's POV" on top -> one bold label per attempt.
+ "In this town, everybody drinks Glow. Except me. | Ep 1" (stayvigil, 3.9M): first line = a strange rule + "except me", numbered episodes -> series numbering and an outsider hook.
