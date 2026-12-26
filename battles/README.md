@@ -48,6 +48,11 @@ INSPIRATION FROM THE USER'S LIKED VIDEOS (2026-12-25, he asked: look at the rele
     Also liked: "He Won Everything. And Lost." (DisciplineByAK, 5.4M), "What If You Were the Only One Who Looked Up?" (Simply Wordless, 27M).
  COMMON to all of them: the rule or question is understood in 2 s, something new every 1-2 s, a transformation in the second half, and an ending that makes people comment.
  SOUND FACT: Battle01 (15K views, best on the channel) uses ELECTROSOULS by HARDX, NX!ZE & HRXSTAL, confirmed on its Shorts page. The user dislikes music made by Claude in code.
+USER'S REFERENCE 2026-12-26 evening ("this is a good one"): "Hard Work Beats Money" by @SimplyAnimatedVisuals, youtube.com/shorts/vS8BYQWDlJM, 37 s, sound X-COOL! (Instrumental - Ultra Slowed).
+ What it does (TECHNIQUE only, never its scenes/characters/title/design): ONLY 2 characters (Money top lane, Hard Work bottom lane), plain white stick figures with a small name label over the head, NO percentages/bars/UI clutter;
+ dark moody minimal 3D-look world (black/grey blocks, small coloured lights, sparks, rain at the end), camera keeps moving with the climb, almost no text: the story is told by the picture.
+ Money takes shortcuts (cash stairs, elevator, "VIP" doors), Hard Work is blocked, then climbs the long stairs with sparks; ending reversal: Money's shortcut ends at a ledge, Hard Work climbs past above him.
+ APPLY in trait videos: fewer characters on screen (2-3), much less text and fewer labels, one clear goal (up / out / across), the camera follows the action, atmosphere (dark + lights + weather), calm build to one reversal. Our recent videos (Climb, Run, Mad) are busier than this: simplify.
 USER'S SOUND LIST + ESCAPE IDEAS (sent 2026-12-26; replaces "his two songs"). Songs are RELEASED music: never inside our file; he adds them with "Use this sound" in the app. Each line = song he would use + the video idea he paired with it:
  S0N6F0RMYD34TH - Ultra Slowed  -> escape from PRISON (he says a video like this has 30M views)
  S0N6F0RMYD34TH - Original      -> escape from a POLAR BEAR CAVE
