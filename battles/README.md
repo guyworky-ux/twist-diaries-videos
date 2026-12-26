@@ -48,3 +48,12 @@ INSPIRATION FROM THE USER'S LIKED VIDEOS (2026-12-25, he asked: look at the rele
     Also liked: "He Won Everything. And Lost." (DisciplineByAK, 5.4M), "What If You Were the Only One Who Looked Up?" (Simply Wordless, 27M).
  COMMON to all of them: the rule or question is understood in 2 s, something new every 1-2 s, a transformation in the second half, and an ending that makes people comment.
  SOUND FACT: Battle01 (15K views, best on the channel) uses ELECTROSOULS by HARDX, NX!ZE & HRXSTAL, confirmed on its Shorts page. The user dislikes music made by Claude in code.
+USER'S SOUND LIST + ESCAPE IDEAS (sent 2026-12-26; replaces "his two songs"). Songs are RELEASED music: never inside our file; he adds them with "Use this sound" in the app. Each line = song he would use + the video idea he paired with it:
+ S0N6F0RMYD34TH - Ultra Slowed  -> escape from PRISON (he says a video like this has 30M views)
+ S0N6F0RMYD34TH - Original      -> escape from a POLAR BEAR CAVE
+ S0N6F0RMYD34TH - Fatal Slowed  -> escape from a GIANT DRILL
+ ELECTROSOULS - Best Part Slowed -> WHO ESCAPES THE PIT FIRST
+ Murder In My Mind - Kordhell   -> who escapes the FROZEN LAKE
+ That's What It Takes - Instrumental -> escape from the ICE
+ Unstoppable - Sia              -> (no idea attached yet)
+ USE: VIDEO 2 (stick-figure) = "WHO ESCAPES FIRST?" series: Talent / Money / Luck / Hard Work (or new characters) each try to escape the same danger, live % of "chance to escape", the underdog wins with a twist. Engine: flood.py (stacked rooms, water level) is the closest start: rooms -> cells / cave / pit / ice. Cut the action to the song's tempo he named (look up its BPM; e.g. slowed versions ~70-90 BPM) so the hits land on his beat when he adds it. In the message to him say which song from this list fits that video.
