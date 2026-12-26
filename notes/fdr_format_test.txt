@@ -77,3 +77,4 @@ A | Kai Cenat + Chris Evans + Avengers cast | KAI CENAT VS THE AVENGERS, Level 1
   payoff L3 (avcast 24.9-38.6): "I have a question" -> whole cast yells "go for it!" 30.2-33 -> Kai "shut the *** up!" 33.5-34.3 (bleeped), again 35.6-36.7, "I'm sorry" 37.3.
   QA gate: three Marvel moments that escalate (one Avenger -> Marvel itself -> the whole cast), faces on screen, and you stay to see Kai yell at the Avengers.
   renderer: code/r6/full_nf.py (now supports a list of blur boxes with optional time window [x,y,w,h,t0,t1]). Both -16 LUFS, bleeps verified as pure 900 Hz tone.
+# 2026-12-26 19:20: Wipeouts Part 2 383 views at ~35 min | Kevin&Druski 10,668 (10K msg sent) | Wipeouts 17,405 | Speed humbled 6,005. 0 unanswered comments.
