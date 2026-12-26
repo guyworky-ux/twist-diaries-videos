@@ -78,3 +78,4 @@ A | Kai Cenat + Chris Evans + Avengers cast | KAI CENAT VS THE AVENGERS, Level 1
   QA gate: three Marvel moments that escalate (one Avenger -> Marvel itself -> the whole cast), faces on screen, and you stay to see Kai yell at the Avengers.
   renderer: code/r6/full_nf.py (now supports a list of blur boxes with optional time window [x,y,w,h,t0,t1]). Both -16 LUFS, bleeps verified as pure 900 Hz tone.
 # 2026-12-26 19:20: Wipeouts Part 2 383 views at ~35 min | Kevin&Druski 10,668 (10K msg sent) | Wipeouts 17,405 | Speed humbled 6,005. 0 unanswered comments.
+# 2026-12-26 19:50: Wipeouts Part 2 753 views at ~1h05 | Kevin&Druski 10,938 | Wipeouts 18,301. 0 unanswered comments.
