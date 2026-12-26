@@ -64,3 +64,6 @@ ESCAPE SERIES (VIDEO 2): esc01.py + esfx.py = "Who Escapes The Prison?" 90 BPM (
  zoom into Hard Work's cell with a big escape meter, 99% -> tool breaks -> bare hands x3 -> white flash -> outside wall scene. Next escapes must change the place, tools, order of failures and the ending.
 LIKED 2026-12-26: "Same roadblock. Different mindset." (axaxxin, 68M, 17 s): same obstacle shown twice, a sticker label "My POV" / "Bro's POV" on top -> one bold label per attempt.
  "In this town, everybody drinks Glow. Except me. | Ep 1" (stayvigil, 3.9M): first line = a strange rule + "except me", numbered episodes -> series numbering and an outsider hook.
+MADNESS (new character, 2026-12-26, user: "add madness, aggressive, even blood or someone dies, but interesting"): v.py COL/NAME 'madness' (crimson, 16-point spiky head, spiral eyes, jagged grin = madface()),
+ face 'dead' (X eyes) for every character, splat() cartoon blood pool, ghost() soul floating up. Madness = fast, chaotic, sabotages others, wins first... and dies by his own rush (esc02.py: headbutts the wall, jumps out on floor 10; climb02.py: kicks Talent off the cliff, throws rocks, snow cornice breaks at 100%).
+ Keep it cartoon (no gore detail); advertiser note: stylised blood is usually fine for ads but realistic gore is not.

@@ -1,8 +1,8 @@
 import cairocffi as C, numpy as np, cv2, math, sys, subprocess, os
 from math import sin,cos,pi
 W,H,FPS=1080,1920,30; B=60/128; FONT='Anton'
-COL=dict(luck=(.70,.40,1),money=(.20,.86,.48),talent=(1,.80,.12),work=(1,.40,.14),kid=(.45,.80,1))
-NAME=dict(luck='LUCK',money='MONEY',talent='TALENT',work='HARD WORK')
+COL=dict(luck=(.70,.40,1),money=(.20,.86,.48),talent=(1,.80,.12),work=(1,.40,.14),kid=(.45,.80,1),madness=(.92,.10,.18))
+NAME=dict(luck='LUCK',money='MONEY',talent='TALENT',work='HARD WORK',madness='MADNESS')
 WHO=['luck','money','talent','work']; INK=(.035,.04,.08)
 AX,AW,AT,FL,AB=40,1000,520,1285,1400; S0=1.32
 cl=lambda x,a=0,b=1:max(a,min(b,x)); sm=lambda u:(lambda v:v*v*(3-2*v))(cl(u)); out=lambda u:1-(1-cl(u))**3
@@ -54,6 +54,7 @@ def face(c,ex,d,money):
     for e in(-1,1):
         x=x0+e*17
         if ex=='hurt': c.move_to(x+e*9,-10); c.line_to(x-e*7,0); c.line_to(x+e*9,10); c.stroke()
+        elif ex=='dead': c.move_to(x-9,-9); c.line_to(x+9,9); c.move_to(x+9,-9); c.line_to(x-9,9); c.stroke()
         elif ex=='sleep': c.arc(x,-2,9,.15*pi,.85*pi); c.stroke()
         elif ex=='happy': c.arc(x,6,10,1.12*pi,1.88*pi); c.stroke()
         else:
@@ -85,6 +86,9 @@ def fig(c,who,x,y,p,d=1,s=S0,ex='angry',rot=0,hat=None,cr=False,thick=1,roll=0):
     if who=='talent':
         for i in range(10): a=-pi/2+i*pi/5; r=70 if i%2==0 else 43; c.line_to(r*cos(a),r*sin(a)+2)
         c.close_path(); c.set_line_join(C.LINE_JOIN_ROUND); rgb(c,INK); c.set_line_width(20); c.stroke_preserve(); rgb(c,col); c.set_line_width(9); c.stroke_preserve(); c.fill()
+    elif who=='madness':
+        for i in range(16): a=-pi/2+i*pi/8; r=62 if i%2==0 else 44; c.line_to(r*cos(a),r*sin(a))
+        c.close_path(); c.set_line_join(C.LINE_JOIN_MITER); fs(c,col,7)
     elif who=='luck':
         rr(c,-46,-46,92,92,20); fs(c,col)
         rgb(c,(1,1,1),.9)
@@ -92,7 +96,8 @@ def fig(c,who,x,y,p,d=1,s=S0,ex='angry',rot=0,hat=None,cr=False,thick=1,roll=0):
     else:
         c.arc(0,0,48,0,2*pi); fs(c,col)
         if who=='money': c.arc(0,0,39,0,2*pi); rgb(c,(.85,1,.88),.8); c.set_line_width(4); c.stroke()
-    face(c,ex,1,who=='money')
+    if who=='madness': madface(c,ex)
+    else: face(c,ex,1,who=='money')
     if (hat if hat is not None else who=='work'): c.translate(0,-14); helmet(c)
     if cr: c.translate(0,-50); c.rotate(.12); crown(c)
     c.restore(); arm(p[4:6],col); c.restore()
@@ -380,3 +385,38 @@ if __name__=='__main__':
         p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p -threads 1 tmp_{o}'.split(),stdin=subprocess.PIPE)
         for f in range(a,b): p.stdin.write(cv2.cvtColor(draw(f/FPS),cv2.COLOR_BGR2RGB).tobytes())
         p.stdin.close(); assert p.wait()==0; os.rename('tmp_'+o,o)
+
+def madface(c,ex,t=None):
+    """MADNESS: spiral eyes (X when dead), wide jagged grin"""
+    import time
+    c.set_line_cap(C.LINE_CAP_ROUND)
+    for e in(-1,1):
+        x=8+e*18
+        c.arc(x,-4,15,0,2*pi); rgb(c,(1,1,.85)); c.fill()
+        rgb(c,INK); c.set_line_width(4)
+        if ex=='dead': c.move_to(x-9,-13); c.line_to(x+9,5); c.move_to(x+9,-13); c.line_to(x-9,5); c.stroke(); continue
+        for k in range(18): a=k*.7*e; r=1+k*.75; c.line_to(x+r*cos(a),-4+r*sin(a))
+        c.stroke()
+    if ex=='dead': c.move_to(-6,28); c.line_to(22,28); rgb(c,INK); c.set_line_width(5); c.stroke(); return
+    c.move_to(-20,16)
+    for i in range(9): c.line_to(-20+i*6.5,16+(10 if i%2 else 0)+(8 if ex in('angry','happy') else 0)*sin(pi*i/8))
+    c.line_to(36,16); c.close_path(); rgb(c,(1,1,1)); c.fill_preserve(); rgb(c,INK); c.set_line_width(4); c.stroke()
+def splat(c,x,y,u,s=1,seed=0):
+    """cartoon blood: burst of red drops at u=0, then a pool that stays"""
+    if u<0: return
+    r=np.random.default_rng(seed)
+    k=min(1,u/.15); c.save(); c.translate(x,y); c.scale(s,s*.35)
+    c.move_to(70*k,0)
+    for i in range(1,17): a=i*pi/8; q=(70 if i%2 else 45)*k*r.uniform(.8,1.2); c.line_to(q*cos(a),q*sin(a))
+    c.close_path(); rgb(c,(.75,.02,.08)); c.fill(); c.restore()
+    if u<.7:
+        for i in range(14):
+            a=r.uniform(-pi,0); v_=r.uniform(250,600)*s; c.arc(x+cos(a)*v_*u,y+sin(a)*v_*u+900*u*u,r.uniform(5,11)*s*(1-u/.7)+.5,0,2*pi); rgb(c,(.85,.05,.1)); c.fill()
+def ghost(c,x,y,u,s=1):
+    """soul floats up after a death"""
+    if not 0<=u<2.2: return
+    a=.75*(1-cl((u-1.6)/.6)); c.save(); c.translate(x+18*sin(u*5),y-u*260); c.scale(s,s)
+    c.move_to(-34,30); c.curve_to(-40,-60,40,-60,34,30); c.line_to(22,18); c.line_to(11,30); c.line_to(0,18); c.line_to(-11,30); c.line_to(-22,18); c.close_path()
+    rgb(c,(1,1,1),a); c.fill(); rgb(c,INK,a)
+    for e in(-1,1): c.arc(e*12,-14,5,0,2*pi); c.fill()
+    c.restore()
