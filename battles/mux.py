@@ -6,7 +6,7 @@ subprocess.run('ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy vid.mp4
 x,sr=sf.read(wav); m=pl.Meter(sr)
 for it in range(7):
     g=10**((-14-m.integrated_loudness(x))/20); x=x*g
-    pk=.52; a=np.abs(x).max(axis=1); k=np.minimum(1,pk/np.maximum(a,1e-9))
+    pk=.47; a=np.abs(x).max(axis=1); k=np.minimum(1,pk/np.maximum(a,1e-9))
     from scipy.ndimage import minimum_filter1d, uniform_filter1d
     k=uniform_filter1d(minimum_filter1d(k,1440),480); x=x*k[:,None]
 sf.write('mix.wav',x,sr)
