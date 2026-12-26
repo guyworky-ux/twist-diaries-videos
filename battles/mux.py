@@ -8,7 +8,7 @@ for it in range(4):
     g=10**((-14-m.integrated_loudness(x))/20); x=x*g
     pk=.6; a=np.abs(x).max(axis=1); k=np.minimum(1,pk/np.maximum(a,1e-9))
     from scipy.ndimage import minimum_filter1d, uniform_filter1d
-    k=uniform_filter1d(minimum_filter1d(k,480),480); x=x*k[:,None]
+    k=uniform_filter1d(minimum_filter1d(k,1440),480); x=x*k[:,None]
 sf.write('mix.wav',x,sr)
 subprocess.run(f'ffmpeg -v error -y -i vid.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest {out}'.split(),check=True)
 r=subprocess.run(f'ffmpeg -hide_banner -i {out} -af ebur128=peak=true -f null -'.split(),capture_output=True,text=True).stderr
