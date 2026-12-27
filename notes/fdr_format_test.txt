@@ -80,3 +80,34 @@ A | Kai Cenat + Chris Evans + Avengers cast | KAI CENAT VS THE AVENGERS, Level 1
 # 2026-12-26 19:20: Wipeouts Part 2 383 views at ~35 min | Kevin&Druski 10,668 (10K msg sent) | Wipeouts 17,405 | Speed humbled 6,005. 0 unanswered comments.
 # 2026-12-26 19:50: Wipeouts Part 2 753 views at ~1h05 | Kevin&Druski 10,938 | Wipeouts 18,301. 0 unanswered comments.
 # 2026-12-26 22:40: Avengers 301 views at ~30 min | Wipeouts Part 2 1,092 at ~2h | Kevin&Druski 12,805 | Wipeouts 21,596 (replied to 1 new comment). TIP: post the question comment from Studio: studio.youtube.com/video/<id>/comments has an 'Add a comment' box that works even when youtube.com Shorts pages don't render in the hidden pane.
+# ===== SUNDAY DEEP REVIEW 2026-12-27 (Studio, last 28 days table to Dec 26; streamer era since 12-19) =====
+# columns: views | stayed-to-watch | avg % viewed | subs
+#  Viral Clips by VIEWS (B, 12-19 18:43, 59s, Kevin Hart #1) 41.6K | 81.6% | 76.3% | +19
+#  Celebs HUMBLED Kai (B, 12-21 18:43, 33s) 25.6K | 82.6% | 103.7% | +18
+#  Wipeouts (B, 12-25 18:43, 46s, no celeb) 24.8K | 90.3% (best ever) | 82.2% | +8
+#  Kevin Hart & Druski (A, 12-25 22:00, 39s) 21.0K | 82.7% | 99.9% | +7
+#  LeBron (A, 12-23 18:43, 51s) 13.6K | 81.9% | 84.1% | +2
+#  RDJ (12-19 22:00, 60s) 12.0K | 71.9% | 65.5%
+#  Speed HUMBLED (A, 12-24 22:00, 51s) 7.9K | 76.7% | 72.5%
+#  Wipeouts Part 2 (B, 12-26 18:43, 38s) 4.4K at 21h | 76.6% | 66.7%
+#  Streamers Together R4 (B, 12-24, 57s) 2.9K | 71.3% | 90.5%
+#  Speed crowds (A, 25s) 2.4K | 73.2% | 62.9% ; Jynxzi Crashing (A, 57s) 2.0K | 70.9% | 50.1%
+#  Avengers (A, 12-26 22:00, 43s) 2.0K at 18h | 75.6% | 58.2% (talk payoffs)
+#  Losers: Jynxzi dad R7 2.0K | 58.2% | 38.9% ; Denzel freestyle 1.8K | 65.8% | 40.1% ; Fan mail C 1.3K | 65% ; Lacy 1.3K | 65.8% ; Viral Part 2 1.4K | 69.1%
+#  Long video 9:05: 1,362 views, 23.1% avg viewed, 2:05 avg duration (~47 watch hours).
+# FINDINGS: (1) every 10K+ video has stayed-to-watch >= 81.6%; every video under 3K is <= 76%. The first second decides it.
+#  (2) VISUAL payoffs win (falls, drenching, haircut, height roast, table breaking): Wipeouts 90.3%. TALK payoffs lose (Avengers L1 talk, Denzel freestyle, fan mail, wholesome letter) even with Kai or a celebrity.
+#  (3) celebrity + Kai still the strongest pool (4 of top 5) but Kai's celebrity Twitch clips are now used up; no-celebrity physical clips (Wipeouts) can match it.
+#  (4) A vs B: B top = 41.6K/25.6K/24.8K, A top = 21.0K/13.6K/7.9K; medians similar (~3-8K). No clear winner yet; theme > format.
+#  (5) 18:43 vs 22:00: 18:43 median ~9K, 22:00 median ~5K (small sample, the 18:43 slot also got the best topics).
+#  (6) length: 33-46 s videos have the best avg % viewed (82-104%); 57-60 s only win when every clip is strong.
+#  (7) Part 2 of a hit does ~1/5 of the original (Wipeouts 24.8K -> Part 2 4.4K; Viral 41.6K -> Part 2 1.4K): sequels need equally strong clips.
+# CHANGES FOR NEXT WEEK: only visual/physical payoffs; no talk-only clips even with celebrities; first clip must be a visible action in frame 1; 30-46 s; keep the clip running; the strongest physical moment last; 2 videos only when both have strong clips.
+# MONETIZATION TRACK: 124 subs (+81 in 28 days), 209K views in 28 days, ~1.4K watch hours (28d). Lower Fan Funding tier needs 500 subs + 3M Shorts views/90d: at this pace ~3-4 months for subs, views far behind (~0.6M/90d now).
+# 2026-12-27 run (Sunday, odd date). Only ONE video today: no strong unused celebrity clips left on Twitch (Kai's are used up, Kick top clips = gambling/political), and screening ~70 more clips found only 3 clean visual payoffs. Published as format A at 18:43.
+A | Stable Ronaldo stream (banana), Agent00 stream (crossover), IShowSpeed (Finland wife-carry) | STREAMERS VS GRAVITY, Level 1-3 | celebrity no | two streamers no | all-time | Twitch | 2026-12-27 18:43 (postId 3e32b900, rev 1b138324) | 21.6s | ? | ? | ? | ?
+  payoff L1 (stable 'yikes' 0.3-5.8): banana-costume guy shoots, lands on the defender and both tumble at second 4.9-5.6 (src).
+  payoff L2 (agent 'OH NAHHHHH' 0.8-4.8 + 6.6-9.0): crossover -> defender's ankles go and he falls flat at 2.6-3.8, "I just slipped, [bleep] didn't even make a move" 6.9-8.6.
+  payoff L3 (speed 'this B heavy' 2.6-12.3): Speed carries a woman upside down in the wife-carrying race, hits the slip n slide and both crash at second 9.3-10.0.
+  QA gate: three falls you get in one second each, every level bigger, and you stay to see Speed hit the tarp.
+  rejected 2026-12-27: Stable tire into pool (almost drowned, stuck under the tire), Ray taekwondo kick (lies still, may be hurt + young), Marlon soccer (unclear), Jason dog bite suit (injury risk), Speed robot kick (only 1 robot clip), Four Loko clip (alcohol), plus ~40 gameplay/talk clips.
