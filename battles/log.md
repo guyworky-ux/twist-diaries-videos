@@ -19,3 +19,22 @@ Run01 | 2026-12-26 | Who Outruns Madness? (side-scrolling chase, picture never s
 Escape01 (Madness version) sent to user 19:37
 20:07 check 2026-12-26: user uploaded both himself -> Run01 (VIDEO 1) https://www.youtube.com/shorts/nt1FdkEOl18 (17:04 IL) and Escape01 Madness (VIDEO 2) https://www.youtube.com/shorts/S_v0P7xPWFI (19:46 IL). No upload by this task. Note: built-in browser was on another channel identity (Studio 403); used the public RSS feed to check.
 2026-12-26 evening: user sent reference https://youtube.com/shorts/vS8BYQWDlJM ('this is a good one') -> notes in README (2 characters, no UI, moody, camera follows, one reversal).
+SUNDAY REVIEW 2026-12-27 (Studio, since publish, read 12:25 IL): views | stayed to watch | likes | subs | watch h
+ Battle01 He Lost 99 Times (arena, his song ELECTROSOULS) 16,583 | 81.9% | 215 | +47 | 116.0  (15.2K of it in the last 7 days; ~2.7K in the last 48 h, still growing)
+ Country01 Japan/Korea/Italy/Germany (arena, our music) 1,408 | 68.3% | 21 | +1 | 7.2
+ Country02 Nordic (arena, sfx only) 1,046 | 62.0% | 11 | 0
+ Trait02 Flood (stacked rooms, our music) 1,082 | 57.5% | 8 | 0 | 7.6
+ Escape01 Madness prison (stacked cells, his song) 1,017 | 52.9% | 15 | +1 | 4.1
+ Run01 Who Outruns Madness (side-scroll chase, his song) 1,556 | 50.3% | 14 | +1 | 6.2
+ user's own upload 2026-12-27 "Pls make it blow up" (12 s) 8 views at 12:25. Channel: 73 subs.
+ FINDINGS: (1) big fighters in ONE arena with live % keep people: the 3 arena videos have the 3 best stayed-to-watch (82/68/62%), the panel/lane/chase formats the worst (50-58%).
+ (2) Countries are NOT worse than traits: Country01 68% and Country02 62% beat Flood/Escape/Run. (3) Sound: his song is on the best video (82%) but also on the 2 weakest (Run 50%, Escape 53%): the format matters more than the sound.
+ (4) Every Short except Battle01 stops at 1.0-1.6K: the Shorts feed tests ~1K viewers and only pushes further above ~70-80% stayed.
+ CHANGES NOW: trait videos go back to ONE big scene with big figures (Escape02 = one cave, no stacked cells), hits/gags every ~2 s; first 2 s must already show the conflict; keep percentages small (one number per head). Keep the Sunday country long video. Fan Funding tier progress: 73/500 subs, Shorts views 90 days far below 3M.
+Liked videos checked 2026-12-27 (Who Gets 100%? identity): nothing new relevant since 2026-12-26 (newest likes are FiveDownRanks videos and already-noted references).
+Comments 2026-12-27: 1 answered (IdoBoimer, emoji, on the user's own Short).
+Country04 | 2026-12-27 (Sunday) | Japan vs UK vs Cuba vs 13 More Islands: Who Gets 100%? 🏝️ | https://www.youtube.com/watch?v=aBwft-D03fk | LONG 1920x1080, 5:22, narrator Kokoro am_michael 1.08, our music imusic.py (86 BPM, no shouts) 12 dB under sfx + 8 dB duck under voice, -14.0 LUFS | published via vidIQ 13:56 IL... (published ~12:57 IL), thumbnail Malta 83% vs UK 13% (group B round 1 shares)
+ groups: A JPN/IDN/PHL/SGP (elec, gdp pc, pop -> JPN), B GBR/IRL/ISL/MLT (density, wind, gdp pc -> IRL), C NZL/MDG/LKA/MUS (solar, elec, density -> MUS), D CUB/JAM/TTO/CYP (elec: JAM out by 37 kWh; pop: TTO out by 2,990 people; solar -> CYP),
+ final JPN/IRL/MUS/CYP (density -> IRL out, solar -> MUS out, renewables 27.75 vs 23.57 -> CYPRUS 100%, 90x fewer people than Japan); outro gag: Singapore (10,246 kWh) zaps the champion.
+ made by isl.py (portrait arena drawn in a landscape frame + side panels, timeline driven by narration durations and whisper word times for KO), isl_script.py, isfx.py, imusic.py, imix.py, ithumb.py; data.py -> d16.json (World Bank pop/GDP 2025, OWID energy).
+Escape02 | 2026-12-27 | Who Escapes The Bear Cave? 🐻‍❄️ Wait For The Sneeze | made 12:59 (39.7 s, 130 BPM grid for S0N6F0RMYD34TH - Original; BPM not found online, 130 assumed), sfx only, -14.1 LUFS | delivery 19:37, own upload check 20:07 (send_later) | esc03.py + esfx3.py
