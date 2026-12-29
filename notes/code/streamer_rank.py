@@ -1,229 +1,83 @@
-#!/usr/bin/env python3
-"""FiveDownRanks streamer-clip Short renderer (2026-12-21 rebuild).
-usage: streamer_rank.py spec.json out.mp4
-spec: {title:[line1,line2], red:"WORD", list:[{n:"#3",name:..,views:..}], list_y:1180,
-       end:{q:"..", cta:"FOLLOW FOR PART 2", dur:1.5, bg_from:seg_index},
-       segs:[{src, ss, to, cx(center x px in source), cw(crop width px, default 960*h/1080),
-              reveal:k (list rows revealed), ctx:"context line", rank:"#3" (big rank flash at start),
-              caps:[[t0,t1,"text","y|a"]] (times relative to segment; style y=yellow quote, a=*ACTION* meme),
-              zoom:[[t0,t1,1.15]], bw:[t0,t1], freeze:{at:src_t, dur:s} (hold a still, audio continues),
-              bleep:[[src_t0,src_t1]], flash:true}]}
-Effects (ideas from the 2026-12-21 reference Short, made by us): punch-in zoom on reactions,
-*ACTION* meme captions, black & white freeze on the payoff, white flash on cuts, rank stamp.
-"""
-import json, subprocess, sys, os
-from PIL import Image, ImageDraw, ImageFont
-
-W, H, FPS = 1080, 1920, 30
-ANTON = "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"
-TMP = os.environ.get("FDR_TMP", "/tmp/fdr_render")
-os.makedirs(TMP, exist_ok=True)
-
-
-def font(s):
-    return ImageFont.truetype(ANTON, s)
-
-
-def text_c(d, xy, txt, f, fill, stroke=8, anchor="mm"):
-    d.text(xy, txt, font=f, fill=fill, stroke_width=stroke, stroke_fill="black", anchor=anchor)
-
-
-def fit(txt, size, maxw):
-    while size > 20 and font(size).getlength(txt) > maxw:
-        size -= 2
-    return font(size)
-
-
-def title_layer(spec, reveal, ctx):
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    red = spec.get("red", "")
-    y = 140
-    for line in spec["title"]:
-        f = fit(line, 104, W - 80)
-        # draw word by word so the red word is red
-        words = line.split(" ")
-        total = f.getlength(line)
-        x = (W - total) / 2
-        for i, w in enumerate(words):
-            col = (235, 30, 30) if w.strip("!?.,").upper() == red.upper() else "white"
-            d.text((x, y), w, font=f, fill=col, stroke_width=8, stroke_fill="black", anchor="lm")
-            x += f.getlength(w + " ")
-        y += 118
-    # side list
-    ly = spec.get("list_y", 1180)
-    fl, fv = font(46), font(34)
-    for i, row in enumerate(spec.get("list", [])):
-        yy = ly + i * 92
-        shown = (i < reveal) if spec.get("reveal_top") else (i >= len(spec["list"]) - reveal)
-        d.text((26, yy), row["n"], font=fl, fill=(255, 215, 0), stroke_width=5, stroke_fill="black", anchor="lm")
-        nx = max(96, int(26 + fl.getlength(row["n"]) + 18))
-        if shown:
-            d.text((nx, yy - (6 if row.get("views") else 0)), row["name"], font=fl, fill=tuple(row["col"]) if row.get("col") else "white", stroke_width=5, stroke_fill="black", anchor="lm")
-            if row.get("views"):
-                d.text((nx + 2, yy + 34), row["views"], font=fv, fill=(255, 215, 0), stroke_width=4, stroke_fill="black", anchor="lm")
-        else:
-            d.text((nx, yy), "???", font=fl, fill=(200, 200, 200), stroke_width=5, stroke_fill="black", anchor="lm")
-    if ctx:
-        f = fit(ctx, 54, W - 60)
-        text_c(d, (W / 2, 1640), ctx, f, "white", 6)
-    return im
-
-
-def cap_layer(txt, style):
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    if style == "a":   # *ACTION* meme caption, centre of the clip
-        t = "*" + txt.upper() + "*"
-        f = fit(t, 110, W - 80)
-        text_c(d, (W / 2, 1000), t, f, (255, 230, 0), 10)
-    elif style == "r":  # rank stamp
-        f = font(230)
-        text_c(d, (W / 2, 900), txt, f, (255, 215, 0), 14)
-    elif style == "w":  # word-pop caption (house style from R1-R3), 1-3 words
-        f = fit(txt.upper(), 96, W - 120)
-        text_c(d, (W / 2, 1400), txt.upper(), f, (255, 230, 0), 10)
-    else:              # quote caption, yellow at y=1440
-        lines = wrap(txt, 66, W - 100)
-        y = 1440 - (len(lines) - 1) * 40
-        for ln in lines:
-            text_c(d, (W / 2, y), ln, font(66), (255, 230, 0), 7)
-            y += 80
-    return im
-
-
-def wrap(txt, size, maxw):
-    f = font(size); out = []; cur = ""
-    for w in txt.split():
-        t = (cur + " " + w).strip()
-        if f.getlength(t) > maxw and cur:
-            out.append(cur); cur = w
-        else:
-            cur = t
-    out.append(cur)
-    return out
-
-
-def end_layer(spec):
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 150))
-    d = ImageDraw.Draw(im)
-    e = spec["end"]
-    y = 820
-    for ln in wrap(e["q"], 92, W - 100):
-        text_c(d, (W / 2, y), ln, font(92), "white", 9); y += 110
-    text_c(d, (W / 2, y + 90), e.get("cta", "FOLLOW FOR PART 2"), fit(e.get("cta", "FOLLOW FOR PART 2"), 100, W - 80), (255, 215, 0), 10)
-    return im
-
-
-def run(cmd):
-    r = subprocess.run(cmd, capture_output=True, text=True)
-    if r.returncode:
-        print(" ".join(cmd)); print(r.stderr[-3000:]); sys.exit(1)
-
-
-def seg_video(i, s, spec):
-    src, ss, to = s["src"], float(s["ss"]), float(s["to"])
-    dur = to - ss
-    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
-                            "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip().split(",")
-    sw, sh = int(probe[0]), int(probe[1])
-    cw = int(s.get("cw", round(sh * 960 / 1080)))
-    cw = min(cw, sw)
-    cx = s.get("cx", sw / 2)
-    x0 = int(max(0, min(sw - cw, cx - cw / 2)))
-    fh = int(round(W * sh / cw / 2) * 2)
-    fh = min(fh, 1216)
-    fy = 350 + (1216 - fh) // 2
-    # zoom expression (punch-in, relative segment time t)
-    zexp = "1"
-    for z0, z1, zf in s.get("zoom", []):
-        ramp = f"min(1,max(0,(t-{z0})/0.12))"
-        zexp += f"+({zf}-1)*{ramp}*lt(t,{z1})"
-    layers = []
-    base = title_layer(spec, s.get("reveal", 0), s.get("ctx", ""))
-    bp = f"{TMP}/s{i}_base.png"; base.save(bp); layers.append((bp, 0, dur))
-    for c in s.get("caps", []):
-        p = f"{TMP}/s{i}_c{len(layers)}.png"; cap_layer(c[2], c[3] if len(c) > 3 else "y").save(p)
-        layers.append((p, c[0], c[1]))
-    if s.get("rank"):
-        p = f"{TMP}/s{i}_rank.png"; cap_layer(s["rank"], "r").save(p); layers.append((p, 0, 0.7))
-    inp = []
-    fr = s.get("freeze")
-    if fr:
-        inp += ["-ss", str(fr["at"]), "-i", src]  # video still source
-    else:
-        inp += ["-ss", str(ss), "-t", str(dur), "-i", src]
-    inp += ["-ss", str(ss), "-t", str(dur), "-i", src]  # audio
-    for p, _, _ in layers:
-        inp += ["-loop", "1", "-t", str(dur), "-i", p]
-    bw = s.get("bw")
-    vsrc = "[0:v]"
-    pre = f"{vsrc}trim=end_frame=1,loop=loop=-1:size=1,trim=duration={dur},setpts=N/{FPS}/TB," if fr else f"{vsrc}"
-    fc = (f"{pre}fps={FPS},setpts=PTS-STARTPTS,split[a][b];"
-          f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=28:2,eq=brightness=-0.28[bg];"
-          f"[b]crop={cw}:{sh}:{x0}:0,scale=w='trunc({W}*({zexp})/2)*2':h='trunc({fh}*({zexp})/2)*2':eval=frame,"
-          f"crop={W}:{fh}:(iw-{W})/2:(ih-{fh})/2")
-    if s.get("eq"):
-        fc += "," + s["eq"]
-    if bw:
-        fc += f",hue=s=0:enable='between(t,{bw[0]},{bw[1]})'"
-    fc += "[fg];[bg][fg]overlay=0:" + str(fy) + "[v0]"
-    last = "v0"
-    for k, (p, t0, t1) in enumerate(layers):
-        fc += f";[{last}][{k + 2}:v]overlay=0:0:enable='between(t,{t0},{t1})'[v{k + 1}]"
-        last = f"v{k + 1}"
-    if s.get("flash", True):
-        fc += f";[{last}]drawbox=x=0:y=0:w=iw:h=ih:color=white@0.55:t=fill:enable='lt(t,0.07)'[vf]"; last = "vf"
-    # audio + bleeps
-    af = "[1:a]aresample=48000,asetpts=PTS-STARTPTS"
-    beeps = []
-    for b0, b1 in s.get("bleep", []):
-        r0, r1 = b0 - ss, b1 - ss
-        af += f",volume=0:enable='between(t,{r0:.2f},{r1:.2f})'"
-        beeps.append((r0, r1))
-    af += "[a0]"
-    fc += ";" + af
-    alast = "a0"
-    if beeps:
-        expr = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in beeps)
-        fc += f";sine=f=1000:sample_rate=48000:d={dur},volume=0.25,volume='{expr}':eval=frame[bp];[a0][bp]amix=inputs=2:duration=first:normalize=0[a1]"
-        alast = "a1"
-    out = f"{TMP}/seg{i}.mp4"
-    run(["ffmpeg", "-v", "error", "-y"] + inp + ["-filter_complex", fc, "-map", f"[{last}]", "-map", f"[{alast}]",
-         "-t", str(dur), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", out])
-    return out
-
-
-def end_seg(spec, n):
-    e = spec["end"]; dur = e.get("dur", 1.5)
-    s = dict(spec["segs"][e.get("bg_from", 0)])
-    # background = the opening frame (loop feel) dimmed with question
-    p = f"{TMP}/end.png"; end_layer(spec).save(p)
-    src = s["src"]
-    out = f"{TMP}/seg{n}.mp4"
-    run(["ffmpeg", "-v", "error", "-y", "-i", f"{TMP}/seg0.mp4", "-loop", "1", "-t", str(dur), "-i", p,
-         "-filter_complex", f"[0:v]trim=end_frame=1,loop=loop=-1:size=1,trim=duration={dur},setpts=N/{FPS}/TB[b];[b][1:v]overlay=0:0[v];"
-         f"anullsrc=r=48000:cl=stereo,atrim=duration={dur}[a]",
-         "-map", "[v]", "-map", "[a]", "-t", str(dur), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
-         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", out])
-    return out
-
-
-def main():
-    spec = json.load(open(sys.argv[1])); out = sys.argv[2]
-    segs = [seg_video(i, s, spec) for i, s in enumerate(spec["segs"])]
-    if spec.get("end"):
-        segs.append(end_seg(spec, len(segs)))
-    lst = f"{TMP}/list.txt"
-    open(lst, "w").write("".join(f"file '{p}'\n" for p in segs))
-    cat = f"{TMP}/cat.mp4"
-    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", cat])
-    lufs = spec.get("lufs", -16)
-    run(["ffmpeg", "-v", "error", "-y", "-i", cat, "-c:v", "copy", "-af", f"loudnorm=I={lufs}:TP=-1.5:LRA=11",
-         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out])
-    print("done", out)
-
-
-if __name__ == "__main__":
-    main()
+"""R6 look: clip fills the screen, title on top, one-word list, word captions, clip left ALONE except no freeze (UPDATE 2026-12-23); endtext overlay on running clip.
+python3 full.py spec.json out.mp4
+spec: {"title":["WHITE LINE","GREEN LINE"],"labels":["#1",...],"clips":[{"src","t":[a,b],"rank":n,"keys":[[t,cx],...] or jump cuts "cuts":[[t,cx],...],
+ "blur":[x,y,w,h],"freeze":{"t","dur","zoom","cx","cy"},"push":[t0,t1,zoom,cx,cy],"words":[[t0,t1,"TEXT"]],"bleep":[[a,b]]}]}   times = seconds in the source"""
+import cv2,numpy as np,json,subprocess,sys,os,glob
+from PIL import Image,ImageDraw,ImageFont
+from scipy.signal import fftconvolve,butter,lfilter
+S=json.load(open(sys.argv[1]));OUT=sys.argv[2];W,H,FPS,SR=1080,1920,30,48000;CW,TOP=S.get("crop_w",650),112
+G="/usr/share/fonts/truetype/google-fonts/ofl/";A=G+"anton/Anton-Regular.ttf";B=(glob.glob(G+"bebasneue/*.ttf") or [A])[0]
+def fit(t,p,s,m):
+    while ImageFont.truetype(p,s).getlength(t)>m:s-=2
+    return ImageFont.truetype(p,s)
+def arr(im):
+    a=np.asarray(im);ys,xs=np.where(a[...,3]>0);y0,y1,x0,x1=ys.min(),ys.max()+1,xs.min(),xs.max()+1
+    return a[y0:y1,x0:x1,:3].astype(np.uint16),a[y0:y1,x0:x1,3:].astype(np.uint16),y0,x0
+def put(f,o):
+    c,a,y,x=o;r=f[y:y+c.shape[0],x:x+c.shape[1]];r[:]=((c*a+r*(255-a)+127)//255).astype(np.uint8)
+def base(rev):
+    im=Image.new("RGBA",(W,H));d=ImageDraw.Draw(im)
+    for t,y,c in((S["title"][0],116,"white"),(S["title"][1],240,(60,255,20))):d.text((W/2,y),t,font=fit(t,A,112,980),fill=c,stroke_width=11,stroke_fill="black",anchor="mm")
+    col=[(255,215,0),(215,215,225),(225,125,40)]+["white"]*7;N=len(S["labels"])
+    for i,l in enumerate(S["labels"]):
+        y=550+i*138;d.text((30,y),f"{i+1}.",font=ImageFont.truetype(B,98),fill=col[i],stroke_width=7,stroke_fill="black",anchor="lm")
+        if (i<rev if S.get("levels") else N-i<=rev):d.text((108,y+8),l,font=ImageFont.truetype(B,60),fill="white",stroke_width=6,stroke_fill="black",anchor="lm")
+    return arr(im)
+def word(t):
+    im=Image.new("RGBA",(W,H));ImageDraw.Draw(im).text((W/2,1450),t,font=fit(t,B,150,900),fill="white",stroke_width=12,stroke_fill="black",anchor="mm");return arr(im)
+def boom():
+    t=np.arange(int(1.5*SR))/SR;f=46+70*np.exp(-t*20);x=np.tanh(2.6*np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-2.6*t))
+    x=lfilter(*butter(2,420/(SR/2)),x+.35*np.random.default_rng(3).standard_normal(len(t))*np.exp(-60*t))
+    r=np.random.default_rng(4).standard_normal(SR)*np.exp(-4.5*np.arange(SR)/SR);r=lfilter(*butter(2,500/(SR/2)),r);r/=np.sqrt((r**2).sum())
+    x=.8*x+.3*fftconvolve(x,r)[:len(x)];x*=np.minimum(1,(1.5-t)/.3);return x/np.abs(x).max()*.95
+enc=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p","v_.mp4"],stdin=subprocess.PIPE)
+track=[];N=len(S["labels"])
+for c in S["clips"]:
+    a,b=c["t"];p=subprocess.Popen(["ffmpeg","-v","error","-ss",str(a),"-t",str(b-a),"-i",c["src"],"-vf",f"fps={FPS},scale=1920:1080","-f","rawvideo","-pix_fmt","rgb24","-"],stdout=subprocess.PIPE)
+    x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-ss",str(a),"-t",str(b-a),"-i",c["src"],"-af","loudnorm=I=-16:TP=-2","-ac","1","-ar",str(SR),"-f","s16le","-"],capture_output=True).stdout,np.int16).astype(np.float32)/32768
+    tt=np.arange(len(x))/SR+a
+    for u,v in c.get("bleep",[]):
+        m=(tt>=u)&(tt<v);x=np.where(m,.07*np.sin(2*np.pi*900*tt),x).astype(np.float32)
+    ov=base(N-c["rank"]+1);et=c.get("endtext");eo=None
+    if et:
+        im=Image.new("RGBA",(W,H));dq=ImageDraw.Draw(im)
+        for j,tx in enumerate(et["text"]):dq.text((W/2,et.get("y",1250)+j*150),tx,font=fit(tx,A,120,1000),fill="white" if j==0 else (60,255,20),stroke_width=10,stroke_fill="black",anchor="mm")
+        eo=arr(im)
+    wd=[(u,v,word(t)) for u,v,t in c.get("words",[])];fr=c.get("freeze");done=False;n=0
+    def cx(t):
+        if "cuts" in c:return [k for k in c["cuts"] if k[0]<=t+1e-6][-1][1]
+        k=np.array(c["keys"],float);sm=c.get("smooth",.35);g=np.linspace(t-sm,t+sm,9);return float(np.interp(g,k[:,0],k[:,1]).mean())
+    while True:
+        r=p.stdout.read(1920*1080*3)
+        if len(r)<1920*1080*3:break
+        f=np.frombuffer(r,np.uint8).reshape(1080,1920,3).copy();t=a+n/FPS;n+=1
+        bl=c.get("blur",[]);bl=[bl] if bl and not isinstance(bl[0],list) else bl
+        for X,Y,w,h,*tw in bl:
+            if tw and not (tw[0]<=t<tw[1]):continue
+            q=cv2.resize(f[Y:Y+h,X:X+w],(12,5),interpolation=cv2.INTER_AREA);f[Y:Y+h,X:X+w]=cv2.resize(q,(w,h),interpolation=cv2.INTER_CUBIC)
+        def draw(z,zx,zy):
+            x0=min(max(cx(t)-CW/2,0),1920-CW);w=CW/z;h=1080/z;sx=W/w;ch=H-TOP
+            X=min(max(x0+zx*CW-w/2,x0),x0+CW-w);Y=min(max(zy*1080-h/2,0),1080-h);sy=ch/h*1.0;s=max(sx,sy)
+            X+=(w-W/s)/2;Y=max(Y+(h-ch/s)/2,10)
+            g=np.empty((H,W,3),np.uint8);g[TOP:]=cv2.warpAffine(f,np.float32([[s,0,-X*s],[0,s,-Y*s]]),(W,ch),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+            g[:TOP]=cv2.resize(cv2.GaussianBlur(cv2.resize(g[TOP:TOP+300],(108,30)),(0,0),4),(W,300))[:TOP];put(g,ov)
+            for u,v,o in wd:
+                if u<=t<v:put(g,o)
+            if eo is not None and t>=et["t"]:put(g,eo)
+            return g.tobytes()
+        if fr and not done and t>=fr["t"]:
+            done=True;z=draw(fr.get("zoom",1.22),fr.get("cx",.5),fr.get("cy",.4));m=int(fr.get("dur",1.1)*FPS)
+            if fr.get("text"):
+                g=np.frombuffer(z,np.uint8).reshape(H,W,3).copy();im=Image.new("RGBA",(W,H));dq=ImageDraw.Draw(im)
+                for j,tx in enumerate(fr["text"]):dq.text((W/2,1250+j*150),tx,font=fit(tx,A,120,1000),fill="white" if j==0 else (60,255,20),stroke_width=10,stroke_fill="black",anchor="mm")
+                put(g,arr(im));z=g.tobytes()
+            for _ in range(m):enc.stdin.write(z)
+            i=int((t-a)*SR);bm=boom();s=np.zeros(int(m/FPS*SR),np.float32);s[:]=bm[:len(s)] if len(bm)>=len(s) else np.pad(bm,(0,len(s)-len(bm)))
+            tail=bm[len(s):];x=np.r_[x[:i],s,x[i:]].astype(np.float32);j=i+len(s);k=min(len(tail),len(x)-j);x[j:j+k]+=tail[:k]
+            if fr.get("end"):x=x[:j];p.kill();break
+        z,zx,zy=1,.5,.4
+        if "push" in c and c["push"][0]<=t<c["push"][1]:u,v,zz,zx,zy=c["push"];z=1+(zz-1)*(t-u)/(v-u)
+        enc.stdin.write(draw(z,zx,zy))
+    track.append(x);p.stdout.close()
+enc.stdin.close();enc.wait();x=np.concatenate(track);(np.clip(x,-.98,.98)*32767).astype(np.int16).tofile("a_.raw")
+subprocess.run(["ffmpeg","-v","error","-y","-i","v_.mp4","-f","s16le","-ar",str(SR),"-ac","1","-i","a_.raw","-c:v","copy","-c:a","aac","-b:a","192k","-ac","2","-movflags","+faststart",OUT],check=True);os.remove("v_.mp4");os.remove("a_.raw")
