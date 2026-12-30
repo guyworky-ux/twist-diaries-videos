@@ -65,3 +65,4 @@ Escape05 | 2026-12-30 | Who Escapes The Frozen Lake? 🧊 Madness Ran On Water |
 Escape05 v2 | 2026-12-30 ~18:00 | Who Escapes The Frozen Lake? (SIMULTANEOUS 4-lane race + pick hook, 27.7 s, sfx only, -14.1 LUFS) | user: v1 boring, wanted simultaneous competition -> sent to user; old 19:37 delivery skipped, old 20:07 reminder disabled, new 20:07 check scheduled in the chat session | lake2.py + lsfx.py
 2026-12-30 18:25 user: 'robotic, make it like the videos I like at the same quality' -> 3D style test (stick3d/, 9 s boulder chase, 4 white stickmen) sent for approval; Escape05 race NOT uploaded (user said not good; 20:07 upload reminder disabled).
 Story01 | 2026-12-30 ~18:50 | They Laughed At Him (3D story, one protagonist, 31.5 s, sfx only, -14.0 LUFS) | user's idea in chat; sent to user | stick3d/stick.js s_* scenes + story_ov.py + stsfx.py
+Escape05 race version sent to user ~18:00 from the chat session; 19:37 delivery skipped
