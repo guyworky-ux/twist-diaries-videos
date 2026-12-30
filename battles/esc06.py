@@ -19,8 +19,20 @@ v.fig=fig=fig2
 HOLES=[(560,95,5.5),(690,90,15.6),(770,55,26.5)]     # (x, half width, beat it opens)
 BREAK=29.5                                          # the whole lake breaks into floes
 RUN=(33.5,38)                                       # Madness runs on the water
-def tag(c,x,y,p,col):
-    rr(c,x-90,y-42,180,60,16); rgb(c,INK,.78); c.fill(); txt(c,f'{round(p)}%',x,y+7,46,col)
+PICK={'money':1,'confidence':2,'work':3,'madness':4}
+def tag(c,x,y,p,col,n=None):
+    x=max(x,262)
+    rr(c,x-90,y-42,180,60,16); rgb(c,INK,.78); c.fill(); txt(c,f'{round(p)}%',x+(14 if n else 0),y+7,46,col)
+    if n: c.arc(x-92,y-12,30,0,2*pi); rgb(c,col); c.fill_preserve(); rgb(c,INK); c.set_line_width(5); c.stroke(); txt(c,str(n),x-92,y+4,40,INK)
+def picks(c,b):
+    """opening hook: WHO DO YOU PICK? + 4 numbered chips (comment your number)"""
+    names=[('money','MONEY'),('confidence','CONFIDENCE'),('work','HARD WORK'),('madness','MADNESS')]
+    for i,(k,nm) in enumerate(names):
+        u=(b-.25-i*.5)*B
+        if u<0: continue
+        x=290+500*(i%2); y=470+100*(i//2); s=lp(1.4,1,back(cl(u/.2)))
+        c.save(); c.translate(x,y); c.scale(s,s); rr(c,-225,-40,450,80,40); rgb(c,INK,.85); c.fill_preserve(); rgb(c,COL[k]); c.set_line_width(6); c.stroke()
+        c.arc(-185,0,30,0,2*pi); rgb(c,COL[k]); c.fill(); txt(c,str(i+1),-185,15,44,INK); txt(c,nm,25,17,48,COL[k]); c.restore()
 def stamp(c,s,x,y,u,col=(1,.2,.2)):
     if u<0: return
     k=lp(2.2,1,out(u/.18)); c.save(); c.translate(x,y); c.rotate(-.18); c.scale(k,k)
@@ -194,17 +206,18 @@ def draw(t):
     if b>=48:     # far shores appear when the camera pulls back: lake everywhere
         for xx in(-2400,3300): rgb(c,(.85,.9,1)); c.rectangle(xx,IY-60,600,104); c.fill()
     if b<48:
-        if b<5.5: tag(c,lp(420,560,cl((b-1)/4.5)) if b>=1 else 420,IY-470,pc['money'],COL['money'])
-        if b<15.6: tag(c,lp(310,690,sm(cl((b-6)/7))) if b>=6 else 310,IY-400 if b<13 else IY-470,pc['confidence'],COL['confidence'])
-        if b<26.5: tag(c,hx,IY-470,pc['work'],COL['work'])
-        tag(c,min(mx,GOAL),IY-(400 if b<RUN[1] else 470),pc['madness'],COL['madness'])
+        if b<5.5: tag(c,lp(420,560,cl((b-1)/4.5)) if b>=1 else 420,IY-470,pc['money'],COL['money'],PICK['money'])
+        if b<15.6: tag(c,lp(310,690,sm(cl((b-6)/7))) if b>=6 else 310,IY-400 if b<13 else IY-470,pc['confidence'],COL['confidence'],PICK['confidence'])
+        if b<26.5: tag(c,hx,IY-470,pc['work'],COL['work'],PICK['work'])
+        tag(c,min(mx,GOAL),IY-(400 if b<RUN[1] else 470),pc['madness'],COL['madness'],PICK['madness'])
     c.restore()
     if 5.8<b<8.5: stamp(c,'FAILED',560,900,(b-5.8)*B)
     if 15.9<b<18.5: stamp(c,'FAILED',640,900,(b-15.9)*B)
     if 26.8<b<29.5: stamp(c,'FAILED',700,900,(b-26.8)*B)
     if RUN[0]-1.5<=b<RUN[0]: rgb(c,INK,.4); c.paint()
     if BREAK<=b<BREAK+.25: rgb(c,(1,1,1),.6*(1-(b-BREAK)/.25)); c.paint()
-    if b<5.5: txt(c,'WHO ESCAPES',540,180,110,ol=18); txt(c,'THE FROZEN LAKE?',540,320,118,(.5,.9,1),1,20)
+    if b<3.2: k=1+.06*math.exp(-(b%1)*5); c.save(); c.translate(540,250); c.scale(k,k); txt(c,'WHO DO YOU PICK?',0,0,120,(1,1,1),1,18); c.restore(); txt(c,'COMMENT YOUR NUMBER',540,360,64,(1,.85,.3),1,12); picks(c,b)
+    elif b<5.5: txt(c,'WHO ESCAPES',540,180,110,ol=18); txt(c,'THE FROZEN LAKE?',540,320,118,(.5,.9,1),1,20); picks(c,b)
     elif b<9: lab(c,'GOLD SINKS.',(b-5.5)*B,300,160,COL['money'])
     elif b<13: lab(c,'CONFIDENCE: '+str(round(pc['confidence']))+'%',(b-9)*B,300,120,COL['confidence'])
     elif b<15.6: lab(c,'VICTORY FLIP...',(b-13)*B,300,140,COL['confidence'])
@@ -218,7 +231,8 @@ def draw(t):
     elif b<42: lab(c,'MADNESS: 100%',(b-RUN[1])*B,300,150,COL['madness'])
     elif b<48: pop(c,'TOO FAST TO SINK.',540,230,120,(b-42)*B); pop(c,'THIS TIME THE RUSH WORKED.',540,360,80,(b-43)*B,COL['madness'])
     else:
-        pop(c,'...IT WAS AN ISLAND.',540,300,110,(b-50)*B,(.5,.9,1))
+        if b<54: pop(c,'...IT WAS AN ISLAND.',540,300,110,(b-50)*B,(.5,.9,1))
+        else: pop(c,'DID YOUR PICK',540,240,120,(b-54)*B); pop(c,'MAKE IT?',540,380,150,(b-54.5)*B,(1,.85,.3))
         if b>=58: pop(c,'FOLLOW FOR ROUND 2',540,800,72,(b-58)*B,(1,1,1),14)
     su.flush(); a=np.frombuffer(su.get_data(),np.uint8).reshape(H,W,4)[:,:,:3].copy()
     q=cv2.resize(a,(W//4,H//4),interpolation=cv2.INTER_AREA); q=cv2.subtract(q,(110,110,110,0)); q=cv2.GaussianBlur(q,(0,0),8); return cv2.add(a,cv2.convertScaleAbs(cv2.resize(q,(W,H)),alpha=.35))
