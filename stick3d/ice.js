@@ -126,5 +126,5 @@ SCENES.ice=async(x)=>{const{sc,cam,st}=x;const SKY='#14223f';sc.background=new T
       else{fr.position.set(0,BH/2,BD/2-.15);fr.rotation.x=0}
       if(t<H_SPLIT)poke(f,t);else{const v=ss(H_SPLIT+.3,H_SPLIT+1.2,t);f.root.position.z=z-BD/2+1.0*v;victory(f,t)}}
     // ---- labels
-    F.forEach((f,i)=>{const out=t>OUT[i]-.05;f.pct.userData.set(out?'OUT':pct(i,t)+'%');f.label.visible=f.pct.visible=!(out&&t>OUT[i]+1.0)});
+    F.forEach((f,i)=>{const out=t>OUT[i]-.05;f.pct.userData.set(out?'OUT':pct(i,t)+'%');f.label.visible=f.pct.visible=!(out&&t>OUT[i]+1.0)&&!(i==3&&t>H_SPLIT+.7)});
   }};
