@@ -1,6 +1,6 @@
 import sys,json,subprocess,numpy as np
 from faster_whisper import WhisperModel
-m=WhisperModel(sys.argv.pop(1),device="cpu",compute_type="int8",cpu_threads=2)
+m=WhisperModel(sys.argv.pop(1),device="cpu",compute_type="int8",cpu_threads=8)
 for f in sys.argv[1:]:
     a=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-ac","1","-ar","16000","-f","s16le","-"],capture_output=True).stdout,np.int16).astype(np.float32)/32768
     try:
