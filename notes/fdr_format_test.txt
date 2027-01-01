@@ -153,3 +153,4 @@ B | Silky, Maya Higa (x2: emiru + maya streams) | DON'T TRY THIS AT HOME, Ranked
   payoff #1 (Maya 'Maya gets jumped by a skateboarder' 97K, src 2.6-5.7 + 9.4-14.0 + 21.8-27.2): "like that, that's good, trust me", the skater ollies over her head at second 12.3-12.8, "how was that?" "I saw my life flash before my eyes" 22-27.
   QA gate: a backflip onto a bed, an ankle-breaker, then a skater jumping over a head - each understood in one second; you stay to see the jump.
   note: transcripts with faster-whisper small.en (2 CPUs only; medium too slow). Final mix re-transcribed: no swears.
+# 2027-01-01 19:17: Don't Try 485 views at ~32 min (Stream Fails had 310, Challenges 471 at the same age) | Stream Fails 15,342 | Challenges 20,906 | Taken Down 2,498 | Gravity Levels 3,711. 0 unanswered comments.
