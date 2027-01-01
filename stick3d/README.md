@@ -16,3 +16,12 @@ ESCAPE06 (2026-12-31, VIDEO 2): ice.js scene 'ice' = 4 frozen in transparent ice
  Money melts (scale y + puddle) and slides off, Talent kicks out + backflip into a crevasse, Madness headbutts out with an ice helmet and runs off blind, Hard Work taps one spot every beat -> front slab splits off and falls.
  Camera: wide on 4 lanes, punch-in on the lane with the event (camFocus). Overlay ice_ov.py (EDGE: x m meter, tap counter), sound isfx6.py (sfx only, 128 grid).
  LOOK LESSON: a bright white snow world washed the white figures out completely -> dusk palette (dark blue ground, orange sky band) keeps white stickmen readable.
+LOYAL01 (2027-01-01, VIDEO 1, Friday -> sent to user sfx-only): loyal.js scene 'loyal' = 19 hex tiles (flat-top, size 1) on a rock pillar over a stormy night sea (CPU-displaced sea plane, rain, bolts, clouds).
+ Tiles drop by schedule (shake + red edge glow 0.7 s before, then fall/spin); only the centre tile (on the pillar) never falls. Time warp tw(t) = 0.35 s freeze before the ground-pound lands.
+ Camera = PURE function of time (ct(T) shots averaged over a window) so split renders match; earlier stateful lerp would break 2-process renders.
+ NEW character LOYALTY (violet #9a7bff) carries HARD WORK on his back (HW.root re-parented to Loyalty's root, limp pose); at the shatter HW detaches, hangs from the centre-tile edge and holds Loyalty (hangUp), climbs, kneels and pulls him up (kneelPull).
+ Wave = half cylinder + foam sparks sweeping x. Overlay loyal_ov.py (real time; keys after the freeze +0.35), bottom bar "HE CARRIES HIS HURT FRIEND / HITS TAKEN", words at y=1100, stamps y=960. Sound lsfx1.py (silence during the freeze).
+ESCAPE07 (2027-01-01, VIDEO 2): quick.js scene 'quick' = quicksand pit at sunset (disc displaced with dips + rings around each sinker; ground = RingGeometry around it so it never shows through the dips).
+ Figures sink by depth(i,t) (root y = -depth, the opaque sand hides the body). NEW character KNOWLEDGE (mint, glasses): stands still, lies back (rotation (PI/2,0,-1.42) = along x, face up) and back-paddles one stroke per beat to the edge.
+ Labels/% are scene sprites placed at the head world position each frame (works when a figure lies down). Tree + vine (cylinder stretched between branch and hands; snaps into 2 pieces). 87 BPM grid (Unstoppable - Sia, 174/2 assumed). quick_ov.py (EDGE: x m bar), qsfx.py.
+ sheet.py = contact sheet helper: python3 sheet.py <prefix> t1,t2,.. out.jpg
