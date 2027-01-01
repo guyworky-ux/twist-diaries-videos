@@ -1,3 +1,9 @@
+!!! USER DECISION 2027-01-01 EVENING (he said: "terrible song choice, the videos are getting weaker, you don't do what I tell you, look at the videos I liked"). THIS WINS OVER THE TASK PROMPT AND EVERYTHING BELOW:
+ STYLE from 2027-01-02 on, BOTH videos: like his liked Visual Mind Animation / Simply Animated shorts ("Don't judge too early" youtube.com/shorts/uFfBw93MOWs, "Don't Forget The First Man" Qzi2X9FRB-4, "Hard Work Beats Money" vS8BYQWDlJM):
+  ONE emotional hero story (1 protagonist, the others are a crowd/background), cinematic 3D camera (low angles, slow push-ins, close-ups of the hero), dark moody world with one colour accent,
+  ONE big caption at the top that poses the question (e.g. "WHY WOULD HE DO THAT?"), almost no other text, NO percentages, NO name labels over heads, NO pick chips, NO bars/counters, NO stamps.
+  "Don't judge too early" (31 s): a lone soldier runs into the arrow rain with a flag while the others hide and doubt him; he plants the flag; the ones who doubted follow. "First Man": the man at the bottom lifts everyone over a wall; at the top they reach down and pull him up.
+ SOUND: the sound on his favourite references is X-COOL! (Instrumental - Ultra Slowed). Recommend THAT to him for every video (or ELECTROSOULS for a country video); cut the action to its slow heavy beat. Do NOT cycle through his song list any more.
 WHO GETS 100%? BATTLE ENGINE (channel renamed 2026-12-24, ex Twist Diaries, @WhoGets100)
 First video: "He Lost 99 Times. Then Round 100" https://www.youtube.com/shorts/3XX0q9_piDk (41 s, made by v.py + sfx.py).
 SETUP: pip install --break-system-packages cairocffi opencv-python-headless scipy numpy ; font Anton must be installed (fc-list | grep Anton). Run inside this folder.
