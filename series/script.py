@@ -1,0 +1,16 @@
+# EP 1 "Zero Percent" (our own series, first-person narrator). Each line = (text, shot)
+S=[("In my town, everyone is born with a number above their head.","wide"),
+("It tells you how far you will get in life.","close_nums"),
+("The mayor's son? Ninety eight percent.","mayor"),
+("The baker? Sixty one.","baker"),
+("Mine said... zero.","hero0"),
+("Nobody sat next to me at school.","bench"),
+("Teachers never learned my name.","teacher"),
+("My mom said numbers never change.","mom"),
+("She was wrong.","window"),
+("Last night, I carried an old man's bags up the hill.","hill"),
+("When I woke up...","wake"),
+("my number said one percent.","one"),
+("Numbers don't change. Everyone knows that.","square"),
+("So why was the mayor's son staring at me?","stare"),
+("And why did his ninety eight... just turn into ninety seven?","drop")]
