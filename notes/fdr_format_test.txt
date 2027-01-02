@@ -164,3 +164,4 @@ A | TimGiOh (MontanaBlack Xmas event), Mastu (ski), SHAKA (ice rink event) | STR
   QA gate: three winter falls you get in one second each, each bigger; you stay to see the ice-rink slip. Weak point: level 1 is a mild tip-over; all three are foreign-language (no talk needed).
 # NO 22:00 VIDEO: no second set of 3 clean visual payoffs (chair theme, animal theme, kitchen theme all failed screening, see fdr_used_clips.txt 2027-01-02). No celebrity video today either.
 # 2027-01-02 19:17: Winter Levels 171 views at ~32 min (slow: Don't Try had 485, Stream Fails 310 at the same age) | Don't Try 27,064 | Stream Fails 22,585 | Challenges 25,251 | Taken Down 2,516. No new top-level comments (only 'Greg' thread replies).
+# 2027-01-02 19:47: Winter Levels 270 views at ~1h (slow: Stream Fails had 762, Challenges 947 at 1h) | Don't Try 27,089 | Stream Fails 22,638 | Challenges 25,251. No new top-level comments.
