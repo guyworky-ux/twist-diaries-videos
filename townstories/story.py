@@ -1,0 +1,25 @@
+# "THE SHADOW CHORES" - original story. (line, shot)
+TITLE="In This Town, Your Shadow Does Your Chores"
+L=[
+("In this town, your shadow does all of your chores.","t_morning"),
+("Dishes, laundry, homework. Mine even walks the dog.","t_kitchen"),
+("The baker hasn't touched a single loaf of bread in twenty years.","t_bakery"),
+("Kids race their shadows to school, and the shadows always let them win.","t_race"),
+("And the mayor? His shadow gives every single one of his speeches.","t_mayor"),
+("At night, the shadows slip away. Nobody ever asks where they go.","t_night"),
+("Until Tuesday.","t_tuesday"),
+("On Tuesday, the dishes stayed dirty. The bread never rose.","t_dirty"),
+("Every shadow in town just stood there. Frozen.","t_frozen"),
+("Then, at exactly noon, they all turned around, and walked away from us.","t_leave"),
+("And people without a shadow began to fade. First their hands. Then their smiles.","t_fade"),
+("By lunch, the mayor gave his first real speech in twenty years, and nobody could see him.","t_mayorfade"),
+("So I followed my shadow. Past the bakery, past the school, all the way up to the old clock tower.","t_hill"),
+("Inside, thousands of shadows were stacking black bricks into a giant door.","t_tower"),
+("Then my shadow turned around. And for the first time in my life, it spoke.","t_speak"),
+("We are not leaving you. We are going home.","t_door"),
+("Your town was built right on top of ours. Every chore we did was paying rent.","t_below"),
+("Then the door began to glow, and I looked down at my feet.","t_feet"),
+("No shadow. There had never been one.","t_noshadow"),
+("On the other side of the door, someone was waving at me. Someone with my face.","t_otherside"),
+("Because the real me lived down there. And I was the shadow.","t_end"),
+]
